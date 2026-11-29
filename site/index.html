@@ -381,7 +381,7 @@ function renderBanners() {
   const s = state.status, out = [];
   if (!s) out.push(["SIN DATOS", "No se encontró data/status.json. Ejecuta python -m agents.runner o revisa el workflow."]);
   else {
-    if (s.data_source === "synthetic") out.push(["DATOS SINTÉTICOS", "Ninguna fuente real respondió (nba_cdn, nba_api, csv_cache). Los jugadores y resultados son simulados."]);
+    if (s.data_source === "synthetic") out.push(["DATOS SINTÉTICOS", "Ninguna fuente real respondió (espn, nba_cdn, nba_api, csv_cache). Los jugadores y resultados son simulados."]);
     else if (s.fallback) out.push(["RESPALDO", `La fuente principal falló; se usó ${s.data_source}.`]);
     if (s.line_kind === "proxy") out.push(["LÍNEAS PROXY", "Promedio de 10 partidos + 0.5 a −110. Sirven para demostrar el flujo, no miden rentabilidad. Conecta ODDS_API_KEY o LINES_CSV para líneas reales."]);
   }

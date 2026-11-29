@@ -8,7 +8,7 @@ Proyecto académico que evalúa props de jugadores de la NBA (puntos, rebotes, a
 
 ```
           ┌──────────── conectores (connectors/) ────────────┐
-          │ nba_cdn · nba_api · csv_cache · synthetic (stats)│
+          │ espn · nba_cdn · nba_api · csv_cache · synthetic │
           │ odds_api · lines_csv              (odds)         │
           │ injuries_file                     (lesiones)     │
           └──────────────────────┬───────────────────────────┘
@@ -40,7 +40,7 @@ Configuración (una vez):
    - Variables `NBA_SEASONS` (`2024-25 2025-26`), `PROP_STAT` (`PTS`), `STATS_SOURCE` (`nba_api`) y `ODDS_MAX_EVENTS` (`5`).
 3. **Actions → Agentes → Run workflow** para la primera corrida. Después corre solo a las 10:05 y 17:05 (hora de Bogotá).
 
-**Sobre los datos de la NBA:** la fuente por defecto es `nba_cdn`: el calendario y los box scores públicos de cdn.nba.com, sin API key. Cada corrida descarga solo los partidos nuevos y guarda el caché en `data/nba_cdn_gamelog.csv`. También trae el próximo rival, la localía y los días de descanso de cada equipo. Si falla, el runner prueba `nba_api`, `csv_cache` y `synthetic`, y el panel avisa cuál se usó.
+**Sobre los datos de la NBA:** la fuente por defecto es `espn`: el calendario y los box scores de la API pública de ESPN, sin API key (probado desde GitHub Actions; cdn.nba.com responde 403 y stats.nba.com no responde). Cada corrida descarga solo los partidos nuevos y guarda el caché en `data/espn_gamelog.csv`. También trae el próximo rival, la localía y los días de descanso de cada equipo. Si falla, el runner prueba `nba_cdn`, `csv_cache` y `synthetic`, y el panel avisa cuál se usó.
 
 ## Uso local
 

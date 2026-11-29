@@ -91,7 +91,8 @@ Aparece solo en el panel de monitoreo (tabla de conectores) con su `health()`. P
 
 | Nombre | Tipo | Requiere |
 |---|---|---|
-| `nba_cdn` | stats | nada: calendario y box scores públicos de cdn.nba.com; caché incremental en `data/nba_cdn_gamelog.csv` (fuente por defecto) |
+| `espn` | stats | nada: API pública de ESPN; caché incremental en `data/espn_gamelog.csv` (fuente por defecto, funciona desde GitHub Actions) |
+| `nba_cdn` | stats | nada, pero cdn.nba.com responde 403 desde GitHub Actions |
 | `nba_api` | stats | `pip install nba_api`; stats.nba.com suele bloquear IPs de la nube |
 | `csv_cache` | stats | `data/gamelog.csv` versionado (`python pipeline.py export-cache --seasons ...`) |
 | `synthetic` | stats | nada |

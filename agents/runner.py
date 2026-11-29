@@ -106,7 +106,7 @@ def agent_ingesta(run: Run):
             raise
         run.log("ingesta", f"{src} falló ({type(exc).__name__}: {str(exc)[:120]})", "warn")
         df, used = None, None
-        for alt in ("nba_cdn", "csv_cache", "synthetic"):
+        for alt in ("espn", "nba_cdn", "csv_cache", "synthetic"):
             if alt == src:
                 continue
             try:
@@ -343,7 +343,7 @@ def publish(run: Run):
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--source", default=os.environ.get("STATS_SOURCE", "nba_cdn"))
+    ap.add_argument("--source", default=os.environ.get("STATS_SOURCE", "espn"))
     ap.add_argument("--seasons", nargs="+", default=os.environ.get("NBA_SEASONS", "2024-25 2025-26").split())
     ap.add_argument("--stat", default=os.environ.get("PROP_STAT", "PTS"))
     ap.add_argument("--max-props", type=int, default=60)
