@@ -40,6 +40,11 @@ regla favorito_en_caida:
   ∀ p, e: Favorito(e, p) ∧ EnCaida(e, p) → bandera(p, "FAVORITO EN MALA RACHA")
 
 
+# El sistema se aleja mucho de la casa de apuestas: o hay valor, o falta información.
+regla diferencia_con_mercado:
+  ∀ p, e: ConCuota(p) ∧ DifMercado(e, p) ≥ 0.08 → bandera(p, "DIFIERE DEL MERCADO")
+
+
 # 3. VEREDICTOS ─ la etiqueta del partido (la última regla que dispara gana)
 
 regla partido_parejo:

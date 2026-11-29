@@ -99,6 +99,17 @@ def train_and_predict(feats: pd.DataFrame, seqs, workers: int | None = None, inc
     base_elo = feats.loc[va, "elo_prob"].to_numpy()
     metrics["base_elo"] = {"logloss": log_loss(yv, base_elo), "brier": brier(yv, base_elo),
                            "accuracy": accuracy(yv, base_elo)}
+    has_m = feats.loc[va, "has_market"].to_numpy() == 1
+    metrics["market_coverage"] = {"val": float(has_m.mean()) if len(has_m) else 0.0,
+                                  "all": float((feats.loc[done, "has_market"] == 1).mean())}
+    if has_m.sum() >= 50:
+        # comparación justa: solo partidos con cuota real
+        sub = {n: val_pred[n][has_m] for n in names}
+        ens_sub = ens_val[has_m]
+        metrics["solo_con_cuota"] = {
+            "n": int(has_m.sum()),
+            **{n: {"logloss": log_loss(yv[has_m], p), "accuracy": accuracy(yv[has_m], p)} for n, p in sub.items()},
+            "ensamble": {"logloss": log_loss(yv[has_m], ens_sub), "accuracy": accuracy(yv[has_m], ens_sub)}}
     metrics["base_local"] = {"accuracy": float(np.mean(yv == 1)), "logloss": log_loss(yv, np.full(len(yv), yv.mean())),
                              "brier": brier(yv, np.full(len(yv), yv.mean()))}
 
@@ -123,6 +134,8 @@ def train_and_predict(feats: pd.DataFrame, seqs, workers: int | None = None, inc
         "models": {n: {"description": MODELS[n].description, **metrics[n], **timings.get(n, {})} for n in names},
         "ensamble": {**metrics["ensamble"], "weights": weights},
         "baselines": {"elo": metrics["base_elo"], "siempre_local": metrics["base_local"]},
+        "market_coverage": metrics["market_coverage"],
+        "solo_con_cuota": metrics.get("solo_con_cuota"),
         "skipped": [n for n in (include or list(MODELS)) if n not in names and n not in failed],
         "failed": failed,
     }
@@ -138,5 +151,8 @@ def train_and_predict(feats: pd.DataFrame, seqs, workers: int | None = None, inc
                       "context": {k: (float(r[k]) if isinstance(r[k], (int, float, np.floating, np.integer)) else r[k])
                                   for k in ("home_elo", "away_elo", "elo_diff", "home_rest", "away_rest",
                                             "home_b2b", "away_b2b", "home_win10", "away_win10",
-                                            "home_streak", "away_streak", "home_form3", "away_form3")}})
+                                            "home_streak", "away_streak", "home_form3", "away_form3",
+                                            "has_market", "market_p", "market_spread")},
+                      "market_provider": r.get("market_provider"),
+                      "market_p_open": None if pd.isna(r.get("market_p_open")) else float(r.get("market_p_open"))})
     return {"card": card, "games": games, "weights": weights, "models": names}

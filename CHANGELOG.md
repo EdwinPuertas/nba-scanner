@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.0 — 2026-11-29
+- Cuotas de casas de apuestas: historial de apertura/cierre (DraftKings / ESPN BET vía ESPN), Kalshi y The Odds API.
+- La probabilidad sin margen entra como feature (Bayes, Árboles, Transformer) y como quinto votante `mercado`, ponderado por su acierto.
+- Métricas solo en partidos con cuota; funciones FOL `Mercado`, `DifMercado`, `ConCuota` y regla `diferencia_con_mercado`.
+
 ## 0.3.0 — 2026-11-29
 - Probabilidad de victoria por equipo: Bayes, Markov, Árboles y Transformer entrenados en paralelo.
 - Ensamble con voto suave ponderado y voto duro; comparación contra Elo.

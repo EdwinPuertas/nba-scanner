@@ -296,12 +296,56 @@ def agent_historial(run: Run):
     return {"records": int(len(games)), "detail": f"temporadas {seasons[0]}–{seasons[-1]}" if seasons else ""}
 
 
+def agent_cuotas(run: Run):
+    """Cuotas de las casas de apuestas: historial (ESPN: DraftKings / ESPN BET) para
+    entrenar y comparar, y mercados en vivo (Kalshi, The Odds API) para la jornada."""
+    if "games" not in run.state:
+        return {"status": "skipped", "records": 0, "detail": "sin historial"}
+    if run.state.get("data_source") == "synthetic":
+        import numpy as np
+        g = run.state["games"]
+        rng = np.random.default_rng(1)
+        odds = {}
+        from model.winprob.features import build
+        f, _, _ = build(g, with_sequences=False)
+        for gid, p in zip(f["game_id"], f["elo_prob"]):
+            q = float(np.clip(p + rng.normal(0, 0.04), 0.03, 0.97))
+            odds[str(gid)] = {"p_home_close": q, "p_home_open": q, "provider": "sintético"}
+        run.state["odds"] = odds
+        run.log("cuotas", "sin fuente real: cuotas sintéticas derivadas del Elo", "warn")
+        return {"status": "warn", "records": len(odds), "detail": "cuotas sintéticas"}
+    conn = CONNECTORS.get("espn_odds")()
+    odds = conn.fetch(games=run.state["games"], max_new=int(os.environ.get("ODDS_MAX_NEW", "4000")))
+    st = conn.last_fetch_stats
+    run.state["odds"] = odds
+    with_p = sum(1 for o in odds.values() if o.get("p_home_close") not in (None, ""))
+    provs = {}
+    for o in odds.values():
+        if o.get("provider"):
+            provs[o["provider"]] = provs.get(o["provider"], 0) + 1
+    run.log("cuotas", f"ESPN: {st['requested']} partidos consultados en paralelo, {with_p} con cuota en caché · "
+            + ", ".join(f"{k} {v}" for k, v in sorted(provs.items(), key=lambda x: -x[1])),
+            "warn" if st["errors"] else "info")
+    live = {}
+    for name in ("kalshi", "the_odds_api_h2h"):
+        c = CONNECTORS.get(name)()
+        if not c.available():
+            continue
+        try:
+            live[name] = c.fetch()
+            run.log("cuotas", f"{name}: {len(live[name])} precios en vivo")
+        except Exception as exc:
+            run.log("cuotas", f"{name} falló: {type(exc).__name__}: {str(exc)[:120]}", "warn")
+    run.state["live_markets"] = live
+    return {"records": with_p, "detail": f"{with_p} partidos con cuota · en vivo: {', '.join(live) or 'ninguno'}"}
+
+
 def agent_modelos(run: Run):
     if "games" not in run.state:
         return {"status": "skipped", "records": 0, "detail": "sin historial"}
     from model.winprob.features import build
     from model.winprob.train import train_and_predict
-    feats, team_state, seqs = build(run.state["games"])
+    feats, team_state, seqs = build(run.state["games"], odds=run.state.get("odds"))
     run.state["team_state"] = team_state
     res = train_and_predict(feats, seqs)
     run.state["winprob"] = res
@@ -309,8 +353,10 @@ def agent_modelos(run: Run):
     for n, m in card["models"].items():
         run.log("modelos", f"{n}: log-loss {m['logloss']:.3f} · acierto {m['accuracy']:.1%} · {m.get('val_s', 0)} s")
     e = card["ensamble"]
-    run.log("modelos", f"ensamble: log-loss {e['logloss']:.3f} · acierto {e['accuracy']:.1%} · Elo solo {card['baselines']['elo']['logloss']:.3f}",
-            "good" if e["logloss"] <= card["baselines"]["elo"]["logloss"] else "warn")
+    mk = card["models"].get("mercado", {})
+    run.log("modelos", f"ensamble: log-loss {e['logloss']:.3f} · acierto {e['accuracy']:.1%} · Elo {card['baselines']['elo']['logloss']:.3f}"
+            + (f" · mercado {mk['logloss']:.3f}" if mk else "") + f" · cobertura de cuotas {card['market_coverage']['val']:.0%}",
+            "good" if e["logloss"] <= min(card["baselines"]["elo"]["logloss"], mk.get("logloss", 9)) else "warn")
     if card["skipped"]:
         run.log("modelos", f"omitidos: {', '.join(card['skipped'])} (falta la librería)", "warn")
     for n, err in card.get("failed", {}).items():
@@ -334,8 +380,20 @@ def agent_logica(run: Run):
     for r in run.state.get("injuries", {}).values():
         if str(r.get("status", "")).lower() == "out" and str(r.get("impact", "")).lower() in ("alta", "high"):
             injured[r.get("team")] = True
+    live = run.state.get("live_markets", {})
+    kal = {}
+    for m in live.get("kalshi", []):
+        kal.setdefault(m["team"], m["prob"])
+    toa = {(m["home"], m["away"]): m for m in live.get("the_odds_api_h2h", [])}
     for g in games:
         g["injuries"] = {t: injured.get(t, False) for t in (g["home"], g["away"])}
+        alt = {}
+        if g["home"] in kal and g["away"] in kal:
+            s_ = kal[g["home"]] + kal[g["away"]]
+            alt["kalshi"] = kal[g["home"]] / s_ if s_ > 0 else None
+        if (g["home"], g["away"]) in toa:
+            alt["the_odds_api"] = toa[(g["home"], g["away"])]["p_home"]
+        g["alt_markets"] = alt
     apply_rules(rules, games)
     run.state["winprob_games"] = games
     run.state["fol_rules"] = [{"name": r.name, "text": r.text, "fired": r.fired} for r in rules]
@@ -511,7 +569,8 @@ def main(argv=None) -> int:
         ("mercado", "Trae líneas de props", agent_mercado, True),
         ("reglas", "Puntaje, veredicto y banderas", agent_reglas, True),
         ("historial", "Historial de partidos (ESPN, en paralelo)", agent_historial, False),
-        ("modelos", "Entrena Bayes, Markov, Árboles y Transformer en paralelo", agent_modelos, False),
+        ("cuotas", "Cuotas de casas de apuestas (historial y en vivo)", agent_cuotas, False),
+        ("modelos", "Entrena Bayes, Markov, Árboles y Transformer en paralelo + mercado", agent_modelos, False),
         ("logica", "Ensamble con votación + reglas FOL", agent_logica, False),
         ("backtest", "Walk-forward y calibración", agent_backtest, False),
     ]

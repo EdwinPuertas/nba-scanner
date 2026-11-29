@@ -18,7 +18,8 @@ logic/
 ## Cómo se decide la probabilidad de un partido
 
 1. **Cuatro modelos** dan P(gana el local), entrenados **en paralelo** con el historial de ESPN (3 temporadas):
-   Bayes, Markov, Árboles y Transformer.
+   Bayes, Markov, Árboles y Transformer. Bayes, Árboles y Transformer reciben además la **cuota de cierre** de la casa de apuestas como feature.
+   Un quinto votante, **mercado**, es la probabilidad sin margen de esa cuota; pesa según qué tanto acertó en la validación.
 2. **Ensamble con votación**:
    - *Voto suave*: promedio ponderado; cada modelo pesa según su log-loss en validación (el mejor pesa más).
    - *Voto duro*: cuántos modelos eligen a cada equipo (por ejemplo, 3 de 4 por el local).
@@ -56,13 +57,16 @@ regla <nombre>:
 | `EnRacha(e, p)` | e lleva 3 o más victorias seguidas |
 | `EnCaida(e, p)` | e lleva 3 o más derrotas seguidas |
 | `Lesionado(e, p)` | e tiene una baja importante en el reporte de lesiones |
+| `ConCuota(p)` | p tiene cuota de una casa de apuestas |
 
 ### Funciones (devuelven un valor)
 
 | Función | Valor |
 |---|---|
 | `Prob(e, p)` | probabilidad (ya ajustada) de que gane e |
-| `ProbModelo(e, p, m)` | probabilidad que da el modelo m (`bayes`, `markov`, `arboles`, `transformer`) |
+| `ProbModelo(e, p, m)` | probabilidad que da el modelo m (`bayes`, `markov`, `arboles`, `transformer`, `mercado`) |
+| `Mercado(e, p)` | probabilidad sin margen de la casa de apuestas para e |
+| `DifMercado(e, p)` | Prob(e, p) menos la del mercado (positivo = el sistema ve más que la casa) |
 | `Votos(e, p)` | cuántos modelos eligen a e |
 | `Modelos(p)` | cuántos modelos votaron |
 | `Desacuerdo(p)` | máximo − mínimo de P(local) entre modelos |

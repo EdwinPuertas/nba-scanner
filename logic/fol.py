@@ -225,6 +225,7 @@ PREDICATES = {
     "EnRacha": (lambda g, e: g["context"].get(f"{_side(g, e)}_streak", 0) >= 3, "e lleva 3+ victorias seguidas"),
     "EnCaida": (lambda g, e: g["context"].get(f"{_side(g, e)}_streak", 0) <= -3, "e lleva 3+ derrotas seguidas"),
     "Lesionado": (lambda g, e: bool(g.get("injuries", {}).get(e)), "e tiene una baja importante en el reporte"),
+    "ConCuota": (lambda g, e=None: bool(g["context"].get("has_market")), "p tiene cuota de una casa de apuestas"),
 }
 FUNCTIONS = {
     "Prob": (lambda g, e: prob(g, e), "probabilidad del ensamble (ya ajustada) de que gane e"),
@@ -240,6 +241,10 @@ FUNCTIONS = {
     "Racha": (lambda g, e: g["context"].get(f"{_side(g, e)}_streak"), "racha actual (+victorias / −derrotas)"),
     "Forma": (lambda g, e: g["context"].get(f"{_side(g, e)}_win10"), "% de victorias en sus últimos 10"),
     "Rival": (lambda g, e: _other(g, e), "el otro equipo de p"),
+    "Mercado": (lambda g, e: (g["context"].get("market_p") if e == g["home"] else 1 - g["context"].get("market_p"))
+                if g["context"].get("has_market") else None, "probabilidad sin margen de la casa de apuestas para e"),
+    "DifMercado": (lambda g, e: (prob(g, e) - (g["context"]["market_p"] if e == g["home"] else 1 - g["context"]["market_p"]))
+                   if g["context"].get("has_market") else None, "Prob(e, p) menos la del mercado (positivo = el sistema ve más que la casa)"),
 }
 
 

@@ -36,6 +36,23 @@ Proyecto académico que evalúa props de jugadores de la NBA (puntos, rebotes, a
 - **Ensamble con votación**: voto suave ponderado por log-loss de validación y voto duro (cuántos modelos eligen a cada equipo). Se compara siempre contra la línea base de Elo.
 - **Capa lógica** (`logic/`): modelos entrenados + reglas en **lógica de primer orden** que puedes leer y editar en `logic/rules.fol`. Guía y vocabulario en [logic/README.md](logic/README.md).
 
+## Cuotas de casas de apuestas
+
+Las cuotas entran al sistema de dos formas:
+
+1. **Como feature**: Bayes, Árboles y Transformer reciben la probabilidad sin margen de la cuota de cierre (o la actual, en partidos por jugar).
+2. **Como votante**: el modelo `mercado` vota en el ensamble y pesa según su log-loss de validación. Si las casas aciertan más, pesan más.
+
+| Fuente | Clave | Uso | Estado |
+|---|---|---|---|
+| ESPN (DraftKings / ESPN BET) | no | historial de apertura y cierre + próximos partidos | conectado |
+| Kalshi (mercado de predicción, CFTC) | no | precio en vivo de la jornada | conectado (próximos partidos) |
+| The Odds API | `ODDS_API_KEY` | moneyline en vivo de varias casas; historial de pago | conectado si hay clave |
+| OddsPapi | clave gratis | historial de cuotas gratis en su plan libre | candidato (no conectado) |
+| SportsGameOdds | clave | apertura/cierre por casa; historial desde el plan Pro | candidato (no conectado) |
+
+La cuota de cierre incorpora información hasta el inicio del partido; para los próximos partidos se usa la cuota actual. El panel compara el ensamble contra el mercado solo en los partidos que tienen cuota.
+
 ## Despliegue (Vercel + GitHub Actions)
 
 - **Vercel** sirve el panel (`site/`) según `vercel.json`, sin build.
@@ -55,7 +72,7 @@ Configuración (una vez):
 
 ```bash
 pip install -r requirements.txt
-python -m unittest discover -s tests -t .          # 54 tests
+python -m unittest discover -s tests -t .          # 61 tests
 python -m agents.runner --source synthetic         # corre los agentes y escribe site/data/
 cd site && python -m http.server 8000              # abre http://localhost:8000
 python -m rules.cli examples/over-claro.json       # evalúa un prop desde JSON
@@ -74,7 +91,7 @@ python -m bot.telegram_bot --snapshot out/snapshot_PTS.json
 ## Estructura
 
 ```
-agents/      orquestador con telemetría (10 agentes)
+agents/      orquestador con telemetría (11 agentes)
 connectors/  fuentes de datos enchufables
 core/        registro de plugins
 logic/       reglas FOL editables + modelos entrenados
@@ -86,7 +103,7 @@ bot/         bot de Telegram (stdlib)
 data/        lector nba_api, generador sintético
 site/        panel de monitoreo (index.html + data/)
 examples/    props con el veredicto esperado
-tests/       54 tests (fuga, plugins, FOL, modelos, corrida completa)
+tests/       61 tests (fuga, plugins, FOL, modelos, cuotas, corrida completa)
 docs/        arquitectura, puntaje, plugins
 ```
 

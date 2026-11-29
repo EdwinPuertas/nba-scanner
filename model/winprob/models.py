@@ -50,8 +50,8 @@ class BayesModel:
     Naive Bayes supone features independientes; por eso usa solo 6 poco
     correlacionadas y se calibra (sin calibrar es demasiado confiado)."""
     name = "bayes"
-    description = "Naive Bayes gaussiano calibrado sobre 6 features poco correlacionadas"
-    FEATS = ["elo_diff", "win10_diff", "margin10_diff", "rest_diff", "home_b2b", "away_b2b"]
+    description = "Naive Bayes gaussiano calibrado sobre 7 features (incluye la cuota del mercado)"
+    FEATS = ["elo_diff", "win10_diff", "margin10_diff", "rest_diff", "home_b2b", "away_b2b", "market_logit"]
 
     def _X(self, X):
         Z = X.assign(rest_diff=X["home_rest"] - X["away_rest"])
@@ -104,10 +104,26 @@ class MarkovModel:
         return {"order": 3, "transitions": dict(sorted(self.table.items()))}
 
 
+# ------------------------------------------------------------------ Mercado
+class MarketModel:
+    """Las casas de apuestas como un votante más: su probabilidad sin margen.
+
+    No se entrena: su peso en el ensamble sale de qué tan bien acertó en la
+    validación (log-loss), igual que los demás modelos."""
+    name = "mercado"
+    description = "Cuota de cierre sin margen (DraftKings / ESPN BET vía ESPN); si falta, el Elo"
+
+    def fit(self, X, y, **kw):
+        return self
+
+    def predict(self, X, **kw):
+        return X["market_p"].to_numpy(float)
+
+
 # ------------------------------------------------------------------ Árboles
 class TreesModel:
     name = "arboles"
-    description = "Gradient boosting de árboles (HistGradientBoosting)"
+    description = "Gradient boosting de árboles (HistGradientBoosting), con la cuota del mercado como feature"
 
     def fit(self, X, y, **kw):
         from sklearn.ensemble import HistGradientBoostingClassifier
@@ -131,7 +147,7 @@ def torch_available() -> bool:
 
 class TransformerModel:
     name = "transformer"
-    description = "Encoder Transformer (2 capas, 4 cabezas) sobre los últimos 10 partidos de cada equipo"
+    description = "Encoder Transformer (2 capas, 4 cabezas) sobre los últimos 10 partidos + Elo y cuota"
 
     def __init__(self, d_model=32, epochs=25, lr=2e-3, seed=0):
         self.d_model, self.epochs, self.lr, self.seed = d_model, epochs, lr, seed
@@ -150,7 +166,7 @@ class TransformerModel:
                 layer = nn.TransformerEncoderLayer(d_model=d, nhead=4, dim_feedforward=2 * d,
                                                    dropout=0.1, batch_first=True)
                 self.enc = nn.TransformerEncoder(layer, num_layers=2)
-                self.head = nn.Sequential(nn.Linear(3 * d + 1, d), nn.ReLU(), nn.Linear(d, 1))
+                self.head = nn.Sequential(nn.Linear(3 * d + 2, d), nn.ReLU(), nn.Linear(d, 1))
 
             def encode(self, s):
                 return self.enc(self.inp(s) + self.pos).mean(dim=1)
@@ -164,8 +180,9 @@ class TransformerModel:
     def _tensors(self, X, seqs):
         import torch
         sh, sa = seqs
-        elo = (X["elo_diff"].to_numpy(np.float32) / 100.0).reshape(-1, 1)
-        return torch.tensor(sh), torch.tensor(sa), torch.tensor(elo)
+        ctx = np.column_stack([X["elo_diff"].to_numpy(np.float32) / 100.0,
+                               X["market_logit"].to_numpy(np.float32)]).astype(np.float32)
+        return torch.tensor(sh), torch.tensor(sa), torch.tensor(ctx)
 
     def fit(self, X, y, seqs=None, **kw):
         import torch
@@ -200,7 +217,8 @@ class TransformerModel:
         torch.save(self.net.state_dict(), path)
 
 
-MODELS = {"bayes": BayesModel, "markov": MarkovModel, "arboles": TreesModel, "transformer": TransformerModel}
+MODELS = {"bayes": BayesModel, "markov": MarkovModel, "arboles": TreesModel, "transformer": TransformerModel,
+          "mercado": MarketModel}
 
 
 # ------------------------------------------------------------------ Ensamble

@@ -20,11 +20,15 @@ ELO_REVERT = 0.75        # regresión a la media entre temporadas
 SEQ_LEN = 10
 SEQ_DIM = 5              # [ganó, margen/20, fue local, elo rival/100, descanso/3]
 
+# Mercado: probabilidad sin margen de la cuota de cierre (o la actual si no ha cerrado).
+# Si un partido no tiene cuota, market_p = probabilidad del Elo y has_market = 0.
+MARKET_FEATURES = ["market_p", "market_logit", "has_market", "market_spread"]
+
 FEATURES = ["elo_diff", "home_elo", "away_elo",
             "home_win10", "away_win10", "home_margin10", "away_margin10",
             "home_win_season", "away_win_season", "home_games", "away_games",
             "home_rest", "away_rest", "home_b2b", "away_b2b",
-            "home_streak", "away_streak", "win10_diff", "margin10_diff"]
+            "home_streak", "away_streak", "win10_diff", "margin10_diff"] + MARKET_FEATURES
 
 
 def _mov_mult(margin: float, elo_diff: float) -> float:
@@ -92,7 +96,17 @@ class TeamTracker:
             self.results[t].append("W" if won else "L")
 
 
-def build(games: pd.DataFrame, with_sequences: bool = True):
+def _num(x):
+    try:
+        v = float(x)
+        return v if np.isfinite(v) else None
+    except (TypeError, ValueError):
+        return None
+
+
+def build(games: pd.DataFrame, with_sequences: bool = True, odds: dict | None = None):
+    """odds: {game_id: fila de connectors.market_odds} (opcional)."""
+    odds = odds or {}
     g = games.sort_values(["date", "game_id"]).reset_index(drop=True)
     tr = TeamTracker()
     rows, seq_h, seq_a = [], [], []
@@ -112,6 +126,14 @@ def build(games: pd.DataFrame, with_sequences: bool = True):
         row["win10_diff"] = sh["win10"] - sa["win10"]
         row["margin10_diff"] = sh["margin10"] - sa["margin10"]
         row["elo_prob"] = 1.0 / (1.0 + 10 ** (-row["elo_diff"] / 400.0))
+        o = odds.get(str(r.game_id)) or {}
+        pm = _num(o.get("p_home_close")) or _num(o.get("p_home_open"))
+        row["has_market"] = int(pm is not None)
+        row["market_p"] = pm if pm is not None else row["elo_prob"]
+        row["market_p_open"] = _num(o.get("p_home_open"))
+        row["market_logit"] = float(np.log(row["market_p"] / (1 - row["market_p"])))
+        row["market_spread"] = _num(o.get("spread_home")) or 0.0
+        row["market_provider"] = o.get("provider")
         finished = r.status == 3 and pd.notna(r.home_pts) and pd.notna(r.away_pts)
         row["home_win"] = int(r.home_pts > r.away_pts) if finished else np.nan
         rows.append(row)

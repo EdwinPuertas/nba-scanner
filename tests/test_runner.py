@@ -30,7 +30,7 @@ class TestRunner(unittest.TestCase):
                 st = json.load(f)
             self.assertEqual(st["data_source"], "synthetic")
             self.assertEqual(st["line_kind"], "proxy")
-            self.assertEqual(len(st["agents"]), 10)
+            self.assertEqual(len(st["agents"]), 11)
             self.assertEqual({a["name"] for a in st["agents"] if a["status"] == "error"}, set())
             with open(os.path.join(tmp, "verdicts.json"), encoding="utf-8") as f:
                 v = json.load(f)
@@ -84,3 +84,33 @@ class TestWinprob(unittest.TestCase):
         b, _, _ = build(g2, with_sequences=False)
         m = a["date"] <= cut
         np.testing.assert_allclose(a.loc[m, FEATURES].to_numpy(float), b.loc[m, FEATURES].to_numpy(float))
+
+
+@unittest.skipUnless(HAVE, "requiere pandas y scikit-learn")
+class TestMarketFeature(unittest.TestCase):
+    def test_market_feature_and_voter(self):
+        from data.synthetic import games_from_players
+        from model.winprob.features import build
+        from model.winprob.train import train_and_predict
+        g = games_from_players()
+        f0, _, _ = build(g, with_sequences=False)
+        odds = {str(gid): {"p_home_close": float(p), "provider": "test"} for gid, p in zip(f0["game_id"], f0["elo_prob"])}
+        tmp = tempfile.mkdtemp()
+        os.environ["LOGIC_MODELS_DIR"] = tmp
+        try:
+            f, _, seqs = build(g, odds=odds)
+            self.assertEqual(int(f["has_market"].sum()), len(f))
+            res = train_and_predict(f, seqs, include=["bayes", "arboles", "mercado"])
+            self.assertIn("mercado", res["card"]["models"])
+            self.assertIn("mercado", res["weights"])
+            self.assertAlmostEqual(res["card"]["market_coverage"]["val"], 1.0)
+            self.assertIsNotNone(res["card"]["solo_con_cuota"])
+        finally:
+            shutil.rmtree(tmp)
+
+    def test_missing_odds_fall_back_to_elo(self):
+        from data.synthetic import games_from_players
+        from model.winprob.features import build
+        f, _, _ = build(games_from_players(), with_sequences=False, odds={})
+        self.assertEqual(int(f["has_market"].sum()), 0)
+        self.assertTrue((f["market_p"] == f["elo_prob"]).all())

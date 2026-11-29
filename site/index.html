@@ -270,8 +270,8 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;colo
   <div class="hero">
     <div>
       <div class="eyebrow">ESCÁNER DE PROPS · NBA</div>
-      <h1>Diez agentes.<br><em>Cada partido,<br>auditado.</em></h1>
-      <p class="lead">Los agentes descargan el historial de ESPN, entrenan en paralelo cuatro modelos (Bayes, Markov, Árboles y Transformer) que votan quién gana cada partido, y pasan el resultado por reglas en lógica de primer orden que puedes leer y editar. También evalúan los props de todos los jugadores de la jornada.</p>
+      <h1>Once agentes.<br><em>Cada partido,<br>auditado.</em></h1>
+      <p class="lead">Los agentes descargan el historial de ESPN, entrenan en paralelo cuatro modelos (Bayes, Markov, Árboles y Transformer) que, junto con las cuotas de las casas de apuestas, votan quién gana cada partido, y pasan el resultado por reglas en lógica de primer orden que puedes leer y editar. También evalúan los props de todos los jugadores de la jornada.</p>
       <label class="sr" for="q">Buscar jugador</label>
       <div class="search"><span>›</span><input id="q" type="search" placeholder="buscar jugador · ej. LeBron" autocomplete="off"><a href="#veredictos">VER</a></div>
       <div class="steps">
@@ -389,7 +389,7 @@ const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const RANK = {FUERTE: 3, VALOR: 2, NEUTRO: 1, EVITAR: 0};
 const VCOL = {FUERTE: "#3ddc84", VALOR: "#4f8cff", NEUTRO: "#8a94a8", EVITAR: "#ff4d5e"};
 const LVCOL = {info: "#aab6cf", warn: "#f5c542", error: "#ff4d5e", good: "#3ddc84", danger: "#ff4d5e"};
-const AG_LABEL = {ingesta: "Ingesta", lesiones: "Lesiones", features: "Features", proyeccion: "Proyección", mercado: "Mercado", reglas: "Reglas", historial: "Historial", modelos: "Modelos", logica: "Lógica", backtest: "Backtest"};
+const AG_LABEL = {ingesta: "Ingesta", lesiones: "Lesiones", features: "Features", proyeccion: "Proyección", mercado: "Mercado", reglas: "Reglas", historial: "Historial", cuotas: "Cuotas", modelos: "Modelos", logica: "Lógica", backtest: "Backtest"};
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const state = {status: null, verdicts: [], events: [], history: [], backtest: null, filter: "TODOS", q: "", showAll: false, sortK: "vrank", sortDir: -1, open: new Set()};
 
@@ -674,8 +674,8 @@ function renderKpis() {
 
 
 /* ---------- victoria ---------- */
-const MCOL = {bayes: "#b98cff", markov: "#4fd1d9", arboles: "#3ddc84", transformer: "#f5c542", ensamble: "#4f8cff", elo: "#8a94a8"};
-const MNAME = {bayes: "Bayes", markov: "Markov", arboles: "Árboles", transformer: "Transformer"};
+const MCOL = {bayes: "#b98cff", markov: "#4fd1d9", arboles: "#3ddc84", transformer: "#f5c542", mercado: "#ff7a59", ensamble: "#4f8cff", elo: "#8a94a8"};
+const MNAME = {bayes: "Bayes", markov: "Markov", arboles: "Árboles", transformer: "Transformer", mercado: "Mercado", kalshi: "Kalshi", the_odds_api: "The Odds API"};
 function tname(t) { const n = state.winprob && state.winprob.team_names; return (n && n[t]) || t; }
 function renderWinprob() {
   const w = state.winprob;
@@ -685,6 +685,9 @@ function renderWinprob() {
       <div class="v">${pct(m[k].accuracy, 1)}</div><div class="d">acierto · log-loss ${num(m[k].logloss, 3)} · peso ${pct((e.weights || {})[k], 0)}</div></div>`);
   cells.push(`<div class="ms" style="--mc:${MCOL.ensamble}"><div class="n">Ensamble</div><div class="v">${pct(e.accuracy, 1)}</div>
       <div class="d">log-loss ${num(e.logloss, 3)} · voto duro ${pct(e.accuracy_voto_duro, 1)}</div></div>`);
+  const cov = c.market_coverage || {}, sc = c.solo_con_cuota;
+  if (cov.val != null) cells.push(`<div class="ms" style="--mc:${MCOL.mercado}"><div class="n">Cuotas</div><div class="v">${pct(cov.val, 0)}</div>
+      <div class="d">de los partidos de validación con cuota${sc ? ` · ahí: ensamble ${num(sc.ensamble.logloss, 3)} vs mercado ${num((sc.mercado || {}).logloss, 3)}` : ""}</div></div>`);
   cells.push(`<div class="ms" style="--mc:${MCOL.elo}"><div class="n">Base: solo Elo</div><div class="v">${pct(b.accuracy, 1)}</div>
       <div class="d">log-loss ${num(b.logloss, 3)} · ${e.logloss <= b.logloss ? '<span class="ok-t">el ensamble lo supera</span>' : '<span class="bad-t">el ensamble no lo supera</span>'}</div></div>`);
   const failed = Object.keys(c.failed || {});
@@ -698,6 +701,8 @@ function renderWinprob() {
     const rows = Object.entries(g.models || {}).map(([k, p]) => `<div class="mrow"><span>${esc(MNAME[k] || k)}</span>
         <div class="bar" title="P(${esc(g.home)}) = ${pct(p, 1)}"><i style="width:${(100 * p).toFixed(1)}%"></i></div><b>${pct(p, 0)}</b>
         <span class="vote" style="background:${p > 0.5 ? "var(--accent)" : "var(--red)"}" title="vota por ${esc(p > 0.5 ? g.home : g.away)}"></span></div>`).join("");
+    const alt = Object.entries(g.alt_markets || {}).filter(([, p]) => p != null).map(([k, p]) => `${esc(MNAME[k] || k)} ${pct(p, 0)}`).join(" · ");
+    const mk = (g.context || {}).has_market ? `Casa (${esc(g.market_provider || "cierre")}): ${pct(g.context.market_p, 1)}${g.market_p_open != null ? ` · abrió ${pct(g.market_p_open, 1)}` : ""}` : "Sin cuota de casa de apuestas";
     const adj = (g.adjustments || []).map(a => `${esc(a.rule)}: ${esc(a.team)} ${a.delta > 0 ? "+" : ""}${(100 * a.delta).toFixed(0)} pp`).join(" · ");
     const vcol = g.verdict === "FAVORITO CLARO" ? "var(--green)" : g.verdict === "FAVORITO" ? "var(--accent)" : "var(--grey)";
     return `<div class="gm"><div class="top"><span class="lbl">${esc(g.date)}</span>${g.verdict ? `<span class="badge" style="--vcol:${vcol}">${esc(g.verdict)}</span>` : ""}</div>
@@ -709,7 +714,7 @@ function renderWinprob() {
       <div class="split" aria-hidden="true"><i style="width:${(100 * pa).toFixed(1)}%;background:var(--red)"></i><i style="width:${(100 * ph).toFixed(1)}%;background:var(--accent)"></i></div>
       <div class="lbl" style="margin-bottom:4px">P(GANA ${esc(g.home)}) POR MODELO · VOTOS ${esc(g.votes_home)}–${esc(g.votes_away)}</div>
       ${rows}
-      <div class="foot">Ensamble ${pct(g.p_home_models, 1)} → con reglas ${pct(ph, 1)} · desacuerdo ${pct(g.disagreement, 0)}${adj ? "<br>Ajustes: " + adj : ""}
+      <div class="foot">Ensamble ${pct(g.p_home_models, 1)} → con reglas ${pct(ph, 1)} · desacuerdo ${pct(g.disagreement, 0)}<br>${mk}${alt ? " · en vivo: " + alt : ""}${adj ? "<br>Ajustes: " + adj : ""}
       ${(g.flags || []).length ? "<br>" + g.flags.map(f => `<span class="chip">${esc(f)}</span>`).join("") : ""}</div></div>`;
   }).join("") || '<div class="card empty">No hay partidos programados en los próximos días.</div>';
   $("#folCount").textContent = `${(w.rules || []).length} reglas, ${(w.rules || []).reduce((a, r) => a + r.fired, 0)} disparos`;
