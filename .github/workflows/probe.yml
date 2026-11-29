@@ -6,31 +6,36 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - name: Códigos HTTP por fuente
+      - name: Estructura de cuotas ESPN
         run: |
-          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
-          probe () {
-            code=$(curl -s -o /tmp/out -w "%{http_code}" -m 25 "${@:2}" "$1" || echo "timeout")
-            size=$(wc -c < /tmp/out 2>/dev/null || echo 0)
-            echo "| $code | $size | $1 | ${#@} |" >> "$GITHUB_STEP_SUMMARY"
-          }
-          echo "| code | bytes | url | args |" >> "$GITHUB_STEP_SUMMARY"
-          echo "|---|---|---|---|" >> "$GITHUB_STEP_SUMMARY"
-          probe https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json
-          probe https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json -A "$UA"
-          probe https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json -A "$UA" -H "Referer: https://www.nba.com/"
-          probe https://cdn.nba.com/static/json/liveData/boxscore/boxscore_0022500300.json -A "$UA" -H "Referer: https://www.nba.com/"
-          probe "https://stats.nba.com/stats/scoreboardv2?GameDate=2025-11-28&LeagueID=00&DayOffset=0" -A "$UA" -H "Referer: https://www.nba.com/"
-          probe "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20251128"
-          probe "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20251128" -A "$UA"
-          probe "https://site.web.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401809239"
-          probe "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2026/types/2/events?limit=5"
-          probe "https://www.basketball-reference.com/boxscores/?month=11&day=28&year=2025" -A "$UA"
-          probe "https://api.balldontlie.io/v1/games?dates[]=2025-11-28"
-          # Muestra un evento de ESPN para conocer su estructura
-          curl -s -m 25 "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20251128" | python3 -c "
+          for G in 401910050 401705029; do
+            echo "## Partido $G" >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+            curl -s -m 30 "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/$G/competitions/$G/odds" | python3 -c "
           import json,sys
-          d=json.load(sys.stdin); ev=d.get('events',[])
-          print('eventos', len(ev))
-          for e in ev[:3]: print(e['id'], e['date'], e['name'], e['status']['type']['name'])
-          " >> "$GITHUB_STEP_SUMMARY" || true
+          d=json.load(sys.stdin); items=d.get('items',[])
+          print('count', d.get('count'), 'items', len(items))
+          for it in items[:2]:
+              it=dict(it)
+              for k in ('links','$ref'): it.pop(k,None)
+              s=json.dumps(it)[:2500]; print(s)
+          " >> "$GITHUB_STEP_SUMMARY" 2>&1 || echo "error" >> "$GITHUB_STEP_SUMMARY"
+            curl -s -m 30 "https://site.web.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=$G" | python3 -c "
+          import json,sys
+          d=json.load(sys.stdin); pc=d.get('pickcenter',[])
+          print('pickcenter', len(pc)); print(json.dumps(pc[:1])[:1500])
+          print('odds', json.dumps(d.get('odds',[])[:1])[:600])
+          " >> "$GITHUB_STEP_SUMMARY" 2>&1 || echo "error" >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+          done
+      - name: Kalshi público (NBA)
+        run: |
+          echo '## Kalshi' >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          curl -s -m 30 "https://api.elections.kalshi.com/trade-api/v2/series?category=Sports" | python3 -c "
+          import json,sys
+          d=json.load(sys.stdin); s=[x for x in d.get('series',[]) if 'NBA' in (x.get('ticker','')+x.get('title',''))]
+          print(len(s)); [print(x.get('ticker'), '|', x.get('title')) for x in s[:25]]
+          " >> "$GITHUB_STEP_SUMMARY" 2>&1 || echo "error kalshi" >> "$GITHUB_STEP_SUMMARY"
+          curl -s -o /dev/null -w "historical/markets %{http_code}\n" -m 30 "https://api.elections.kalshi.com/trade-api/v2/historical/markets?limit=1" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
