@@ -1,0 +1,536 @@
+[
+ {
+  "team": "SAS",
+  "name": "San Antonio Spurs",
+  "wins": 16,
+  "losses": 4,
+  "elo": 1709.4,
+  "win10": 0.8,
+  "margin10": 11.4,
+  "streak": 1,
+  "form3": "WLW",
+  "next": {
+   "opp": "LAL",
+   "home": false,
+   "date": "2025-01-11",
+   "p_win": 0.4259,
+   "votes": 2,
+   "n_models": 4,
+   "verdict": null
+  },
+  "rank": 1
+ },
+ {
+  "team": "NYK",
+  "name": "New York Knicks",
+  "wins": 12,
+  "losses": 7,
+  "elo": 1685.1,
+  "win10": 0.7,
+  "margin10": 6.2,
+  "streak": -1,
+  "form3": "WWL",
+  "next": {
+   "opp": "ATL",
+   "home": true,
+   "date": "2026-11-29"
+  },
+  "rank": 2
+ },
+ {
+  "team": "DET",
+  "name": "Detroit Pistons",
+  "wins": 12,
+  "losses": 6,
+  "elo": 1637.1,
+  "win10": 0.6,
+  "margin10": 3.5,
+  "streak": 2,
+  "form3": "LWW",
+  "next": {
+   "opp": "ORL",
+   "home": true,
+   "date": "2026-11-29"
+  },
+  "rank": 3
+ },
+ {
+  "team": "HOU",
+  "name": "Houston Rockets",
+  "wins": 15,
+  "losses": 5,
+  "elo": 1633.8,
+  "win10": 0.8,
+  "margin10": 10.2,
+  "streak": 3,
+  "form3": "WWW",
+  "next": {
+   "opp": "ATL",
+   "home": false,
+   "date": "2025-01-11",
+   "p_win": 0.616,
+   "votes": 4,
+   "n_models": 4,
+   "verdict": "FAVORITO"
+  },
+  "rank": 4
+ },
+ {
+  "team": "BOS",
+  "name": "Boston Celtics",
+  "wins": 12,
+  "losses": 7,
+  "elo": 1626.4,
+  "win10": 0.5,
+  "margin10": 8.2,
+  "streak": -1,
+  "form3": "LWL",
+  "next": {
+   "opp": "SAS",
+   "home": false,
+   "date": "2026-11-29"
+  },
+  "rank": 5
+ },
+ {
+  "team": "MIN",
+  "name": "Minnesota Timberwolves",
+  "wins": 14,
+  "losses": 6,
+  "elo": 1608.1,
+  "win10": 0.7,
+  "margin10": 8.6,
+  "streak": -1,
+  "form3": "WWL",
+  "next": {
+   "opp": "SAC",
+   "home": false,
+   "date": "2026-11-29"
+  },
+  "rank": 6
+ },
+ {
+  "team": "POR",
+  "name": "Portland Trail Blazers",
+  "wins": 13,
+  "losses": 6,
+  "elo": 1603.1,
+  "win10": 0.7,
+  "margin10": 8.7,
+  "streak": 3,
+  "form3": "WWW",
+  "next": {
+   "opp": "NOP",
+   "home": true,
+   "date": "2026-11-29"
+  },
+  "rank": 7
+ },
+ {
+  "team": "LAL",
+  "name": "Los Angeles Lakers",
+  "wins": 15,
+  "losses": 4,
+  "elo": 1599.3,
+  "win10": 0.8,
+  "margin10": 4.6,
+  "streak": -1,
+  "form3": "WWL",
+  "next": {
+   "opp": "CHA",
+   "home": true,
+   "date": "2025-01-09",
+   "p_win": 0.7444,
+   "votes": 4,
+   "n_models": 4,
+   "verdict": "FAVORITO"
+  },
+  "rank": 8
+ },
+ {
+  "team": "OKC",
+  "name": "Oklahoma City Thunder",
+  "wins": 10,
+  "losses": 10,
+  "elo": 1583.4,
+  "win10": 0.2,
+  "margin10": -3.8,
+  "streak": -4,
+  "form3": "LLL",
+  "next": {
+   "opp": "BKN",
+   "home": false,
+   "date": "2026-11-30"
+  },
+  "rank": 9
+ },
+ {
+  "team": "ATL",
+  "name": "Atlanta Hawks",
+  "wins": 12,
+  "losses": 6,
+  "elo": 1563.8,
+  "win10": 0.8,
+  "margin10": 4.4,
+  "streak": 5,
+  "form3": "WWW",
+  "next": {
+   "opp": "HOU",
+   "home": true,
+   "date": "2025-01-11",
+   "p_win": 0.384,
+   "votes": 0,
+   "n_models": 4,
+   "verdict": "FAVORITO"
+  },
+  "rank": 10
+ },
+ {
+  "team": "DEN",
+  "name": "Denver Nuggets",
+  "wins": 11,
+  "losses": 6,
+  "elo": 1560.4,
+  "win10": 0.7,
+  "margin10": 1.6,
+  "streak": 1,
+  "form3": "WLW",
+  "next": {
+   "opp": "TOR",
+   "home": false,
+   "date": "2026-11-29"
+  },
+  "rank": 11
+ },
+ {
+  "team": "MIA",
+  "name": "Miami Heat",
+  "wins": 11,
+  "losses": 7,
+  "elo": 1558.7,
+  "win10": 0.8,
+  "margin10": 5.5,
+  "streak": 1,
+  "form3": "WLW",
+  "next": {
+   "opp": "CLE",
+   "home": false,
+   "date": "2026-11-29"
+  },
+  "rank": 12
+ },
+ {
+  "team": "PHI",
+  "name": "Philadelphia 76ers",
+  "wins": 16,
+  "losses": 5,
+  "elo": 1557.5,
+  "win10": 0.7,
+  "margin10": -0.8,
+  "streak": -1,
+  "form3": "WWL",
+  "next": {
+   "opp": "MEM",
+   "home": true,
+   "date": "2026-12-01"
+  },
+  "rank": 13
+ },
+ {
+  "team": "CLE",
+  "name": "Cleveland Cavaliers",
+  "wins": 9,
+  "losses": 10,
+  "elo": 1540.2,
+  "win10": 0.4,
+  "margin10": -3.4,
+  "streak": -2,
+  "form3": "WLL",
+  "next": {
+   "opp": "MIA",
+   "home": true,
+   "date": "2026-11-29"
+  },
+  "rank": 14
+ },
+ {
+  "team": "PHX",
+  "name": "Phoenix Suns",
+  "wins": 9,
+  "losses": 9,
+  "elo": 1518.3,
+  "win10": 0.6,
+  "margin10": 2.5,
+  "streak": -2,
+  "form3": "WLL",
+  "next": {
+   "opp": "UTA",
+   "home": false,
+   "date": "2026-11-29"
+  },
+  "rank": 15
+ },
+ {
+  "team": "MEM",
+  "name": "Memphis Grizzlies",
+  "wins": 15,
+  "losses": 5,
+  "elo": 1512.1,
+  "win10": 0.8,
+  "margin10": 11.2,
+  "streak": 3,
+  "form3": "WWW",
+  "next": {
+   "opp": "LAL",
+   "home": true,
+   "date": "2026-11-29"
+  },
+  "rank": 16
+ },
+ {
+  "team": "DAL",
+  "name": "Dallas Mavericks",
+  "wins": 12,
+  "losses": 7,
+  "elo": 1492.3,
+  "win10": 0.7,
+  "margin10": 1.1,
+  "streak": 5,
+  "form3": "WWW",
+  "next": {
+   "opp": "BOS",
+   "home": true,
+   "date": "2026-11-30"
+  },
+  "rank": 17
+ },
+ {
+  "team": "ORL",
+  "name": "Orlando Magic",
+  "wins": 8,
+  "losses": 10,
+  "elo": 1489.5,
+  "win10": 0.6,
+  "margin10": 1.7,
+  "streak": 1,
+  "form3": "LLW",
+  "next": {
+   "opp": "DET",
+   "home": false,
+   "date": "2026-11-29"
+  },
+  "rank": 18
+ },
+ {
+  "team": "TOR",
+  "name": "Toronto Raptors",
+  "wins": 7,
+  "losses": 11,
+  "elo": 1485.8,
+  "win10": 0.3,
+  "margin10": -1.3,
+  "streak": 1,
+  "form3": "WLW",
+  "next": {
+   "opp": "DEN",
+   "home": true,
+   "date": "2026-11-29"
+  },
+  "rank": 19
+ },
+ {
+  "team": "GSW",
+  "name": "Golden State Warriors",
+  "wins": 10,
+  "losses": 9,
+  "elo": 1464.3,
+  "win10": 0.4,
+  "margin10": -6.0,
+  "streak": -1,
+  "form3": "WWL",
+  "next": {
+   "opp": "LAC",
+   "home": true,
+   "date": "2026-11-29"
+  },
+  "rank": 20
+ },
+ {
+  "team": "CHA",
+  "name": "Charlotte Hornets",
+  "wins": 4,
+  "losses": 14,
+  "elo": 1439.4,
+  "win10": 0.1,
+  "margin10": -7.8,
+  "streak": -7,
+  "form3": "LLL",
+  "next": {
+   "opp": "LAL",
+   "home": false,
+   "date": "2025-01-09",
+   "p_win": 0.2556,
+   "votes": 0,
+   "n_models": 4,
+   "verdict": "FAVORITO"
+  },
+  "rank": 21
+ },
+ {
+  "team": "CHI",
+  "name": "Chicago Bulls",
+  "wins": 7,
+  "losses": 12,
+  "elo": 1416.8,
+  "win10": 0.6,
+  "margin10": 4.0,
+  "streak": 3,
+  "form3": "WWW",
+  "next": {
+   "opp": "NYK",
+   "home": true,
+   "date": "2026-12-01"
+  },
+  "rank": 22
+ },
+ {
+  "team": "LAC",
+  "name": "Los Angeles Clippers",
+  "wins": 4,
+  "losses": 14,
+  "elo": 1414.7,
+  "win10": 0.3,
+  "margin10": -7.6,
+  "streak": -6,
+  "form3": "LLL",
+  "next": {
+   "opp": "CHA",
+   "home": true,
+   "date": "2025-01-11",
+   "p_win": 0.7672,
+   "votes": 4,
+   "n_models": 4,
+   "verdict": "FAVORITO"
+  },
+  "rank": 23
+ },
+ {
+  "team": "NOP",
+  "name": "New Orleans Pelicans",
+  "wins": 6,
+  "losses": 14,
+  "elo": 1356.3,
+  "win10": 0.2,
+  "margin10": -14.8,
+  "streak": 1,
+  "form3": "LLW",
+  "next": {
+   "opp": "POR",
+   "home": false,
+   "date": "2026-11-29"
+  },
+  "rank": 24
+ },
+ {
+  "team": "IND",
+  "name": "Indiana Pacers",
+  "wins": 6,
+  "losses": 14,
+  "elo": 1353.4,
+  "win10": 0.3,
+  "margin10": -4.6,
+  "streak": -2,
+  "form3": "WLL",
+  "next": {
+   "opp": "CLE",
+   "home": false,
+   "date": "2026-12-01"
+  },
+  "rank": 25
+ },
+ {
+  "team": "UTA",
+  "name": "Utah Jazz",
+  "wins": 3,
+  "losses": 17,
+  "elo": 1327.9,
+  "win10": 0.2,
+  "margin10": -3.9,
+  "streak": -4,
+  "form3": "LLL",
+  "next": {
+   "opp": "PHX",
+   "home": true,
+   "date": "2026-11-29"
+  },
+  "rank": 26
+ },
+ {
+  "team": "WAS",
+  "name": "Washington Wizards",
+  "wins": 7,
+  "losses": 13,
+  "elo": 1325.4,
+  "win10": 0.3,
+  "margin10": -8.4,
+  "streak": -2,
+  "form3": "WLL",
+  "next": {
+   "opp": "CHA",
+   "home": false,
+   "date": "2026-11-30"
+  },
+  "rank": 27
+ },
+ {
+  "team": "MIL",
+  "name": "Milwaukee Bucks",
+  "wins": 3,
+  "losses": 18,
+  "elo": 1321.5,
+  "win10": 0.2,
+  "margin10": -5.5,
+  "streak": 1,
+  "form3": "LLW",
+  "next": {
+   "opp": "SAS",
+   "home": true,
+   "date": "2026-11-30"
+  },
+  "rank": 28
+ },
+ {
+  "team": "BKN",
+  "name": "Brooklyn Nets",
+  "wins": 5,
+  "losses": 14,
+  "elo": 1314.0,
+  "win10": 0.3,
+  "margin10": -10.7,
+  "streak": 1,
+  "form3": "WLW",
+  "next": {
+   "opp": "OKC",
+   "home": true,
+   "date": "2026-11-30"
+  },
+  "rank": 29
+ },
+ {
+  "team": "SAC",
+  "name": "Sacramento Kings",
+  "wins": 2,
+  "losses": 16,
+  "elo": 1301.6,
+  "win10": 0.1,
+  "margin10": -12.0,
+  "streak": -2,
+  "form3": "WLL",
+  "next": {
+   "opp": "MIN",
+   "home": true,
+   "date": "2026-11-29"
+  },
+  "rank": 30
+ }
+]

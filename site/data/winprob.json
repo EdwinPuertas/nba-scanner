@@ -1,0 +1,341 @@
+{
+ "generated_at": "2026-11-29T22:54:45+00:00",
+ "models": [
+  "bayes",
+  "markov",
+  "arboles",
+  "transformer"
+ ],
+ "weights": {
+  "bayes": 0.4328,
+  "markov": 0.1464,
+  "arboles": 0.2961,
+  "transformer": 0.1247
+ },
+ "card": {
+  "trained_at": "2026-11-29T22:54:44+00:00",
+  "n_train_val": 2333,
+  "n_val": 584,
+  "n_full": 2917,
+  "val_from": "2026-03-16",
+  "models": {
+   "bayes": {
+    "description": "Naive Bayes gaussiano calibrado sobre 6 features poco correlacionadas",
+    "logloss": 0.5972408812269817,
+    "brier": 0.2044920326585613,
+    "accuracy": 0.6883561643835616,
+    "val_s": 1.32,
+    "full_s": 1.1
+   },
+   "markov": {
+    "description": "Cadena de Markov de orden 3 sobre la forma W/L, combinada con log5",
+    "logloss": 0.640594484609291,
+    "brier": 0.22472195330251032,
+    "accuracy": 0.6386986301369864,
+    "val_s": 0.0,
+    "full_s": 0.01
+   },
+   "arboles": {
+    "description": "Gradient boosting de árboles (HistGradientBoosting)",
+    "logloss": 0.6124164209598244,
+    "brier": 0.211241027914514,
+    "accuracy": 0.6695205479452054,
+    "val_s": 1.57,
+    "full_s": 1.27
+   },
+   "transformer": {
+    "description": "Encoder Transformer (2 capas, 4 cabezas) sobre los últimos 10 partidos de cada equipo",
+    "logloss": 0.6470048151808854,
+    "brier": 0.22277813903397733,
+    "accuracy": 0.6626712328767124,
+    "val_s": 9.74,
+    "full_s": 11.82
+   }
+  },
+  "ensamble": {
+   "logloss": 0.5907647874704457,
+   "brier": 0.2020352282561922,
+   "accuracy": 0.6832191780821918,
+   "accuracy_voto_duro": 0.6883561643835616,
+   "weights": {
+    "bayes": 0.4328,
+    "markov": 0.1464,
+    "arboles": 0.2961,
+    "transformer": 0.1247
+   }
+  },
+  "baselines": {
+   "elo": {
+    "logloss": 0.5775359568745135,
+    "brier": 0.19727178605616047,
+    "accuracy": 0.7037671232876712
+   },
+   "siempre_local": {
+    "accuracy": 0.5445205479452054,
+    "logloss": 0.6891777673144802,
+    "brier": 0.24801792081065868
+   }
+  },
+  "skipped": [],
+  "failed": {}
+ },
+ "rules": [
+  {
+   "name": "visitante_cansado",
+   "text": "regla visitante_cansado:\n  ∀ p, e: Visitante(e, p) ∧ BackToBack(e, p) ∧ ¬BackToBack(Rival(e, p), p) → ajustar(e, p, -0.02)",
+   "fired": 0
+  },
+  {
+   "name": "baja_importante",
+   "text": "regla baja_importante:\n  ∀ p, e: Lesionado(e, p) → ajustar(e, p, -0.04), bandera(p, \"BAJA IMPORTANTE\")",
+   "fired": 0
+  },
+  {
+   "name": "modelos_en_desacuerdo",
+   "text": "regla modelos_en_desacuerdo:\n  ∀ p: Desacuerdo(p) > 0.20 → bandera(p, \"MODELOS EN DESACUERDO\")",
+   "fired": 4
+  },
+  {
+   "name": "voto_dividido",
+   "text": "regla voto_dividido:\n  ∀ p, e: Local(e, p) ∧ Votos(e, p) = Votos(Rival(e, p), p) → bandera(p, \"VOTO DIVIDIDO\")",
+   "fired": 1
+  },
+  {
+   "name": "favorito_en_caida",
+   "text": "regla favorito_en_caida:\n  ∀ p, e: Favorito(e, p) ∧ EnCaida(e, p) → bandera(p, \"FAVORITO EN MALA RACHA\")",
+   "fired": 0
+  },
+  {
+   "name": "partido_parejo",
+   "text": "regla partido_parejo:\n  ∀ p, e: Local(e, p) ∧ Prob(e, p) ≥ 0.45 ∧ Prob(e, p) ≤ 0.55 → veredicto(p, \"PAREJO\")",
+   "fired": 0
+  },
+  {
+   "name": "favorito",
+   "text": "regla favorito:\n  ∀ p, e: Prob(e, p) > 0.55 ∧ Votos(e, p) > Votos(Rival(e, p), p) → veredicto(p, \"FAVORITO\")",
+   "fired": 3
+  },
+  {
+   "name": "favorito_claro",
+   "text": "regla favorito_claro:\n  ∀ p, e: Prob(e, p) ≥ 0.68 ∧ Votos(e, p) = Modelos(p) ∧ Desacuerdo(p) ≤ 0.20 → veredicto(p, \"FAVORITO CLARO\")",
+   "fired": 0
+  }
+ ],
+ "games": [
+  {
+   "game_id": "401705090",
+   "date": "2025-01-09",
+   "home": "LAL",
+   "away": "CHA",
+   "models": {
+    "bayes": 0.7588815778583504,
+    "markov": 0.6024834155468618,
+    "arboles": 0.7351784207371926,
+    "transformer": 0.8823754787445068
+   },
+   "p_home": 0.7443660715128774,
+   "votes_home": 4,
+   "votes_away": 0,
+   "n_models": 4,
+   "disagreement": 0.27989206319764504,
+   "context": {
+    "home_elo": 1496.0645396606626,
+    "away_elo": 1360.6430861102635,
+    "elo_diff": 205.42145355039906,
+    "home_rest": 2.0,
+    "away_rest": 2.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_win10": 0.6,
+    "away_win10": 0.1,
+    "home_streak": -2.0,
+    "away_streak": 1.0,
+    "home_form3": "WLL",
+    "away_form3": "LLW"
+   },
+   "injuries": {
+    "LAL": false,
+    "CHA": false
+   },
+   "p_home_models": 0.7443660715128774,
+   "flags": [
+    "MODELOS EN DESACUERDO"
+   ],
+   "fired": [
+    "modelos_en_desacuerdo",
+    "favorito(LAL)"
+   ],
+   "verdict": "FAVORITO",
+   "verdict_rule": "favorito"
+  },
+  {
+   "game_id": "401705098",
+   "date": "2025-01-11",
+   "home": "ATL",
+   "away": "HOU",
+   "models": {
+    "bayes": 0.37547226799611305,
+    "markov": 0.4684014869888475,
+    "arboles": 0.4317927702515146,
+    "transformer": 0.2007138729095459
+   },
+   "p_home": 0.3839612345071789,
+   "votes_home": 0,
+   "votes_away": 4,
+   "n_models": 4,
+   "disagreement": 0.2676876140793016,
+   "context": {
+    "home_elo": 1484.2437545000196,
+    "away_elo": 1592.1968748058262,
+    "elo_diff": -37.95312030580658,
+    "home_rest": 2.0,
+    "away_rest": 2.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_win10": 0.5,
+    "away_win10": 0.7,
+    "home_streak": -1.0,
+    "away_streak": 3.0,
+    "home_form3": "LWL",
+    "away_form3": "WWW"
+   },
+   "injuries": {
+    "ATL": false,
+    "HOU": false
+   },
+   "p_home_models": 0.3839612345071789,
+   "flags": [
+    "MODELOS EN DESACUERDO"
+   ],
+   "fired": [
+    "modelos_en_desacuerdo",
+    "favorito(HOU)"
+   ],
+   "verdict": "FAVORITO",
+   "verdict_rule": "favorito"
+  },
+  {
+   "game_id": "401705103",
+   "date": "2025-01-11",
+   "home": "LAL",
+   "away": "SAS",
+   "models": {
+    "bayes": 0.6480164095051664,
+    "markov": 0.6811960525961979,
+    "arboles": 0.4681995620591064,
+    "transformer": 0.44365769624710083
+   },
+   "p_home": 0.5741466091816343,
+   "votes_home": 2,
+   "votes_away": 2,
+   "n_models": 4,
+   "disagreement": 0.23753835634909704,
+   "context": {
+    "home_elo": 1496.0645396606626,
+    "away_elo": 1477.488826245099,
+    "elo_diff": 88.57571341556354,
+    "home_rest": 4.0,
+    "away_rest": 3.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_win10": 0.6,
+    "away_win10": 0.4,
+    "home_streak": -2.0,
+    "away_streak": -3.0,
+    "home_form3": "WLL",
+    "away_form3": "LLL"
+   },
+   "injuries": {
+    "LAL": false,
+    "SAS": false
+   },
+   "p_home_models": 0.5741466091816343,
+   "flags": [
+    "MODELOS EN DESACUERDO",
+    "VOTO DIVIDIDO"
+   ],
+   "fired": [
+    "modelos_en_desacuerdo",
+    "voto_dividido(LAL)"
+   ]
+  },
+  {
+   "game_id": "401705104",
+   "date": "2025-01-11",
+   "home": "LAC",
+   "away": "CHA",
+   "models": {
+    "bayes": 0.745151158870504,
+    "markov": 0.6024834155468618,
+    "arboles": 0.8361136358679441,
+    "transformer": 0.8735228180885315
+   },
+   "p_home": 0.7672065365913527,
+   "votes_home": 4,
+   "votes_away": 0,
+   "n_models": 4,
+   "disagreement": 0.2710394025416697,
+   "context": {
+    "home_elo": 1517.6169370759374,
+    "away_elo": 1360.6430861102635,
+    "elo_diff": 226.97385096567382,
+    "home_rest": 3.0,
+    "away_rest": 4.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_win10": 0.5,
+    "away_win10": 0.1,
+    "home_streak": -2.0,
+    "away_streak": 1.0,
+    "home_form3": "WLL",
+    "away_form3": "LLW"
+   },
+   "injuries": {
+    "LAC": false,
+    "CHA": false
+   },
+   "p_home_models": 0.7672065365913527,
+   "flags": [
+    "MODELOS EN DESACUERDO"
+   ],
+   "fired": [
+    "modelos_en_desacuerdo",
+    "favorito(LAC)"
+   ],
+   "verdict": "FAVORITO",
+   "verdict_rule": "favorito"
+  }
+ ],
+ "team_names": {
+  "ATL": "Atlanta Hawks",
+  "BOS": "Boston Celtics",
+  "BKN": "Brooklyn Nets",
+  "CHA": "Charlotte Hornets",
+  "CHI": "Chicago Bulls",
+  "CLE": "Cleveland Cavaliers",
+  "DAL": "Dallas Mavericks",
+  "DEN": "Denver Nuggets",
+  "DET": "Detroit Pistons",
+  "GSW": "Golden State Warriors",
+  "HOU": "Houston Rockets",
+  "IND": "Indiana Pacers",
+  "LAC": "Los Angeles Clippers",
+  "LAL": "Los Angeles Lakers",
+  "MEM": "Memphis Grizzlies",
+  "MIA": "Miami Heat",
+  "MIL": "Milwaukee Bucks",
+  "MIN": "Minnesota Timberwolves",
+  "NOP": "New Orleans Pelicans",
+  "NYK": "New York Knicks",
+  "OKC": "Oklahoma City Thunder",
+  "ORL": "Orlando Magic",
+  "PHI": "Philadelphia 76ers",
+  "PHX": "Phoenix Suns",
+  "POR": "Portland Trail Blazers",
+  "SAC": "Sacramento Kings",
+  "SAS": "San Antonio Spurs",
+  "TOR": "Toronto Raptors",
+  "UTA": "Utah Jazz",
+  "WAS": "Washington Wizards"
+ }
+}
