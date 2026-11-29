@@ -23,9 +23,11 @@ import os
 import time
 import traceback
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 from agents.teams import TEAMS
+
+TEAM_NAMES = {v: k for k, v in TEAMS.items() if not k.startswith("LA ")}
 from core.registry import CHECKS, CONNECTORS, FLAGS, autodiscover
 from rules.engine import evaluate, load_config, validate_config
 
@@ -216,14 +218,14 @@ def agent_reglas(run: Run):
     props = []
     if run.state["line_kind"] == "proxy":
         sched = run.state.get("schedule") or {}
-        pool = nxt[nxt["min_l10"] >= 20]
+        pool = nxt[nxt["min_l10"] >= run.state.get("min_minutes", 15)]
         if sched:
             # Solo jugadores cuyo equipo juega en la próxima fecha del calendario
             slate = min(v["date"] for v in sched.values())
             teams = {t for t, v in sched.items() if v["date"] == slate}
             pool = pool[pool["TEAM_ABBREVIATION"].isin(teams)]
             run.state["slate_date"] = slate
-            run.log("reglas", f"jornada {slate}: {len(teams)} equipos, {len(pool)} jugadores con ≥20 min")
+            run.log("reglas", f"jornada {slate}: {len(teams)} equipos, {len(pool)} jugadores con ≥{run.state.get('min_minutes', 15)} min")
         top = pool.sort_values("s_l10", ascending=False).head(run.state["max_props"])
         for r in top.to_dict("records"):
             g = sched.get(r["TEAM_ABBREVIATION"], {})
@@ -273,6 +275,77 @@ def agent_backtest(run: Run):
     return {"records": m["n_games"], "detail": f"MAE {m['mae_model']:.2f} · Brier {m['brier']:.3f}"}
 
 
+# ---------------------------------------------------------------- probabilidad de victoria
+
+def agent_historial(run: Run):
+    if run.state.get("skip_winprob"):
+        return {"status": "skipped", "records": 0, "detail": "omitido"}
+    if run.state.get("data_source") == "synthetic":
+        from data.synthetic import games_from_players  # demo sin red
+        games = games_from_players()
+        run.log("historial", "sin fuente real: uso partidos sintéticos", "warn")
+        run.state["games"] = games
+        return {"status": "warn", "records": len(games), "detail": "partidos sintéticos"}
+    conn = CONNECTORS.get("espn_games")()
+    games = conn.fetch()
+    st = conn.last_fetch_stats
+    run.state["games"] = games
+    seasons = sorted(int(x) for x in games["season"].dropna().unique())
+    run.log("historial", f"{len(games)} partidos, temporadas {seasons}, {st['days_requested']} días consultados en paralelo"
+            + (f", {len(st['errors'])} días con error" if st["errors"] else ""), "warn" if st["errors"] else "info")
+    return {"records": int(len(games)), "detail": f"temporadas {seasons[0]}–{seasons[-1]}" if seasons else ""}
+
+
+def agent_modelos(run: Run):
+    if "games" not in run.state:
+        return {"status": "skipped", "records": 0, "detail": "sin historial"}
+    from model.winprob.features import build
+    from model.winprob.train import train_and_predict
+    feats, team_state, seqs = build(run.state["games"])
+    run.state["team_state"] = team_state
+    res = train_and_predict(feats, seqs)
+    run.state["winprob"] = res
+    card = res["card"]
+    for n, m in card["models"].items():
+        run.log("modelos", f"{n}: log-loss {m['logloss']:.3f} · acierto {m['accuracy']:.1%} · {m.get('val_s', 0)} s")
+    e = card["ensamble"]
+    run.log("modelos", f"ensamble: log-loss {e['logloss']:.3f} · acierto {e['accuracy']:.1%} · Elo solo {card['baselines']['elo']['logloss']:.3f}",
+            "good" if e["logloss"] <= card["baselines"]["elo"]["logloss"] else "warn")
+    if card["skipped"]:
+        run.log("modelos", f"omitidos: {', '.join(card['skipped'])} (falta la librería)", "warn")
+    return {"status": "warn" if card["skipped"] else "ok", "records": card["n_full"],
+            "detail": f"{len(res['models'])} modelos en paralelo · ensamble log-loss {e['logloss']:.3f}"}
+
+
+def agent_logica(run: Run):
+    if "winprob" not in run.state:
+        return {"status": "skipped", "records": 0, "detail": "sin modelos"}
+    from logic.fol import apply_rules, load
+    rules = load(os.path.join(ROOT, "logic", "rules.fol"))
+    games = run.state["winprob"]["games"]
+    # solo la próxima ventana de 3 días
+    if games:
+        first = min(g["date"] for g in games)
+        last = (datetime.fromisoformat(first) + timedelta(days=2)).date().isoformat()
+        games = [g for g in games if g["date"] <= last]
+    injured = {}
+    for r in run.state.get("injuries", {}).values():
+        if str(r.get("status", "")).lower() == "out" and str(r.get("impact", "")).lower() in ("alta", "high"):
+            injured[r.get("team")] = True
+    for g in games:
+        g["injuries"] = {t: injured.get(t, False) for t in (g["home"], g["away"])}
+    apply_rules(rules, games)
+    run.state["winprob_games"] = games
+    run.state["fol_rules"] = [{"name": r.name, "text": r.text, "fired": r.fired} for r in rules]
+    fired = sum(r.fired for r in rules)
+    for g in games[:10]:
+        fav = g["home"] if g["p_home"] >= 0.5 else g["away"]
+        p = max(g["p_home"], 1 - g["p_home"])
+        run.log("logica", f"{g['away']} @ {g['home']}: {fav} {p:.0%} · votos {g['votes_home']}-{g['votes_away']}"
+                + (f" · {g.get('verdict')}" if g.get("verdict") else ""), "good" if p >= 0.65 else "info")
+    return {"records": len(games), "detail": f"{len(rules)} reglas FOL · {fired} disparos"}
+
+
 # ---------------------------------------------------------------- publicación
 
 def load_history() -> list:
@@ -288,6 +361,67 @@ def load_history() -> list:
     except Exception:
         pass
     return []
+
+
+def build_players(run: Run) -> list:
+    """Todos los jugadores de la temporada actual con sus promedios."""
+    df = run.state.get("df")
+    if df is None or len(df) == 0:
+        return []
+    cur = df[df["SEASON"] == df["SEASON"].max()]
+    agg = (cur.sort_values("GAME_DATE").groupby("PLAYER_ID")
+           .agg(name=("PLAYER_NAME", "last"), team=("TEAM_ABBREVIATION", "last"), gp=("GAME_ID", "nunique"),
+                min=("MIN", "mean"), pts=("PTS", "mean"), reb=("REB", "mean"), ast=("AST", "mean"),
+                fg3m=("FG3M", "mean"), last=("GAME_DATE", "max")).reset_index())
+    last5 = cur.sort_values("GAME_DATE").groupby("PLAYER_ID").tail(5).groupby("PLAYER_ID")["PTS"].mean()
+    agg["pts_l5"] = agg["PLAYER_ID"].map(last5)
+    props = {v["player"]: v for v in run.state.get("verdicts", [])}
+    out = []
+    for r in agg.sort_values("pts", ascending=False).to_dict("records"):
+        v = props.get(r["name"])
+        out.append({"id": int(r["PLAYER_ID"]), "name": r["name"], "team": r["team"], "gp": int(r["gp"]),
+                    "min": round(r["min"], 1), "pts": round(r["pts"], 1), "reb": round(r["reb"], 1),
+                    "ast": round(r["ast"], 1), "fg3m": round(r["fg3m"], 1), "pts_l5": round(r["pts_l5"], 1),
+                    "last_game": str(pd_date(r["last"])),
+                    "prop": {"line": v["line"], "side": v["side"], "score": v["score"], "verdict": v["verdict"]} if v else None})
+    return out
+
+
+def pd_date(x):
+    try:
+        return x.date()
+    except AttributeError:
+        return x
+
+
+def build_teams(run: Run) -> list:
+    """Los 30 equipos: récord, Elo, forma, racha, próximo partido y su probabilidad."""
+    ts = run.state.get("team_state", {})
+    sched = run.state.get("schedule", {})
+    games = run.state.get("winprob_games", [])
+    nextp = {}
+    for g in games:
+        for t, p in ((g["home"], g["p_home"]), (g["away"], 1 - g["p_home"])):
+            if t not in nextp:
+                nextp[t] = {"opp": g["away"] if t == g["home"] else g["home"], "home": t == g["home"],
+                            "date": g["date"], "p_win": round(p, 4),
+                            "votes": g["votes_home"] if t == g["home"] else g["votes_away"],
+                            "n_models": g["n_models"], "verdict": g.get("verdict")}
+    teams = sorted(set(ts) | set(sched) | set(TEAM_NAMES))
+    out = []
+    for t in teams:
+        if t not in TEAM_NAMES:
+            continue
+        s = ts.get(t, {})
+        nx = nextp.get(t) or ({"opp": sched[t]["opp"], "home": sched[t]["home"], "date": sched[t]["date"]} if t in sched else None)
+        out.append({"team": t, "name": TEAM_NAMES.get(t, t), "wins": s.get("wins"), "losses": s.get("losses"),
+                    "elo": round(s["elo"], 1) if "elo" in s else None, "win10": s.get("win10"),
+                    "margin10": round(s["margin10"], 1) if "margin10" in s else None,
+                    "streak": s.get("streak"), "form3": s.get("form3"), "next": nx})
+    out.sort(key=lambda x: -(x["elo"] or 0))
+    for i, x in enumerate(out, 1):
+        x["rank"] = i
+    return out
 
 
 def publish(run: Run):
@@ -335,6 +469,15 @@ def publish(run: Run):
              "history.json": history}
     if "backtest" in run.state:
         files["backtest.json"] = run.state["backtest"]
+    files["players.json"] = build_players(run)
+    files["teams.json"] = build_teams(run)
+    if "winprob" in run.state:
+        files["winprob.json"] = {
+            "generated_at": now(), "models": run.state["winprob"]["models"],
+            "weights": run.state["winprob"]["weights"], "card": run.state["winprob"]["card"],
+            "rules": run.state.get("fol_rules", []), "games": run.state.get("winprob_games", []),
+            "team_names": TEAM_NAMES,
+        }
     for name, obj in files.items():
         with open(os.path.join(SITE_DATA, name), "w", encoding="utf-8") as f:
             json.dump(clean(obj), f, ensure_ascii=False, indent=1, default=str)
@@ -346,13 +489,16 @@ def main(argv=None) -> int:
     ap.add_argument("--source", default=os.environ.get("STATS_SOURCE", "espn"))
     ap.add_argument("--seasons", nargs="+", default=os.environ.get("NBA_SEASONS", "2024-25 2025-26").split())
     ap.add_argument("--stat", default=os.environ.get("PROP_STAT", "PTS"))
-    ap.add_argument("--max-props", type=int, default=60)
+    ap.add_argument("--max-props", type=int, default=int(os.environ.get("MAX_PROPS", "500")))
+    ap.add_argument("--min-minutes", type=float, default=15)
+    ap.add_argument("--skip-winprob", action="store_true")
     ap.add_argument("--max-events", type=int, default=int(os.environ.get("ODDS_MAX_EVENTS", "5")))
     ap.add_argument("--skip-backtest", action="store_true")
     a = ap.parse_args(argv)
 
     run = Run()
     run.state.update(source=a.source, seasons=a.seasons, stat=a.stat, max_props=a.max_props,
+                     min_minutes=a.min_minutes, skip_winprob=a.skip_winprob,
                      max_events=a.max_events, skip_backtest=a.skip_backtest)
     run.log("runner", f"inicio · fuente {a.source} · stat {a.stat}")
     pipeline = [
@@ -362,6 +508,9 @@ def main(argv=None) -> int:
         ("proyeccion", "Proyecta μ y σ por jugador", agent_proyeccion, True),
         ("mercado", "Trae líneas de props", agent_mercado, True),
         ("reglas", "Puntaje, veredicto y banderas", agent_reglas, True),
+        ("historial", "Historial de partidos (ESPN, en paralelo)", agent_historial, False),
+        ("modelos", "Entrena Bayes, Markov, Árboles y Transformer en paralelo", agent_modelos, False),
+        ("logica", "Ensamble con votación + reglas FOL", agent_logica, False),
         ("backtest", "Walk-forward y calibración", agent_backtest, False),
     ]
     code = 0

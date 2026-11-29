@@ -1,4 +1,4 @@
-# NBA Props Scanner
+# NBA Scanner
 
 Proyecto académico que evalúa props de jugadores de la NBA (puntos, rebotes, asistencias…). Siete agentes descargan los datos, calculan features sin fuga de información, proyectan a cada jugador y pasan cada línea por reglas transparentes. El resultado es un **puntaje de 0 a 100** y un **veredicto**: FUERTE, VALOR, NEUTRO o EVITAR. Todo se ve en un **panel de monitoreo de agentes** desplegado en Vercel.
 
@@ -27,6 +27,15 @@ Proyecto académico que evalúa props de jugadores de la NBA (puntos, rebotes, a
 - **Reglas transparentes**: pesos, umbrales y banderas en [docs/scoring.md](docs/scoring.md).
 - **Validación**: walk-forward mensual y prueba automática de fuga. Ver [docs/arquitectura.md](docs/arquitectura.md).
 
+## Probabilidad de victoria por equipo
+
+- **Historial**: `connectors/espn_games.py` descarga en paralelo los resultados de 3 temporadas (`NBA_HISTORY_SEASONS`) del scoreboard de ESPN, con caché incremental.
+- **Features sin fuga** (`model/winprob/features.py`): Elo previo al partido con ventaja de local y regresión entre temporadas, forma en los últimos 10, margen, racha, descanso, back-to-back y la secuencia de los últimos 10 partidos de cada equipo.
+- **Cuatro modelos entrenados en paralelo** (`model/winprob/train.py`, un proceso por modelo):
+  Bayes (Naive Bayes calibrado), Markov (cadena de orden 3 sobre la forma W/L), Árboles (gradient boosting) y Transformer (PyTorch, 2 capas × 4 cabezas).
+- **Ensamble con votación**: voto suave ponderado por log-loss de validación y voto duro (cuántos modelos eligen a cada equipo). Se compara siempre contra la línea base de Elo.
+- **Capa lógica** (`logic/`): modelos entrenados + reglas en **lógica de primer orden** que puedes leer y editar en `logic/rules.fol`. Guía y vocabulario en [logic/README.md](logic/README.md).
+
 ## Despliegue (Vercel + GitHub Actions)
 
 - **Vercel** sirve el panel (`site/`) según `vercel.json`, sin build.
@@ -46,7 +55,7 @@ Configuración (una vez):
 
 ```bash
 pip install -r requirements.txt
-python -m unittest discover -s tests -t .          # 31 tests
+python -m unittest discover -s tests -t .          # 54 tests
 python -m agents.runner --source synthetic         # corre los agentes y escribe site/data/
 cd site && python -m http.server 8000              # abre http://localhost:8000
 python -m rules.cli examples/over-claro.json       # evalúa un prop desde JSON
@@ -65,18 +74,19 @@ python -m bot.telegram_bot --snapshot out/snapshot_PTS.json
 ## Estructura
 
 ```
-agents/      orquestador con telemetría (7 agentes)
+agents/      orquestador con telemetría (10 agentes)
 connectors/  fuentes de datos enchufables
 core/        registro de plugins
+logic/       reglas FOL editables + modelos entrenados
 rules/       motor, config.json, checks/, flags/, CLI
 market/      cuotas, margen, equilibrio, Kelly
-model/       features sin fuga y proyección (reglas | ml)
+model/       features sin fuga, proyección de props y winprob/ (4 modelos + ensamble)
 backtest/    walk-forward y métricas
 bot/         bot de Telegram (stdlib)
 data/        lector nba_api, generador sintético
 site/        panel de monitoreo (index.html + data/)
 examples/    props con el veredicto esperado
-tests/       31 tests (incluye fuga, plugins y corrida completa)
+tests/       54 tests (fuga, plugins, FOL, modelos, corrida completa)
 docs/        arquitectura, puntaje, plugins
 ```
 

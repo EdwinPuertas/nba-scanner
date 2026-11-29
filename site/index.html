@@ -71,7 +71,7 @@ h1 em{font-style:normal;color:var(--accent)}
 .search a{background:var(--accent);color:#fff;font-weight:700;letter-spacing:.16em;font-size:11px;text-decoration:none;padding:0 20px;display:flex;align-items:center}
 .steps{margin-top:28px}
 .steps .row{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
-.pipe{display:grid;grid-template-columns:repeat(7,1fr);gap:0;position:relative}
+.pipe{display:grid;grid-template-columns:repeat(var(--n,7),1fr);gap:0;position:relative}
 .pipe::before{content:"";position:absolute;left:7%;right:7%;top:13px;border-top:1px dashed var(--line2)}
 .pn{text-align:center;position:relative}
 .pn .c{width:27px;height:27px;border-radius:50%;margin:0 auto 7px;border:1px solid var(--line2);background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:700}
@@ -170,6 +170,34 @@ tr.dt td{background:rgba(6,10,20,.6);padding:14px 18px}
 .hbars .b{height:10px;background:var(--line)} .hbars .b i{display:block;height:100%}
 .calib svg{width:100%;max-width:440px;height:auto;display:block;margin:10px auto 0}
 .code{background:var(--bg);border:1px solid var(--line);padding:10px 12px;font-size:11.5px;color:#aab6cf;margin-top:12px;white-space:pre-wrap}
+
+/* victoria */
+.mstrip{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:16px}
+.ms{border:1px solid var(--line);background:var(--panel);padding:12px;border-top:2px solid var(--mc,var(--accent))}
+.ms .n{font-weight:800;letter-spacing:.14em;font-size:11px;text-transform:uppercase}
+.ms .v{font-size:20px;font-weight:800;margin:4px 0 2px}
+.ms .d{font-size:10.5px;color:var(--muted)}
+.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px}
+.gm{border:1px solid var(--line);background:var(--panel);padding:14px}
+.gm .top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}
+.gm .teams{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;text-align:center}
+.gm .tm .ab{font-size:22px;font-weight:800;letter-spacing:.06em}
+.gm .tm .fn{font-size:10px;color:var(--muted);min-height:26px}
+.gm .tm .pc{font-size:26px;font-weight:800}
+.gm .at{color:var(--dim);font-size:12px}
+.split{display:flex;height:8px;margin:10px 0 12px;border:1px solid var(--line2)}
+.split i{display:block;height:100%}
+.mrow{display:grid;grid-template-columns:86px 1fr 44px 14px;gap:8px;align-items:center;font-size:11px;margin:5px 0}
+.mrow .bar{position:relative;height:6px;background:rgba(255,77,94,.35)}
+.mrow .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--accent)}
+.mrow .bar::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;border-left:1px dashed var(--dim)}
+.vote{width:10px;height:10px;border-radius:50%}
+.gm .foot{border-top:1px dashed var(--line);margin-top:10px;padding-top:8px;font-size:10.5px;color:var(--muted)}
+.fol{background:var(--bg);border:1px solid var(--line);padding:10px 12px;font-size:11.5px;white-space:pre-wrap;color:#c8d3ea;margin:6px 0 0}
+.folr{padding:10px 0;border-bottom:1px dashed var(--line)}
+.folr:last-child{border-bottom:0}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.tools input,.tools select{font:inherit;font-size:12px;background:var(--panel);color:var(--text);border:1px solid var(--line2);padding:8px 10px}
 /* kpis */
 .kpis{display:grid;grid-template-columns:repeat(6,1fr);border:1px solid var(--line);background:var(--panel);margin:48px 0 0}
 .kpi{padding:14px 16px;border-right:1px solid var(--line);position:relative;min-height:104px}
@@ -221,7 +249,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;colo
       <div><div class="n">NBA PROPS<span> SCANNER</span></div><div class="s">MONITOR DE AGENTES · PROYECTO ACADÉMICO</div></div>
     </a>
     <nav aria-label="Secciones">
-      <a href="#agentes">AGENTES</a><a href="#veredictos">VEREDICTOS</a><a href="#reglas">REGLAS</a><a href="#backtest">BACKTEST</a>
+      <a href="#victoria">VICTORIA</a><a href="#equipos">EQUIPOS</a><a href="#jugadores">JUGADORES</a><a href="#veredictos">PROPS</a><a href="#agentes">AGENTES</a><a href="#reglas">REGLAS</a><a href="#backtest">BACKTEST</a>
     </nav>
     <div class="hdr-r">
       <div class="pill"><span class="dot" id="liveDot"></span><span id="lastRun">CARGANDO…</span></div>
@@ -240,12 +268,12 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;colo
   <div class="hero">
     <div>
       <div class="eyebrow">ESCÁNER DE PROPS · NBA</div>
-      <h1>Siete agentes.<br><em>Cada prop,<br>auditado.</em></h1>
-      <p class="lead">Los agentes descargan estadísticas, calculan features sin fuga de información, proyectan cada jugador y pasan cada línea por reglas transparentes. El resultado es un puntaje de 0 a 100 con su explicación, no una caja negra.</p>
+      <h1>Diez agentes.<br><em>Cada partido,<br>auditado.</em></h1>
+      <p class="lead">Los agentes descargan el historial de ESPN, entrenan en paralelo cuatro modelos (Bayes, Markov, Árboles y Transformer) que votan quién gana cada partido, y pasan el resultado por reglas en lógica de primer orden que puedes leer y editar. También evalúan los props de todos los jugadores de la jornada.</p>
       <label class="sr" for="q">Buscar jugador</label>
       <div class="search"><span>›</span><input id="q" type="search" placeholder="buscar jugador · ej. LeBron" autocomplete="off"><a href="#veredictos">VER</a></div>
       <div class="steps">
-        <div class="row"><div class="lbl"><b>PIPELINE</b> · <span id="pipeCount">7</span> AGENTES</div><a class="lbl" href="#agentes" style="text-decoration:none"><b>DETALLE →</b></a></div>
+        <div class="row"><div class="lbl"><b>PIPELINE</b> · <span id="pipeCount">10</span> AGENTES</div><a class="lbl" href="#agentes" style="text-decoration:none"><b>DETALLE →</b></a></div>
         <div class="pipe" id="pipe"></div>
       </div>
       <div class="note" id="note"><div class="lbl">ÚLTIMA CORRIDA</div><h3>—</h3><p>—</p></div>
@@ -269,8 +297,36 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;colo
     </div>
   </div>
 
+
+  <section class="sec" id="victoria">
+    <div class="sh"><div><div class="lbl"><b>01</b> · ENSAMBLE + LÓGICA</div><h2>Probabilidad de victoria</h2></div>
+      <p class="sub" id="wpSub">Cuatro modelos entrenados en paralelo votan; el ensamble pondera por su desempeño y las reglas FOL de <code>logic/rules.fol</code> ajustan y etiquetan.</p></div>
+    <div class="mstrip" id="mstrip"></div>
+    <div class="games" id="games"></div>
+    <details class="card" style="margin-top:16px">
+      <summary class="lbl" style="cursor:pointer"><b>REGLAS FOL</b> · logic/rules.fol · EDITABLES · <span id="folCount"></span> (clic para ver)</summary>
+      <div id="folRules"></div>
+    </details>
+  </section>
+
+  <section class="sec" id="equipos">
+    <div class="sh"><div><div class="lbl"><b>02</b> · LIGA</div><h2>Equipos</h2></div>
+      <p class="sub">Los 30 equipos ordenados por Elo, con su forma reciente y la probabilidad de ganar su próximo partido.</p></div>
+    <div class="tbl"><table><thead><tr><th>#</th><th>Equipo</th><th>Récord</th><th>Elo</th><th>Últ. 10</th><th>Margen 10</th><th>Racha</th><th>Próximo</th><th>P(ganar)</th><th>Votos</th></tr></thead>
+    <tbody id="tbody"></tbody></table></div>
+  </section>
+
+  <section class="sec" id="jugadores">
+    <div class="sh"><div><div class="lbl"><b>03</b> · TEMPORADA</div><h2>Jugadores</h2></div>
+      <p class="sub" id="plSub">Todos los jugadores que han jugado esta temporada, con sus promedios y el prop evaluado si su equipo juega en la jornada.</p></div>
+    <div class="tools"><input id="pq" type="search" placeholder="buscar jugador" aria-label="Buscar jugador"><select id="pteam" aria-label="Filtrar por equipo"><option value="">Todos los equipos</option></select></div>
+    <div class="tbl"><table><thead><tr><th>Jugador</th><th>Equipo</th><th>PJ</th><th>MIN</th><th>PTS</th><th>PTS últ. 5</th><th>REB</th><th>AST</th><th>3PM</th><th>Prop de la jornada</th></tr></thead>
+    <tbody id="pbody"></tbody></table></div>
+    <button class="more" id="pmore" hidden></button>
+  </section>
+
   <section class="sec" id="agentes">
-    <div class="sh"><div><div class="lbl"><b>01</b> · ORQUESTADOR</div><h2>Agentes</h2></div>
+    <div class="sh"><div><div class="lbl"><b>05</b> · ORQUESTADOR</div><h2>Agentes</h2></div>
       <p class="sub">Cada agente es una etapa del pipeline. Si uno opcional falla, el resto sigue; si falla uno obligatorio, la corrida se marca con error y se publica lo que haya.</p></div>
     <div class="agents" id="agents"></div>
     <div class="sh" style="margin-top:28px"><div><div class="lbl"><b>FUENTES</b></div><h2 style="font-size:17px">Conectores</h2></div>
@@ -279,7 +335,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;colo
   </section>
 
   <section class="sec" id="veredictos">
-    <div class="sh"><div><div class="lbl"><b>02</b> · MOTOR DE REGLAS</div><h2>Veredictos</h2></div>
+    <div class="sh"><div><div class="lbl"><b>04</b> · MOTOR DE REGLAS</div><h2>Props de jugadores</h2></div>
       <div class="filters" id="filters"></div></div>
     <div class="tbl"><table>
       <thead><tr>
@@ -293,7 +349,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;colo
   </section>
 
   <section class="sec" id="reglas">
-    <div class="sh"><div><div class="lbl"><b>03</b> · TRANSPARENCIA</div><h2>Reglas</h2></div>
+    <div class="sh"><div><div class="lbl"><b>06</b> · TRANSPARENCIA</div><h2>Reglas</h2></div>
       <p class="sub">Los pesos viven en <code>rules/config.json</code>. Agregar un chequeo = un archivo en <code>rules/checks/</code>; el puntaje se normaliza a 100 solo.</p></div>
     <div class="grid2">
       <div class="card">
@@ -311,7 +367,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;colo
   </section>
 
   <section class="sec" id="backtest">
-    <div class="sh"><div><div class="lbl"><b>04</b> · VALIDACIÓN</div><h2>Backtest walk-forward</h2></div>
+    <div class="sh"><div><div class="lbl"><b>07</b> · VALIDACIÓN</div><h2>Backtest walk-forward</h2></div>
       <p class="sub" id="btSub">Entrena con todo lo anterior a cada mes y predice ese mes.</p></div>
     <div id="bt"></div>
   </section>
@@ -331,7 +387,7 @@ const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const RANK = {FUERTE: 3, VALOR: 2, NEUTRO: 1, EVITAR: 0};
 const VCOL = {FUERTE: "#3ddc84", VALOR: "#4f8cff", NEUTRO: "#8a94a8", EVITAR: "#ff4d5e"};
 const LVCOL = {info: "#aab6cf", warn: "#f5c542", error: "#ff4d5e", good: "#3ddc84", danger: "#ff4d5e"};
-const AG_LABEL = {ingesta: "Ingesta", lesiones: "Lesiones", features: "Features", proyeccion: "Proyección", mercado: "Mercado", reglas: "Reglas", backtest: "Backtest"};
+const AG_LABEL = {ingesta: "Ingesta", lesiones: "Lesiones", features: "Features", proyeccion: "Proyección", mercado: "Mercado", reglas: "Reglas", historial: "Historial", modelos: "Modelos", logica: "Lógica", backtest: "Backtest"};
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const state = {status: null, verdicts: [], events: [], history: [], backtest: null, filter: "TODOS", q: "", showAll: false, sortK: "vrank", sortDir: -1, open: new Set()};
 
@@ -393,6 +449,7 @@ function renderPipe() {
   const ag = (state.status && state.status.agents) || [];
   $("#pipeCount").textContent = ag.length || 7;
   const names = ag.length ? ag : Object.keys(AG_LABEL).map(n => ({name: n, status: "idle"}));
+  $("#pipe").style.setProperty("--n", names.length);
   $("#pipe").innerHTML = names.map((a, i) => `<div class="pn ${esc(a.status)}" title="${esc(a.name)}: ${esc(a.status)}"><div class="c">${i + 1}</div><div class="t">${esc(AG_LABEL[a.name] || a.name)}</div></div>`).join("");
   const s = state.status, k = (s && s.kpis) || {};
   const note = $("#note");
@@ -613,15 +670,94 @@ function renderKpis() {
   $("#foot").textContent = s ? `Reglas v${s.rules_version || "—"} · datos ${bogota(s.generated_at)}${s.repo ? " · " + s.repo : ""}` : "sin datos";
 }
 
+
+/* ---------- victoria ---------- */
+const MCOL = {bayes: "#b98cff", markov: "#4fd1d9", arboles: "#3ddc84", transformer: "#f5c542", ensamble: "#4f8cff", elo: "#8a94a8"};
+const MNAME = {bayes: "Bayes", markov: "Markov", arboles: "Árboles", transformer: "Transformer"};
+function tname(t) { const n = state.winprob && state.winprob.team_names; return (n && n[t]) || t; }
+function renderWinprob() {
+  const w = state.winprob;
+  if (!w) { $("#mstrip").innerHTML = ""; $("#games").innerHTML = '<div class="card empty">Sin probabilidades en esta corrida.</div>'; $("#folRules").innerHTML = ""; return; }
+  const c = w.card || {}, m = c.models || {}, e = c.ensamble || {}, b = (c.baselines || {}).elo || {};
+  const cells = Object.keys(m).map(k => `<div class="ms" style="--mc:${MCOL[k] || "#4f8cff"}"><div class="n">${esc(MNAME[k] || k)}</div>
+      <div class="v">${pct(m[k].accuracy, 1)}</div><div class="d">acierto · log-loss ${num(m[k].logloss, 3)} · peso ${pct((e.weights || {})[k], 0)}</div></div>`);
+  cells.push(`<div class="ms" style="--mc:${MCOL.ensamble}"><div class="n">Ensamble</div><div class="v">${pct(e.accuracy, 1)}</div>
+      <div class="d">log-loss ${num(e.logloss, 3)} · voto duro ${pct(e.accuracy_voto_duro, 1)}</div></div>`);
+  cells.push(`<div class="ms" style="--mc:${MCOL.elo}"><div class="n">Base: solo Elo</div><div class="v">${pct(b.accuracy, 1)}</div>
+      <div class="d">log-loss ${num(b.logloss, 3)} · ${e.logloss <= b.logloss ? '<span class="ok-t">el ensamble lo supera</span>' : '<span class="bad-t">el ensamble no lo supera</span>'}</div></div>`);
+  if ((c.skipped || []).length) cells.push(`<div class="ms" style="--mc:var(--amber)"><div class="n">Omitidos</div><div class="v" style="font-size:14px">${esc(c.skipped.join(", "))}</div><div class="d">falta la librería en esta corrida</div></div>`);
+  $("#mstrip").innerHTML = cells.join("");
+  $("#wpSub").innerHTML = `Validación temporal con ${esc(c.n_val)} partidos desde ${esc(c.val_from)} · entrenado con ${esc(c.n_full)} · ${esc(bogota(c.trained_at))}. Las reglas de <code>logic/rules.fol</code> ajustan y etiquetan.`;
+  const games = w.games || [];
+  $("#games").innerHTML = games.map(g => {
+    const ph = g.p_home, pa = 1 - ph, favH = ph >= 0.5;
+    const rows = Object.entries(g.models || {}).map(([k, p]) => `<div class="mrow"><span>${esc(MNAME[k] || k)}</span>
+        <div class="bar" title="P(${esc(g.home)}) = ${pct(p, 1)}"><i style="width:${(100 * p).toFixed(1)}%"></i></div><b>${pct(p, 0)}</b>
+        <span class="vote" style="background:${p > 0.5 ? "var(--accent)" : "var(--red)"}" title="vota por ${esc(p > 0.5 ? g.home : g.away)}"></span></div>`).join("");
+    const adj = (g.adjustments || []).map(a => `${esc(a.rule)}: ${esc(a.team)} ${a.delta > 0 ? "+" : ""}${(100 * a.delta).toFixed(0)} pp`).join(" · ");
+    const vcol = g.verdict === "FAVORITO CLARO" ? "var(--green)" : g.verdict === "FAVORITO" ? "var(--accent)" : "var(--grey)";
+    return `<div class="gm"><div class="top"><span class="lbl">${esc(g.date)}</span>${g.verdict ? `<span class="badge" style="--vcol:${vcol}">${esc(g.verdict)}</span>` : ""}</div>
+      <div class="teams">
+        <div class="tm"><div class="ab" style="color:${favH ? "var(--muted)" : "var(--text)"}">${esc(g.away)}</div><div class="fn">${esc(tname(g.away))}<br>visitante</div><div class="pc" style="color:${favH ? "var(--muted)" : "var(--red)"}">${pct(pa, 0)}</div></div>
+        <div class="at">@</div>
+        <div class="tm"><div class="ab">${esc(g.home)}</div><div class="fn">${esc(tname(g.home))}<br>local</div><div class="pc" style="color:${favH ? "var(--accent)" : "var(--muted)"}">${pct(ph, 0)}</div></div>
+      </div>
+      <div class="split" aria-hidden="true"><i style="width:${(100 * pa).toFixed(1)}%;background:var(--red)"></i><i style="width:${(100 * ph).toFixed(1)}%;background:var(--accent)"></i></div>
+      <div class="lbl" style="margin-bottom:4px">P(GANA ${esc(g.home)}) POR MODELO · VOTOS ${esc(g.votes_home)}–${esc(g.votes_away)}</div>
+      ${rows}
+      <div class="foot">Ensamble ${pct(g.p_home_models, 1)} → con reglas ${pct(ph, 1)} · desacuerdo ${pct(g.disagreement, 0)}${adj ? "<br>Ajustes: " + adj : ""}
+      ${(g.flags || []).length ? "<br>" + g.flags.map(f => `<span class="chip">${esc(f)}</span>`).join("") : ""}</div></div>`;
+  }).join("") || '<div class="card empty">No hay partidos programados en los próximos días.</div>';
+  $("#folCount").textContent = `${(w.rules || []).length} reglas, ${(w.rules || []).reduce((a, r) => a + r.fired, 0)} disparos`;
+  $("#folRules").innerHTML = (w.rules || []).map(r => `<div class="folr"><div style="display:flex;justify-content:space-between"><b>${esc(r.name)}</b><span class="mut">disparó ${esc(r.fired)} ${r.fired === 1 ? "vez" : "veces"}</span></div><pre class="fol">${esc(r.text)}</pre></div>`).join("") || '<div class="empty">sin reglas</div>';
+}
+
+/* ---------- equipos ---------- */
+function renderTeams() {
+  const t = state.teams || [];
+  $("#tbody").innerHTML = t.map(x => {
+    const n = x.next || {}, p = n.p_win;
+    const streak = x.streak == null ? "—" : x.streak > 0 ? `<span class="ok-t">G${x.streak}</span>` : x.streak < 0 ? `<span class="bad-t">P${-x.streak}</span>` : "—";
+    return `<tr><td class="mut">${esc(x.rank)}</td><td><b>${esc(x.team)}</b> <span class="mut">${esc(x.name)}</span></td>
+      <td>${x.wins != null ? `${esc(x.wins)}–${esc(x.losses)}` : "—"}</td><td>${num(x.elo, 0)}</td><td>${pct(x.win10, 0)}</td>
+      <td class="${(x.margin10 || 0) >= 0 ? "ok-t" : "bad-t"}">${x.margin10 > 0 ? "+" : ""}${num(x.margin10, 1)}</td><td>${streak}</td>
+      <td>${n.opp ? `${n.home ? "vs" : "@"} <b>${esc(n.opp)}</b> <span class="mut">${esc(n.date)}</span>` : '<span class="mut">—</span>'}</td>
+      <td>${p != null ? `<div class="sbar"><b>${pct(p, 0)}</b><div class="b"><i style="width:${100 * p}%;background:${p >= 0.5 ? "var(--accent)" : "var(--red)"}"></i></div></div>` : '<span class="mut">—</span>'}</td>
+      <td>${n.votes != null ? `${esc(n.votes)}/${esc(n.n_models)}` : "—"}</td></tr>`;
+  }).join("") || '<tr><td colspan="10" class="empty">sin equipos</td></tr>';
+}
+
+/* ---------- jugadores ---------- */
+const pstate = {q: "", team: "", all: false};
+function renderPlayers() {
+  const all = state.players || [];
+  const teams = [...new Set(all.map(p => p.team))].sort();
+  const sel = $("#pteam"), cur = sel.value;
+  sel.innerHTML = '<option value="">Todos los equipos</option>' + teams.map(t => `<option ${t === cur ? "selected" : ""}>${esc(t)}</option>`).join("");
+  let rows = all.filter(p => (!pstate.team || p.team === pstate.team) && (!pstate.q || p.name.toLowerCase().includes(pstate.q)));
+  const total = rows.length, LIM = 50;
+  if (!pstate.all && total > LIM) rows = rows.slice(0, LIM);
+  const mb = $("#pmore"); mb.hidden = total <= LIM; mb.textContent = pstate.all ? "MOSTRAR MENOS" : `MOSTRAR LOS ${total} JUGADORES`;
+  $("#plSub").textContent = `${all.length} jugadores con minutos esta temporada · promedios por partido.`;
+  $("#pbody").innerHTML = rows.map(p => `<tr><td><b>${esc(p.name)}</b></td><td class="mut">${esc(p.team)}</td><td>${esc(p.gp)}</td><td>${num(p.min, 1)}</td>
+    <td><b>${num(p.pts, 1)}</b></td><td class="${p.pts_l5 >= p.pts ? "ok-t" : "bad-t"}">${num(p.pts_l5, 1)}</td><td>${num(p.reb, 1)}</td><td>${num(p.ast, 1)}</td><td>${num(p.fg3m, 1)}</td>
+    <td>${p.prop ? `${esc(p.prop.side)} ${esc(p.prop.line)} <span class="badge" style="--vcol:${VCOL[p.prop.verdict]}">${esc(p.prop.verdict)}</span>` : '<span class="mut">—</span>'}</td></tr>`).join("")
+    || '<tr><td colspan="10" class="empty">sin jugadores</td></tr>';
+}
+$("#pq").addEventListener("input", e => { pstate.q = e.target.value.trim().toLowerCase(); renderPlayers(); });
+$("#pteam").addEventListener("change", e => { pstate.team = e.target.value; renderPlayers(); });
+$("#pmore").addEventListener("click", () => { pstate.all = !pstate.all; renderPlayers(); });
+
 /* ---------- wiring ---------- */
 function renderAll() {
   renderHeader(); renderTicker(); renderBanners(); renderPipe(); renderMcards(); renderStack(); renderChecks();
-  renderAgents(); renderFilters(); renderTable(); renderRules(); renderBacktest(); renderKpis(); buildDots();
+  renderWinprob(); renderTeams(); renderPlayers(); renderAgents(); renderFilters(); renderTable(); renderRules(); renderBacktest(); renderKpis(); buildDots();
   if (reduced) requestAnimationFrame(draw); else startViz();
 }
 async function load() {
-  const [status, verdicts, events, history, backtest] = await Promise.all(["status.json", "verdicts.json", "events.json", "history.json", "backtest.json"].map(getJSON));
-  Object.assign(state, {status, verdicts: Array.isArray(verdicts) ? verdicts : [], events: Array.isArray(events) ? events : [], history: Array.isArray(history) ? history : [], backtest});
+  const [status, verdicts, events, history, backtest, winprob, teams, players] = await Promise.all(["status.json", "verdicts.json", "events.json", "history.json", "backtest.json", "winprob.json", "teams.json", "players.json"].map(getJSON));
+  Object.assign(state, {status, verdicts: Array.isArray(verdicts) ? verdicts : [], events: Array.isArray(events) ? events : [], history: Array.isArray(history) ? history : [], backtest,
+    winprob, teams: Array.isArray(teams) ? teams : [], players: Array.isArray(players) ? players : []});
   renderAll();
 }
 $("#more").addEventListener("click", () => { state.showAll = !state.showAll; renderTable(); });

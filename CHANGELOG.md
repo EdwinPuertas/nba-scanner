@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0 — 2026-11-29
+- Probabilidad de victoria por equipo: Bayes, Markov, Árboles y Transformer entrenados en paralelo.
+- Ensamble con voto suave ponderado y voto duro; comparación contra Elo.
+- Capa lógica `logic/` con reglas en lógica de primer orden editables (`rules.fol`) y modelos entrenados.
+- Historial de 3 temporadas desde ESPN con caché incremental.
+- Panel: vistas Victoria, Equipos (30) y Jugadores (todos); props para todos los jugadores de la jornada.
+
 ## 0.2.0 — 2026-11-29
 - Capa de plugins (`core/registry.py`): chequeos, banderas y conectores se registran solos.
 - Pesos, umbrales y banderas en `rules/config.json`; el puntaje se normaliza a 100.

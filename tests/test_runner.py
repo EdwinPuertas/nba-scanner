@@ -21,15 +21,17 @@ class TestRunner(unittest.TestCase):
         old = runner.SITE_DATA
         runner.SITE_DATA = tmp
         try:
+            os.environ["LOGIC_MODELS_DIR"] = os.path.join(tmp, "models")
             code = runner.main(["--source", "synthetic", "--skip-backtest", "--max-props", "20"])
             self.assertEqual(code, 0)
-            for f in ("status.json", "verdicts.json", "events.json", "history.json"):
+            for f in ("status.json", "verdicts.json", "events.json", "history.json", "winprob.json", "teams.json", "players.json"):
                 self.assertTrue(os.path.exists(os.path.join(tmp, f)), f)
             with open(os.path.join(tmp, "status.json"), encoding="utf-8") as f:
                 st = json.load(f)
             self.assertEqual(st["data_source"], "synthetic")
             self.assertEqual(st["line_kind"], "proxy")
-            self.assertEqual(len(st["agents"]), 7)
+            self.assertEqual(len(st["agents"]), 10)
+            self.assertEqual({a["name"] for a in st["agents"] if a["status"] == "error"}, set())
             with open(os.path.join(tmp, "verdicts.json"), encoding="utf-8") as f:
                 v = json.load(f)
             self.assertEqual(len(v), 20)
@@ -41,3 +43,44 @@ class TestRunner(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+@unittest.skipUnless(HAVE, "requiere pandas y scikit-learn")
+class TestWinprob(unittest.TestCase):
+    def test_parallel_training_and_ensemble(self):
+        from data.synthetic import games_from_players
+        from model.winprob.features import build
+        from model.winprob.train import train_and_predict
+        tmp = tempfile.mkdtemp()
+        os.environ["LOGIC_MODELS_DIR"] = tmp
+        try:
+            feats, team_state, seqs = build(games_from_players())
+            res = train_and_predict(feats, seqs, include=["bayes", "markov", "arboles"])
+            card = res["card"]
+            self.assertEqual(set(card["models"]), {"bayes", "markov", "arboles"})
+            self.assertAlmostEqual(sum(card["ensamble"]["weights"].values()), 1.0, places=3)
+            self.assertLess(card["ensamble"]["logloss"], 0.69)            # mejor que una moneda
+            self.assertEqual(len(res["games"]), 8)
+            for g in res["games"]:
+                self.assertTrue(0 < g["p_home"] < 1)
+                self.assertEqual(g["votes_home"] + g["votes_away"], 3)
+            for f in ("bayes.pkl", "markov.pkl", "arboles.pkl", "model_card.json", "markov_transitions.json"):
+                self.assertTrue(os.path.exists(os.path.join(tmp, f)), f)
+            self.assertEqual(len(team_state), 30)
+        finally:
+            shutil.rmtree(tmp)
+
+    def test_features_have_no_leakage(self):
+        """Cambiar resultados futuros no puede cambiar features pasadas."""
+        import numpy as np
+        from data.synthetic import games_from_players
+        from model.winprob.features import FEATURES, build
+        g = games_from_players(upcoming=0)
+        cut = g["date"].quantile(0.6)
+        a, _, _ = build(g, with_sequences=False)
+        g2 = g.copy()
+        fut = g2["date"] > cut
+        g2.loc[fut, ["home_pts", "away_pts"]] = g2.loc[fut, ["away_pts", "home_pts"]].to_numpy()  # invierte ganadores
+        b, _, _ = build(g2, with_sequences=False)
+        m = a["date"] <= cut
+        np.testing.assert_allclose(a.loc[m, FEATURES].to_numpy(float), b.loc[m, FEATURES].to_numpy(float))

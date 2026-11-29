@@ -70,3 +70,20 @@ def generate(seasons: int = 2, players_per_team: int = 9, seed: int = 7) -> pd.D
                         })
                 game_id += 1
     return pd.DataFrame(rows)
+
+
+def games_from_players(seasons: int = 2, seed: int = 3, upcoming: int = 8) -> pd.DataFrame:
+    """Partidos por equipo derivados de los game logs sintéticos (para demo y tests)."""
+    from data import nba_reader
+    df = nba_reader.normalize(generate(seasons=seasons, seed=seed))
+    t = df.groupby(["GAME_ID", "GAME_DATE", "SEASON", "TEAM_ABBREVIATION", "HOME"])["PTS"].sum().reset_index()
+    h = t[t.HOME == 1].rename(columns={"TEAM_ABBREVIATION": "home", "PTS": "home_pts"})
+    a = t[t.HOME == 0][["GAME_ID", "TEAM_ABBREVIATION", "PTS"]].rename(
+        columns={"TEAM_ABBREVIATION": "away", "PTS": "away_pts"})
+    g = h.merge(a, on="GAME_ID").rename(columns={"GAME_ID": "game_id", "GAME_DATE": "date", "SEASON": "season"})
+    g["status"] = 3
+    g = g.sort_values("date").reset_index(drop=True)
+    g["home_pts"] = g["home_pts"].astype(float)
+    g["away_pts"] = g["away_pts"].astype(float)
+    g.loc[g.index[-upcoming:], ["status", "home_pts", "away_pts"]] = [1, None, None]
+    return g[["game_id", "date", "season", "home", "away", "home_pts", "away_pts", "status"]]

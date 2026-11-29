@@ -1,0 +1,51 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Reglas en lógica de primer orden (FOL) para la probabilidad de victoria
+#
+# Se aplican DESPUÉS del ensamble de modelos, en el orden de este archivo.
+# Cada regla ve el estado que dejaron las anteriores.
+#
+#   p = un partido de la jornada        e = uno de sus dos equipos
+#   ∀ p, e:  fórmula  →  acción, acción
+#
+# Conectivos:  ∧ (y)   ∨ (o)   ¬ (no)   → (entonces)
+# Vocabulario completo y ejemplos: logic/README.md
+# Para desactivar una regla, ponle # al inicio de cada línea.
+# ─────────────────────────────────────────────────────────────────────────────
+
+
+# 1. AJUSTES DE CONTEXTO ─ información que los modelos no ven bien
+
+# Un visitante que jugó ayer pierde algo de probabilidad.
+regla visitante_cansado:
+  ∀ p, e: Visitante(e, p) ∧ BackToBack(e, p) ∧ ¬BackToBack(Rival(e, p), p) → ajustar(e, p, -0.02)
+
+# Una baja importante en el reporte de lesiones resta probabilidad.
+regla baja_importante:
+  ∀ p, e: Lesionado(e, p) → ajustar(e, p, -0.04), bandera(p, "BAJA IMPORTANTE")
+
+
+# 2. BANDERAS ─ avisos para quien lee el panel
+
+# Los modelos no se ponen de acuerdo: el pronóstico es frágil.
+regla modelos_en_desacuerdo:
+  ∀ p: Desacuerdo(p) > 0.20 → bandera(p, "MODELOS EN DESACUERDO")
+
+# El voto se partió (ningún equipo tiene mayoría clara de modelos).
+regla voto_dividido:
+  ∀ p, e: Local(e, p) ∧ Votos(e, p) = Votos(Rival(e, p), p) → bandera(p, "VOTO DIVIDIDO")
+
+# Un equipo en mala racha llega como favorito según los números.
+regla favorito_en_caida:
+  ∀ p, e: Favorito(e, p) ∧ EnCaida(e, p) → bandera(p, "FAVORITO EN MALA RACHA")
+
+
+# 3. VEREDICTOS ─ la etiqueta del partido (la última regla que dispara gana)
+
+regla partido_parejo:
+  ∀ p, e: Local(e, p) ∧ Prob(e, p) ≥ 0.45 ∧ Prob(e, p) ≤ 0.55 → veredicto(p, "PAREJO")
+
+regla favorito:
+  ∀ p, e: Prob(e, p) > 0.55 ∧ Votos(e, p) > Votos(Rival(e, p), p) → veredicto(p, "FAVORITO")
+
+regla favorito_claro:
+  ∀ p, e: Prob(e, p) ≥ 0.68 ∧ Votos(e, p) = Modelos(p) ∧ Desacuerdo(p) ≤ 0.20 → veredicto(p, "FAVORITO CLARO")
