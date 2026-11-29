@@ -54,3 +54,17 @@ class TestMarketOdds(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestKalshi(unittest.TestCase):
+    def test_price_formats(self):
+        from connectors.market_odds import kalshi_price
+        self.assertAlmostEqual(kalshi_price({"yes_bid": 55, "yes_ask": 57}), 0.56)
+        self.assertAlmostEqual(kalshi_price({"yes_bid_dollars": "0.5500", "yes_ask_dollars": "0.5700"}), 0.56)
+        self.assertAlmostEqual(kalshi_price({"last_price_dollars": "0.4200"}), 0.42)
+        self.assertIsNone(kalshi_price({"yes_bid": None, "yes_ask": None, "last_price": None}))
+
+    def test_team_from_ticker(self):
+        from connectors.espn import tri
+        self.assertEqual(tri("KXNBAGAME-26DEC02MINLAC-LAC".rsplit("-", 1)[-1]), "LAC")
+        self.assertEqual(tri("GS"), "GSW")

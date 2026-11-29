@@ -381,16 +381,17 @@ def agent_logica(run: Run):
         if str(r.get("status", "")).lower() == "out" and str(r.get("impact", "")).lower() in ("alta", "high"):
             injured[r.get("team")] = True
     live = run.state.get("live_markets", {})
-    kal = {}
+    kal = {}                                   # evento -> {equipo: prob}
     for m in live.get("kalshi", []):
-        kal.setdefault(m["team"], m["prob"])
+        kal.setdefault(m["event"], {})[m["team"]] = m["prob"]
     toa = {(m["home"], m["away"]): m for m in live.get("the_odds_api_h2h", [])}
     for g in games:
         g["injuries"] = {t: injured.get(t, False) for t in (g["home"], g["away"])}
         alt = {}
-        if g["home"] in kal and g["away"] in kal:
-            s_ = kal[g["home"]] + kal[g["away"]]
-            alt["kalshi"] = kal[g["home"]] / s_ if s_ > 0 else None
+        ev = next((v for v in kal.values() if g["home"] in v and g["away"] in v), None)
+        if ev:
+            s_ = ev[g["home"]] + ev[g["away"]]
+            alt["kalshi"] = ev[g["home"]] / s_ if s_ > 0 else None
         if (g["home"], g["away"]) in toa:
             alt["the_odds_api"] = toa[(g["home"], g["away"])]["p_home"]
         g["alt_markets"] = alt

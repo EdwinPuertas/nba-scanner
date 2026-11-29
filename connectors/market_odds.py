@@ -172,8 +172,9 @@ class Kalshi(Connector):
     SERIES = os.environ.get("KALSHI_NBA_SERIES", "KXNBAGAME")
 
     def fetch(self, **kw):
-        """Devuelve {(abreviatura_equipo, fecha_aprox): prob} de los mercados abiertos."""
-        from agents.teams import TEAMS
+        """Lista de {event, team, prob}. El equipo sale del ticker
+        (KXNBAGAME-26DEC02MINLAC-LAC → LAC): el subtítulo es ambiguo ("Los Angeles C")."""
+        from connectors.espn import tri
         out, cursor = [], ""
         for _ in range(10):
             q = {"series_ticker": self.SERIES, "status": "open", "limit": 1000}
@@ -184,24 +185,38 @@ class Kalshi(Connector):
             cursor = d.get("cursor")
             if not cursor:
                 break
-        names = {}
-        for full, ab in TEAMS.items():
-            names[full.lower()] = ab
-            names[full.split()[-1].lower()] = ab                      # "Celtics"
-            names[" ".join(full.split()[:-1]).lower()] = ab           # "Boston"
         res = []
         for m in out:
-            sub = str(m.get("yes_sub_title") or m.get("subtitle") or "").lower().strip()
-            team = names.get(sub) or next((ab for k, ab in names.items() if k and k in sub), None)
-            bid, ask = m.get("yes_bid"), m.get("yes_ask")
-            last = m.get("last_price")
-            price = (bid + ask) / 2 if isinstance(bid, (int, float)) and isinstance(ask, (int, float)) and ask > 0 else last
-            if team and isinstance(price, (int, float)) and 0 < price < 100:
-                res.append({"team": team, "event": m.get("event_ticker"), "ticker": m.get("ticker"),
-                            "prob": price / 100.0, "close_time": m.get("close_time"),
-                            "volume": m.get("volume")})
-        self.last_fetch_stats = {"markets": len(out), "matched": len(res)}
+            ticker = str(m.get("ticker", ""))
+            team = tri(ticker.rsplit("-", 1)[-1]) if "-" in ticker else None
+            price = kalshi_price(m)
+            if team and price is not None:
+                res.append({"team": team, "event": m.get("event_ticker"), "ticker": ticker, "prob": price,
+                            "close_time": m.get("close_time"), "volume": m.get("volume")})
+        self.last_fetch_stats = {"markets": len(out), "with_price": len(res)}
         return res
+
+
+def _price(m, base):
+    """Kalshi publica precios en centavos (yes_bid) o en dólares (yes_bid_dollars)."""
+    for k, scale in ((f"{base}_dollars", 1.0), (base, 100.0)):
+        v = m.get(k)
+        try:
+            v = float(v)
+        except (TypeError, ValueError):
+            continue
+        if v > 0:
+            return v / scale
+    return None
+
+
+def kalshi_price(m):
+    bid, ask = _price(m, "yes_bid"), _price(m, "yes_ask")
+    if bid is not None and ask is not None and ask >= bid:
+        p = (bid + ask) / 2
+    else:
+        p = _price(m, "last_price")
+    return p if p is not None and 0 < p < 1 else None
 
 
 @CONNECTORS.register("the_odds_api_h2h", kind="market",
