@@ -685,6 +685,8 @@ function renderWinprob() {
       <div class="d">log-loss ${num(e.logloss, 3)} · voto duro ${pct(e.accuracy_voto_duro, 1)}</div></div>`);
   cells.push(`<div class="ms" style="--mc:${MCOL.elo}"><div class="n">Base: solo Elo</div><div class="v">${pct(b.accuracy, 1)}</div>
       <div class="d">log-loss ${num(b.logloss, 3)} · ${e.logloss <= b.logloss ? '<span class="ok-t">el ensamble lo supera</span>' : '<span class="bad-t">el ensamble no lo supera</span>'}</div></div>`);
+  const failed = Object.keys(c.failed || {});
+  if (failed.length) cells.push(`<div class="ms" style="--mc:var(--red)"><div class="n">Fallaron</div><div class="v" style="font-size:14px">${esc(failed.join(", "))}</div><div class="d">${esc(Object.values(c.failed)[0]).slice(0, 120)}</div></div>`);
   if ((c.skipped || []).length) cells.push(`<div class="ms" style="--mc:var(--amber)"><div class="n">Omitidos</div><div class="v" style="font-size:14px">${esc(c.skipped.join(", "))}</div><div class="d">falta la librería en esta corrida</div></div>`);
   $("#mstrip").innerHTML = cells.join("");
   $("#wpSub").innerHTML = `Validación temporal con ${esc(c.n_val)} partidos desde ${esc(c.val_from)} · entrenado con ${esc(c.n_full)} · ${esc(bogota(c.trained_at))}. Las reglas de <code>logic/rules.fol</code> ajustan y etiquetan.`;

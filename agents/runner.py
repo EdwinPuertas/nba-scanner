@@ -313,7 +313,9 @@ def agent_modelos(run: Run):
             "good" if e["logloss"] <= card["baselines"]["elo"]["logloss"] else "warn")
     if card["skipped"]:
         run.log("modelos", f"omitidos: {', '.join(card['skipped'])} (falta la librería)", "warn")
-    return {"status": "warn" if card["skipped"] else "ok", "records": card["n_full"],
+    for n, err in card.get("failed", {}).items():
+        run.log("modelos", f"{n} falló: {err[:200]}", "error")
+    return {"status": "warn" if card["skipped"] or card.get("failed") else "ok", "records": card["n_full"],
             "detail": f"{len(res['models'])} modelos en paralelo · ensamble log-loss {e['logloss']:.3f}"}
 
 

@@ -21,14 +21,31 @@ from model.winprob.models import (MODELS, accuracy, brier, ensemble, ensemble_we
                                   model_dir, save_card, torch_available)
 
 
+def save_artifact(name, m, d):
+    if name == "transformer":
+        m.save(os.path.join(d, "transformer.pt"))
+    else:
+        with open(os.path.join(d, f"{name}.pkl"), "wb") as f:
+            pickle.dump(m, f)
+    if name == "markov":
+        save_card(os.path.join(d, "markov_transitions.json"), m.to_json())
+
+
 def _job(args):
-    """Corre en un proceso aparte: entrena un modelo y predice los conjuntos pedidos."""
-    name, X_tr, y_tr, seq_tr, preds_for = args
+    """Corre en un proceso aparte: entrena un modelo, predice y (si se pide) guarda
+    el artefacto ahí mismo. No devuelve el objeto: algunos (PyTorch) no se pueden
+    serializar entre procesos."""
+    name, X_tr, y_tr, seq_tr, preds_for, save_dir = args
     t0 = time.time()
-    m = MODELS[name]()
-    m.fit(X_tr, y_tr, seqs=seq_tr)
-    out = {k: m.predict(X, seqs=s) for k, (X, s) in preds_for.items()}
-    return name, m, out, round(time.time() - t0, 2)
+    try:
+        m = MODELS[name]()
+        m.fit(X_tr, y_tr, seqs=seq_tr)
+        out = {k: np.asarray(m.predict(X, seqs=s), dtype=float) for k, (X, s) in preds_for.items()}
+        if save_dir:
+            save_artifact(name, m, save_dir)
+        return name, out, round(time.time() - t0, 2), None
+    except Exception as exc:  # un modelo que falla no tumba a los demás
+        return name, None, round(time.time() - t0, 2), f"{type(exc).__name__}: {exc}"
 
 
 def _subset(seqs, idx):
@@ -55,16 +72,22 @@ def train_and_predict(feats: pd.DataFrame, seqs, workers: int | None = None, inc
 
     # --- fase 1: validación temporal, un proceso por modelo
     jobs = [(n, feats.loc[tr], y[tr].astype(int), _subset(seqs, tr),
-             {"val": (feats.loc[va], _subset(seqs, va))}) for n in names]
-    val_pred, timings = {}, {}
+             {"val": (feats.loc[va], _subset(seqs, va))}, None) for n in names]
+    val_pred, timings, failed = {}, {}, {}
     with ProcessPoolExecutor(max_workers=workers) as ex:
-        for name, _, out, secs in ex.map(_job, jobs):
+        for name, out, secs, err in ex.map(_job, jobs):
+            if err:
+                failed[name] = err
+                continue
             val_pred[name] = out["val"]
             timings[name] = {"val_s": secs}
+    names = [n for n in names if n in val_pred]
+    if not names:
+        raise RuntimeError(f"todos los modelos fallaron: {failed}")
     yv = y[va].astype(int)
     metrics = {n: {"logloss": log_loss(yv, p), "brier": brier(yv, p), "accuracy": accuracy(yv, p)}
                for n, p in val_pred.items()}
-    weights = ensemble_weights({n: m["logloss"] for n, m in metrics.items()})
+    weights = ensemble_weights({n: metrics[n]["logloss"] for n in names})
     ens_val = np.array([ensemble({n: val_pred[n][i] for n in names}, weights)["p_home"] for i in range(len(va))])
     vote_val = np.array([sum(val_pred[n][i] > 0.5 for n in names) > len(names) / 2 for i in range(len(va))])
     metrics["ensamble"] = {"logloss": log_loss(yv, ens_val), "brier": brier(yv, ens_val),
@@ -77,25 +100,19 @@ def train_and_predict(feats: pd.DataFrame, seqs, workers: int | None = None, inc
                              "brier": brier(yv, np.full(len(yv), yv.mean()))}
 
     # --- fase 2: reentrenar con todo y predecir la jornada, en paralelo
-    jobs = [(n, feats.loc[done], y[done].astype(int), _subset(seqs, done),
-             {"next": (feats.loc[upcoming], _subset(seqs, upcoming))}) for n in names]
-    next_pred, fitted = {}, {}
-    with ProcessPoolExecutor(max_workers=workers) as ex:
-        for name, m, out, secs in ex.map(_job, jobs):
-            next_pred[name] = out["next"]
-            fitted[name] = m
-            timings[name]["full_s"] = secs
-
-    # --- artefactos en logic/models/
+    # cada proceso guarda su modelo en logic/models/
     d = model_dir()
-    for name, m in fitted.items():
-        if name == "transformer":
-            m.save(os.path.join(d, "transformer.pt"))
-        else:
-            with open(os.path.join(d, f"{name}.pkl"), "wb") as f:
-                pickle.dump(m, f)
-        if name == "markov":
-            save_card(os.path.join(d, "markov_transitions.json"), m.to_json())
+    jobs = [(n, feats.loc[done], y[done].astype(int), _subset(seqs, done),
+             {"next": (feats.loc[upcoming], _subset(seqs, upcoming))}, d) for n in names]
+    next_pred = {}
+    with ProcessPoolExecutor(max_workers=workers) as ex:
+        for name, out, secs, err in ex.map(_job, jobs):
+            if err:
+                failed[name] = err
+                continue
+            next_pred[name] = out["next"]
+            timings[name]["full_s"] = secs
+    names = [n for n in names if n in next_pred]
     card = {
         "trained_at": pd.Timestamp.now(tz="UTC").isoformat(timespec="seconds"),
         "n_train_val": int(len(tr)), "n_val": int(len(va)), "n_full": int(len(done)),
@@ -103,7 +120,8 @@ def train_and_predict(feats: pd.DataFrame, seqs, workers: int | None = None, inc
         "models": {n: {"description": MODELS[n].description, **metrics[n], **timings.get(n, {})} for n in names},
         "ensamble": {**metrics["ensamble"], "weights": weights},
         "baselines": {"elo": metrics["base_elo"], "siempre_local": metrics["base_local"]},
-        "skipped": [n for n in (include or list(MODELS)) if n not in names],
+        "skipped": [n for n in (include or list(MODELS)) if n not in names and n not in failed],
+        "failed": failed,
     }
     save_card(os.path.join(d, "model_card.json"), card)
 
