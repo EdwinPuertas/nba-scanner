@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T22:20:20+00:00",
- "started_at": "2026-11-29T22:20:16+00:00",
+ "generated_at": "2026-11-29T22:21:58+00:00",
+ "started_at": "2026-11-29T22:21:55+00:00",
  "stat": "PTS",
  "data_source": "espn",
  "fallback": false,
@@ -17,7 +17,7 @@
   "evitar": 26,
   "flags_triggered": 19,
   "avg_score": 59.6,
-  "agents_ok": 5,
+  "agents_ok": 6,
   "agents_total": 7
  },
  "flag_counts": {
@@ -30,16 +30,16 @@
    "name": "ingesta",
    "role": "Descarga game logs (conector stats)",
    "status": "ok",
-   "started": "2026-11-29T22:20:16+00:00",
+   "started": "2026-11-29T22:21:55+00:00",
    "records": 6353,
    "detail": "fuente espn",
-   "duration_s": 3.27
+   "duration_s": 1.52
   },
   {
    "name": "lesiones",
    "role": "Lee el reporte de lesiones",
    "status": "idle",
-   "started": "2026-11-29T22:20:19+00:00",
+   "started": "2026-11-29T22:21:57+00:00",
    "records": 0,
    "detail": "sin archivo (data/injuries.json)",
    "duration_s": 0.0
@@ -48,16 +48,16 @@
    "name": "features",
    "role": "Calcula features sin fuga",
    "status": "ok",
-   "started": "2026-11-29T22:20:19+00:00",
+   "started": "2026-11-29T22:21:57+00:00",
    "records": 484,
    "detail": "shift(1) antes de cada rolling",
-   "duration_s": 1.14
+   "duration_s": 1.12
   },
   {
    "name": "proyeccion",
    "role": "Proyecta μ y σ por jugador",
    "status": "ok",
-   "started": "2026-11-29T22:20:20+00:00",
+   "started": "2026-11-29T22:21:58+00:00",
    "records": 484,
    "detail": "σ = 1.78 + 1.26·√μ",
    "duration_s": 0.01
@@ -66,7 +66,7 @@
    "name": "mercado",
    "role": "Trae líneas de props",
    "status": "warn",
-   "started": "2026-11-29T22:20:20+00:00",
+   "started": "2026-11-29T22:21:58+00:00",
    "records": 0,
    "detail": "línea proxy (sin ODDS_API_KEY ni LINES_CSV)",
    "duration_s": 0.0
@@ -75,7 +75,7 @@
    "name": "reglas",
    "role": "Puntaje, veredicto y banderas",
    "status": "ok",
-   "started": "2026-11-29T22:20:20+00:00",
+   "started": "2026-11-29T22:21:58+00:00",
    "records": 60,
    "detail": "FUERTE 16 · VALOR 15 · NEUTRO 3 · EVITAR 26",
    "duration_s": 0.01
@@ -83,10 +83,11 @@
   {
    "name": "backtest",
    "role": "Walk-forward y calibración",
-   "status": "error",
-   "started": "2026-11-29T22:20:20+00:00",
-   "error": "RuntimeError: No hay suficientes datos para el walk-forward",
-   "duration_s": 0.0
+   "status": "ok",
+   "started": "2026-11-29T22:21:58+00:00",
+   "records": 3047,
+   "detail": "MAE 4.52 · Brier 0.250",
+   "duration_s": 0.26
   }
  ],
  "connectors": [
@@ -258,5 +259,5 @@
   ]
  },
  "repo": "EdwinPuertas/nba-scanner",
- "run_url": "https://github.com/EdwinPuertas/nba-scanner/actions/runs/46317174256"
+ "run_url": "https://github.com/EdwinPuertas/nba-scanner/actions/runs/46317333537"
 }

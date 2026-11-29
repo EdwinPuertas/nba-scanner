@@ -1,151 +1,150 @@
 [
  {
-  "t": "2026-11-29T22:20:16+00:00",
+  "t": "2026-11-29T22:21:55+00:00",
   "agent": "runner",
   "level": "info",
   "msg": "inicio · fuente espn · stat PTS"
  },
  {
-  "t": "2026-11-29T22:20:19+00:00",
+  "t": "2026-11-29T22:21:57+00:00",
   "agent": "ingesta",
   "level": "info",
-  "msg": "espn: 286 partidos nuevos, 0 en caché"
+  "msg": "espn: 0 partidos nuevos, 286 en caché"
  },
  {
-  "t": "2026-11-29T22:20:19+00:00",
+  "t": "2026-11-29T22:21:57+00:00",
   "agent": "ingesta",
   "level": "info",
   "msg": "calendario: próximo partido de 30 equipos"
  },
  {
-  "t": "2026-11-29T22:20:19+00:00",
+  "t": "2026-11-29T22:21:57+00:00",
   "agent": "ingesta",
   "level": "info",
   "msg": "6353 filas de 484 jugadores (espn)"
  },
  {
-  "t": "2026-11-29T22:20:19+00:00",
+  "t": "2026-11-29T22:21:57+00:00",
   "agent": "lesiones",
   "level": "warn",
   "msg": "sin reporte de lesiones (conector injuries_file vacío)"
  },
  {
-  "t": "2026-11-29T22:20:20+00:00",
+  "t": "2026-11-29T22:21:58+00:00",
   "agent": "features",
   "level": "info",
   "msg": "6353 filas históricas, 484 próximos partidos"
  },
  {
-  "t": "2026-11-29T22:20:20+00:00",
+  "t": "2026-11-29T22:21:58+00:00",
   "agent": "proyeccion",
   "level": "info",
   "msg": "σ = 1.78 + 1.26·√μ"
  },
  {
-  "t": "2026-11-29T22:20:20+00:00",
+  "t": "2026-11-29T22:21:58+00:00",
   "agent": "mercado",
   "level": "warn",
   "msg": "sin líneas reales: uso línea proxy (prom. 10 + 0.5) — solo demostración"
  },
  {
-  "t": "2026-11-29T22:20:20+00:00",
+  "t": "2026-11-29T22:21:58+00:00",
   "agent": "reglas",
   "level": "info",
   "msg": "jornada 2026-11-29: 20 equipos, 151 jugadores con ≥20 min"
  },
  {
-  "t": "2026-11-29T22:20:20+00:00",
+  "t": "2026-11-29T22:21:58+00:00",
   "agent": "reglas",
   "level": "good",
   "msg": "FUERTE Nickeil Alexander-Walker PTS UNDER 21.5 · score 95",
   "verdict": "FUERTE"
  },
  {
-  "t": "2026-11-29T22:20:20+00:00",
+  "t": "2026-11-29T22:21:58+00:00",
   "agent": "reglas",
   "level": "good",
   "msg": "FUERTE Jayson Tatum PTS UNDER 26.5 · score 91",
   "verdict": "FUERTE"
  },
  {
-  "t": "2026-11-29T22:20:20+00:00",
+  "t": "2026-11-29T22:21:58+00:00",
   "agent": "reglas",
   "level": "good",
   "msg": "FUERTE Deni Avdija PTS OVER 26.5 · score 90",
   "verdict": "FUERTE"
  },
  {
-  "t": "2026-11-29T22:20:20+00:00",
+  "t": "2026-11-29T22:21:58+00:00",
   "agent": "reglas",
   "level": "good",
   "msg": "FUERTE Luka Doncic PTS UNDER 34.5 · score 89",
   "verdict": "FUERTE"
  },
  {
-  "t": "2026-11-29T22:20:20+00:00",
+  "t": "2026-11-29T22:21:58+00:00",
   "agent": "reglas",
   "level": "good",
   "msg": "FUERTE Desmond Bane PTS UNDER 18.5 · score 88",
   "verdict": "FUERTE"
  },
  {
-  "t": "2026-11-29T22:20:20+00:00",
+  "t": "2026-11-29T22:21:58+00:00",
   "agent": "reglas",
   "level": "good",
   "msg": "FUERTE Jalen Johnson PTS UNDER 19.5 · score 87",
   "verdict": "FUERTE"
  },
  {
-  "t": "2026-11-29T22:20:20+00:00",
+  "t": "2026-11-29T22:21:58+00:00",
   "agent": "reglas",
   "level": "good",
   "msg": "FUERTE Zion Williamson PTS UNDER 22.5 · score 86",
   "verdict": "FUERTE"
  },
  {
-  "t": "2026-11-29T22:20:20+00:00",
+  "t": "2026-11-29T22:21:58+00:00",
   "agent": "reglas",
   "level": "good",
   "msg": "FUERTE Darius Acuff Jr. PTS UNDER 23.5 · score 84",
   "verdict": "FUERTE"
  },
  {
-  "t": "2026-11-29T22:20:20+00:00",
+  "t": "2026-11-29T22:21:58+00:00",
   "agent": "reglas",
   "level": "good",
   "msg": "FUERTE Onyeka Okongwu PTS UNDER 15.5 · score 84",
   "verdict": "FUERTE"
  },
  {
-  "t": "2026-11-29T22:20:20+00:00",
+  "t": "2026-11-29T22:21:58+00:00",
   "agent": "reglas",
   "level": "good",
   "msg": "FUERTE Damian Lillard PTS OVER 21.5 · score 81",
   "verdict": "FUERTE"
  },
  {
-  "t": "2026-11-29T22:20:20+00:00",
+  "t": "2026-11-29T22:21:58+00:00",
   "agent": "reglas",
   "level": "good",
   "msg": "FUERTE Trey Murphy III PTS UNDER 17.5 · score 81",
   "verdict": "FUERTE"
  },
  {
-  "t": "2026-11-29T22:20:20+00:00",
+  "t": "2026-11-29T22:21:58+00:00",
   "agent": "reglas",
   "level": "good",
   "msg": "FUERTE Victor Wembanyama PTS UNDER 31.5 · score 80",
   "verdict": "FUERTE"
  },
  {
-  "t": "2026-11-29T22:20:20+00:00",
+  "t": "2026-11-29T22:21:58+00:00",
   "agent": "backtest",
-  "level": "error",
-  "msg": "error: No hay suficientes datos para el walk-forward",
-  "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/nba-scanner/nba-scanner/agents/runner.py\", line 68, in step\n    out = fn(self) or {}\n          ^^^^^^^^\n  File \"/home/runner/work/nba-scanner/nba-scanner/agents/runner.py\", line 269, in agent_backtest\n    bt = bt_run(run.state[\"feats\"], run.state[\"stat\"], \"reglas\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/nba-scanner/nba-scanner/backtest/walkforward.py\", line 75, in run\n    raise RuntimeError(\"No hay suficientes datos para el walk-forward\")\nRuntimeError: No hay suficientes datos para el walk-forward\n"
+  "level": "info",
+  "msg": "MAE 4.52 vs prom.10 4.50 · Brier 0.2497"
  },
  {
-  "t": "2026-11-29T22:20:20+00:00",
+  "t": "2026-11-29T22:21:58+00:00",
   "agent": "runner",
   "level": "info",
   "msg": "fin"
