@@ -1,0 +1,31 @@
+{
+  "player": "Ejemplo Banca",
+  "stat": "PTS",
+  "line": 14.5,
+  "over_odds": -110,
+  "under_odds": -110,
+  "projection": {
+    "mean": 16.0,
+    "sd": 5.0
+  },
+  "recent": {
+    "games": 30,
+    "stat_mean_l10": 16.0,
+    "stat_sd_l10": 4.8,
+    "min_mean_l5": 22.0,
+    "min_mean_l10": 30.0,
+    "min_sd_l10": 6.5
+  },
+  "context": {
+    "home": false,
+    "rest_days": 2,
+    "opp_factor": 1.03
+  },
+  "expected": {
+    "side": "OVER",
+    "verdict": "EVITAR",
+    "flags": [
+      "ROL_CAMBIANTE"
+    ]
+  }
+}

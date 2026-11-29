@@ -1,0 +1,97 @@
+# NBA Props Scanner
+
+Proyecto académico que evalúa props de jugadores de la NBA (puntos, rebotes, asistencias…). Siete agentes descargan los datos, calculan features sin fuga de información, proyectan a cada jugador y pasan cada línea por reglas transparentes. El resultado es un **puntaje de 0 a 100** y un **veredicto**: FUERTE, VALOR, NEUTRO o EVITAR. Todo se ve en un **panel de monitoreo de agentes** desplegado en Vercel.
+
+> ⚠️ Es un proyecto de investigación y docencia. El puntaje es automático y tiene error. **No es consejo de apuestas.**
+
+## Arquitectura
+
+```
+          ┌──────────── conectores (connectors/) ────────────┐
+          │ nba_api · csv_cache · synthetic   (stats)        │
+          │ odds_api · lines_csv              (odds)         │
+          │ injuries_file                     (lesiones)     │
+          └──────────────────────┬───────────────────────────┘
+                                 ▼
+ agents/runner.py:  ingesta → lesiones → features → proyección → mercado → reglas → backtest
+                                                                    │
+                       rules/engine.py  ◄── rules/config.json  ◄────┘
+                       ├─ rules/checks/*  (chequeos: suman puntos)
+                       └─ rules/flags/*   (banderas: fuerzan o limitan el veredicto)
+                                 │
+                                 ▼
+               site/data/*.json  ──►  site/index.html  (panel en Vercel)
+```
+
+- **Capa de reglas enchufable**: agregar un chequeo, una bandera o una fuente de datos = un archivo nuevo más una línea en `rules/config.json`. Ver [docs/plugins.md](docs/plugins.md).
+- **Reglas transparentes**: pesos, umbrales y banderas en [docs/scoring.md](docs/scoring.md).
+- **Validación**: walk-forward mensual y prueba automática de fuga. Ver [docs/arquitectura.md](docs/arquitectura.md).
+
+## Despliegue (Vercel + GitHub Actions)
+
+- **Vercel** sirve el panel (`site/`) según `vercel.json`, sin build.
+- **GitHub Actions** (`agents.yml`) corre los agentes dos veces al día, actualiza `site/data/*.json` y hace commit. Cada commit en `main` redespliega Vercel.
+
+Configuración (una vez):
+
+1. En Vercel: **Add New → Project → Import `EdwinPuertas/nba-scanner`**. Framework Preset: **Other**. No hay que cambiar nada más: `vercel.json` ya fija el directorio de salida.
+2. (Opcional) En GitHub, **Settings → Secrets and variables → Actions**:
+   - Secreto `ODDS_API_KEY`: líneas reales de props de [The Odds API](https://the-odds-api.com).
+   - Variables `NBA_SEASONS` (`2024-25 2025-26`), `PROP_STAT` (`PTS`), `STATS_SOURCE` (`nba_api`) y `ODDS_MAX_EVENTS` (`5`).
+3. **Actions → Agentes → Run workflow** para la primera corrida. Después corre solo a las 10:05 y 17:05 (hora de Bogotá).
+
+**Sobre los datos de la NBA:** stats.nba.com suele bloquear las IP de la nube, incluidas las de GitHub Actions. Si `nba_api` falla, el runner prueba `csv_cache` y luego `synthetic`, y el panel lo muestra con un aviso. Para usar datos reales en CI, descárgalos en tu máquina y versiona el CSV:
+
+```bash
+pip install -r requirements.txt
+python pipeline.py export-cache --seasons 2024-25 2025-26
+git add data/gamelog.csv && git commit -m "Actualiza game logs" && git push
+```
+
+## Uso local
+
+```bash
+pip install -r requirements.txt
+python -m unittest discover -s tests -t .          # 31 tests
+python -m agents.runner --source synthetic         # corre los agentes y escribe site/data/
+cd site && python -m http.server 8000              # abre http://localhost:8000
+python -m rules.cli examples/over-claro.json       # evalúa un prop desde JSON
+python pipeline.py backtest --engine ml            # backtest con el motor ML
+```
+
+Bot de Telegram (solo librería estándar):
+
+```bash
+python pipeline.py snapshot --stat PTS
+export TELEGRAM_BOT_TOKEN=...                      # créalo con @BotFather
+python -m bot.telegram_bot --snapshot out/snapshot_PTS.json
+# /prop LeBron James 25.5 -115 -105 @ BOS b2b
+```
+
+## Estructura
+
+```
+agents/      orquestador con telemetría (7 agentes)
+connectors/  fuentes de datos enchufables
+core/        registro de plugins
+rules/       motor, config.json, checks/, flags/, CLI
+market/      cuotas, margen, equilibrio, Kelly
+model/       features sin fuga y proyección (reglas | ml)
+backtest/    walk-forward y métricas
+bot/         bot de Telegram (stdlib)
+data/        lector nba_api, generador sintético
+site/        panel de monitoreo (index.html + data/)
+examples/    props con el veredicto esperado
+tests/       31 tests (incluye fuga, plugins y corrida completa)
+docs/        arquitectura, puntaje, plugins
+```
+
+## Cómo leer los resultados
+
+- **Primero el MAE**: si el modelo no le gana al promedio de 10 partidos, no sirve.
+- **Luego la calibración**: cuando el modelo dice 60 %, ¿ocurre ~60 % de las veces?
+- **El ROI con línea proxy no significa nada**: la casa fija líneas mucho mejores. La rentabilidad solo se mide con líneas reales y, sobre todo, con el **CLV**.
+
+## Licencia
+
+MIT (ver `LICENSE`).

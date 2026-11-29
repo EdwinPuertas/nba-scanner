@@ -1,0 +1,31 @@
+{
+  "player": "Ejemplo Lesionado",
+  "stat": "PTS",
+  "line": 18.5,
+  "over_odds": -110,
+  "under_odds": -110,
+  "projection": {
+    "mean": 26.0,
+    "sd": 5.0
+  },
+  "recent": {
+    "games": 30,
+    "stat_mean_l10": 26.0,
+    "stat_sd_l10": 4.8,
+    "min_mean_l5": 35.0,
+    "min_mean_l10": 34.5,
+    "min_sd_l10": 2.0
+  },
+  "context": {
+    "home": true,
+    "rest_days": 3,
+    "opp_factor": 1.05
+  },
+  "expected": {
+    "side": "OVER",
+    "verdict": "NEUTRO",
+    "flags": [
+      "EDGE_SOSPECHOSO"
+    ]
+  }
+}

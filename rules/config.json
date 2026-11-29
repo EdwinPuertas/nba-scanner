@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "checks": {
+    "ventaja":     {"enabled": true, "weight": 40, "params": {"full_pp": 8.0}},
+    "estabilidad": {"enabled": true, "weight": 20, "params": {"cv_good": 0.20, "cv_bad": 0.60}},
+    "minutos":     {"enabled": true, "weight": 15, "params": {"sd_good": 3.0, "sd_bad": 8.0}},
+    "rival":       {"enabled": true, "weight": 15, "params": {"range": 0.08}},
+    "contexto":    {"enabled": true, "weight": 10, "params": {"b2b_penalty": 0.3, "rest_bonus": 0.1, "home_bonus": 0.1}},
+    "lesiones":    {"enabled": false, "weight": 10, "params": {"teammate_boost_cap": 0.15}}
+  },
+  "flags": {
+    "MUESTRA_INSUFICIENTE": {"enabled": true, "action": "force", "verdict": "EVITAR", "params": {"min_games": 5}},
+    "SIN_VENTAJA":          {"enabled": true, "action": "force", "verdict": "EVITAR", "params": {}},
+    "ROL_CAMBIANTE":        {"enabled": true, "action": "force", "verdict": "EVITAR", "params": {"drop": 0.80}},
+    "EDGE_SOSPECHOSO":      {"enabled": true, "action": "cap",   "verdict": "NEUTRO", "params": {"max_pp": 15.0}},
+    "LINEA_EN_CONTRA":      {"enabled": true, "action": "cap",   "verdict": "NEUTRO", "params": {"move": 1.0}},
+    "JUGADOR_DUDOSO":       {"enabled": true, "action": "force", "verdict": "EVITAR", "params": {"statuses": ["out", "doubtful", "questionable"]}}
+  },
+  "verdicts": [[75, "FUERTE"], [60, "VALOR"], [45, "NEUTRO"], [0, "EVITAR"]],
+  "kelly": {"fraction": 0.25, "cap": 0.05}
+}

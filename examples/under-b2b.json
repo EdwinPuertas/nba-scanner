@@ -1,0 +1,29 @@
+{
+  "player": "Ejemplo Cansado",
+  "stat": "PTS",
+  "line": 22.5,
+  "over_odds": -105,
+  "under_odds": -115,
+  "projection": {
+    "mean": 20.6,
+    "sd": 4.8
+  },
+  "recent": {
+    "games": 30,
+    "stat_mean_l10": 21.0,
+    "stat_sd_l10": 4.0,
+    "min_mean_l5": 35.0,
+    "min_mean_l10": 34.5,
+    "min_sd_l10": 2.0
+  },
+  "context": {
+    "home": false,
+    "rest_days": 1,
+    "opp_factor": 0.93
+  },
+  "expected": {
+    "side": "UNDER",
+    "verdict": "FUERTE",
+    "flags": []
+  }
+}

@@ -1,0 +1,244 @@
+{
+ "generated_at": "2026-11-29T19:04:21+00:00",
+ "started_at": "2026-11-29T19:04:17+00:00",
+ "stat": "PTS",
+ "data_source": "synthetic",
+ "fallback": false,
+ "line_kind": "proxy",
+ "last_game_date": "2025-04-06",
+ "rules_version": "0.2.0",
+ "kpis": {
+  "players": 270,
+  "props_scored": 60,
+  "fuerte": 7,
+  "valor": 15,
+  "neutro": 19,
+  "evitar": 19,
+  "flags_triggered": 14,
+  "avg_score": 55.9,
+  "agents_ok": 6,
+  "agents_total": 7
+ },
+ "flag_counts": {
+  "SIN_VENTAJA": 14
+ },
+ "agents": [
+  {
+   "name": "ingesta",
+   "role": "Descarga game logs (conector stats)",
+   "status": "ok",
+   "started": "2026-11-29T19:04:17+00:00",
+   "records": 36527,
+   "detail": "fuente synthetic",
+   "duration_s": 0.78
+  },
+  {
+   "name": "lesiones",
+   "role": "Lee el reporte de lesiones",
+   "status": "idle",
+   "started": "2026-11-29T19:04:18+00:00",
+   "records": 0,
+   "detail": "sin archivo (data/injuries.json)",
+   "duration_s": 0.0
+  },
+  {
+   "name": "features",
+   "role": "Calcula features sin fuga",
+   "status": "ok",
+   "started": "2026-11-29T19:04:18+00:00",
+   "records": 270,
+   "detail": "shift(1) antes de cada rolling",
+   "duration_s": 1.02
+  },
+  {
+   "name": "proyeccion",
+   "role": "Proyecta μ y σ por jugador",
+   "status": "ok",
+   "started": "2026-11-29T19:04:19+00:00",
+   "records": 270,
+   "detail": "σ = 0.48 + 1.06·√μ",
+   "duration_s": 0.03
+  },
+  {
+   "name": "mercado",
+   "role": "Trae líneas de props",
+   "status": "warn",
+   "started": "2026-11-29T19:04:19+00:00",
+   "records": 0,
+   "detail": "línea proxy (sin ODDS_API_KEY ni LINES_CSV)",
+   "duration_s": 0.0
+  },
+  {
+   "name": "reglas",
+   "role": "Puntaje, veredicto y banderas",
+   "status": "ok",
+   "started": "2026-11-29T19:04:19+00:00",
+   "records": 60,
+   "detail": "FUERTE 7 · VALOR 15 · NEUTRO 19 · EVITAR 19",
+   "duration_s": 0.01
+  },
+  {
+   "name": "backtest",
+   "role": "Walk-forward y calibración",
+   "status": "ok",
+   "started": "2026-11-29T19:04:19+00:00",
+   "records": 32522,
+   "detail": "MAE 3.23 · Brier 0.247",
+   "duration_s": 2.61
+  }
+ ],
+ "connectors": [
+  {
+   "name": "csv_cache",
+   "kind": "stats",
+   "description": "Game logs desde un CSV versionado (descargado localmente con nba_api)",
+   "ok": false,
+   "detail": "sin archivo (data/gamelog.csv)",
+   "active": false
+  },
+  {
+   "name": "injuries_file",
+   "kind": "injuries",
+   "description": "Reporte de lesiones desde JSON/CSV",
+   "ok": false,
+   "detail": "sin archivo (data/injuries.json)",
+   "active": false
+  },
+  {
+   "name": "lines_csv",
+   "kind": "odds",
+   "description": "Líneas desde un CSV propio",
+   "ok": false,
+   "detail": "define LINES_CSV con la ruta del archivo",
+   "active": false
+  },
+  {
+   "name": "nba_api",
+   "kind": "stats",
+   "description": "Game logs oficiales (stats.nba.com vía nba_api)",
+   "ok": false,
+   "detail": "pip install nba_api",
+   "active": false
+  },
+  {
+   "name": "odds_api",
+   "kind": "odds",
+   "description": "Líneas de props en vivo (The Odds API)",
+   "ok": false,
+   "detail": "faltan variables: ODDS_API_KEY",
+   "active": false
+  },
+  {
+   "name": "synthetic",
+   "kind": "stats",
+   "description": "Datos sintéticos para pruebas sin red",
+   "ok": true,
+   "detail": "configurado",
+   "active": true
+  }
+ ],
+ "rules": {
+  "checks": [
+   {
+    "name": "ventaja",
+    "enabled": true,
+    "weight": 40,
+    "description": "Probabilidad del modelo frente a la de equilibrio de la cuota"
+   },
+   {
+    "name": "estabilidad",
+    "enabled": true,
+    "weight": 20,
+    "description": "Coeficiente de variación del stat en 10 partidos"
+   },
+   {
+    "name": "minutos",
+    "enabled": true,
+    "weight": 15,
+    "description": "Estabilidad de los minutos (rol)"
+   },
+   {
+    "name": "rival",
+    "enabled": true,
+    "weight": 15,
+    "description": "Lo que concede el rival en esa estadística"
+   },
+   {
+    "name": "contexto",
+    "enabled": true,
+    "weight": 10,
+    "description": "Descanso y localía"
+   },
+   {
+    "name": "lesiones",
+    "enabled": false,
+    "weight": 10,
+    "description": "Compañeros fuera que liberan uso (requiere conector de lesiones)"
+   }
+  ],
+  "flags": [
+   {
+    "name": "MUESTRA_INSUFICIENTE",
+    "enabled": true,
+    "action": "force",
+    "verdict": "EVITAR",
+    "description": "Pocos partidos previos en la temporada"
+   },
+   {
+    "name": "SIN_VENTAJA",
+    "enabled": true,
+    "action": "force",
+    "verdict": "EVITAR",
+    "description": "El modelo no supera la probabilidad de equilibrio"
+   },
+   {
+    "name": "ROL_CAMBIANTE",
+    "enabled": true,
+    "action": "force",
+    "verdict": "EVITAR",
+    "description": "Caída fuerte de minutos recientes"
+   },
+   {
+    "name": "EDGE_SOSPECHOSO",
+    "enabled": true,
+    "action": "cap",
+    "verdict": "NEUTRO",
+    "description": "Ventaja tan grande que probablemente falta información"
+   },
+   {
+    "name": "LINEA_EN_CONTRA",
+    "enabled": true,
+    "action": "cap",
+    "verdict": "NEUTRO",
+    "description": "La línea se movió en contra (solo en vivo)"
+   },
+   {
+    "name": "JUGADOR_DUDOSO",
+    "enabled": true,
+    "action": "force",
+    "verdict": "EVITAR",
+    "description": "El jugador aparece en el reporte de lesiones"
+   }
+  ],
+  "verdicts": [
+   [
+    75,
+    "FUERTE"
+   ],
+   [
+    60,
+    "VALOR"
+   ],
+   [
+    45,
+    "NEUTRO"
+   ],
+   [
+    0,
+    "EVITAR"
+   ]
+  ]
+ },
+ "repo": null,
+ "run_url": null
+}

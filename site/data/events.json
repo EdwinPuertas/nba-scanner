@@ -1,0 +1,134 @@
+[
+ {
+  "t": "2026-11-29T19:04:17+00:00",
+  "agent": "runner",
+  "level": "info",
+  "msg": "inicio · fuente synthetic · stat PTS"
+ },
+ {
+  "t": "2026-11-29T19:04:18+00:00",
+  "agent": "ingesta",
+  "level": "info",
+  "msg": "36527 filas de 270 jugadores (synthetic)"
+ },
+ {
+  "t": "2026-11-29T19:04:18+00:00",
+  "agent": "lesiones",
+  "level": "warn",
+  "msg": "sin reporte de lesiones (conector injuries_file vacío)"
+ },
+ {
+  "t": "2026-11-29T19:04:19+00:00",
+  "agent": "features",
+  "level": "info",
+  "msg": "36527 filas históricas, 270 próximos partidos"
+ },
+ {
+  "t": "2026-11-29T19:04:19+00:00",
+  "agent": "proyeccion",
+  "level": "info",
+  "msg": "σ = 0.48 + 1.06·√μ"
+ },
+ {
+  "t": "2026-11-29T19:04:19+00:00",
+  "agent": "mercado",
+  "level": "warn",
+  "msg": "sin líneas reales: uso línea proxy (prom. 10 + 0.5) — solo demostración"
+ },
+ {
+  "t": "2026-11-29T19:04:19+00:00",
+  "agent": "reglas",
+  "level": "good",
+  "msg": "FUERTE Jugador CLE-2 PTS UNDER 25.5 · score 88",
+  "verdict": "FUERTE"
+ },
+ {
+  "t": "2026-11-29T19:04:19+00:00",
+  "agent": "reglas",
+  "level": "good",
+  "msg": "FUERTE Jugador SAC-3 PTS UNDER 18.5 · score 88",
+  "verdict": "FUERTE"
+ },
+ {
+  "t": "2026-11-29T19:04:19+00:00",
+  "agent": "reglas",
+  "level": "good",
+  "msg": "FUERTE Jugador CHI-4 PTS UNDER 22.5 · score 82",
+  "verdict": "FUERTE"
+ },
+ {
+  "t": "2026-11-29T19:04:19+00:00",
+  "agent": "reglas",
+  "level": "good",
+  "msg": "FUERTE Jugador SAS-1 PTS UNDER 22.5 · score 81",
+  "verdict": "FUERTE"
+ },
+ {
+  "t": "2026-11-29T19:04:19+00:00",
+  "agent": "reglas",
+  "level": "good",
+  "msg": "FUERTE Jugador IND-2 PTS UNDER 22.5 · score 81",
+  "verdict": "FUERTE"
+ },
+ {
+  "t": "2026-11-29T19:04:19+00:00",
+  "agent": "reglas",
+  "level": "good",
+  "msg": "FUERTE Jugador UTA-1 PTS UNDER 19.5 · score 80",
+  "verdict": "FUERTE"
+ },
+ {
+  "t": "2026-11-29T19:04:19+00:00",
+  "agent": "reglas",
+  "level": "good",
+  "msg": "FUERTE Jugador WAS-3 PTS UNDER 16.5 · score 76",
+  "verdict": "FUERTE"
+ },
+ {
+  "t": "2026-11-29T19:04:19+00:00",
+  "agent": "reglas",
+  "level": "good",
+  "msg": "VALOR Jugador PHI-1 PTS OVER 27.5 · score 73",
+  "verdict": "VALOR"
+ },
+ {
+  "t": "2026-11-29T19:04:19+00:00",
+  "agent": "reglas",
+  "level": "good",
+  "msg": "VALOR Jugador DEN-3 PTS OVER 16.5 · score 73",
+  "verdict": "VALOR"
+ },
+ {
+  "t": "2026-11-29T19:04:19+00:00",
+  "agent": "reglas",
+  "level": "good",
+  "msg": "VALOR Jugador MEM-1 PTS OVER 19.5 · score 71",
+  "verdict": "VALOR"
+ },
+ {
+  "t": "2026-11-29T19:04:19+00:00",
+  "agent": "reglas",
+  "level": "good",
+  "msg": "VALOR Jugador TOR-1 PTS UNDER 17.5 · score 71",
+  "verdict": "VALOR"
+ },
+ {
+  "t": "2026-11-29T19:04:19+00:00",
+  "agent": "reglas",
+  "level": "good",
+  "msg": "VALOR Jugador WAS-2 PTS OVER 16.5 · score 70",
+  "verdict": "VALOR"
+ },
+ {
+  "t": "2026-11-29T19:04:21+00:00",
+  "agent": "backtest",
+  "level": "info",
+  "msg": "MAE 3.23 vs prom.10 3.25 · Brier 0.2468"
+ },
+ {
+  "t": "2026-11-29T19:04:21+00:00",
+  "agent": "runner",
+  "level": "info",
+  "msg": "fin"
+ }
+]

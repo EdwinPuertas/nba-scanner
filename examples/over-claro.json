@@ -1,0 +1,29 @@
+{
+  "player": "Ejemplo Estrella",
+  "stat": "PTS",
+  "line": 24.5,
+  "over_odds": -110,
+  "under_odds": -110,
+  "projection": {
+    "mean": 26.6,
+    "sd": 5.5
+  },
+  "recent": {
+    "games": 30,
+    "stat_mean_l10": 26.0,
+    "stat_sd_l10": 4.8,
+    "min_mean_l5": 35.0,
+    "min_mean_l10": 34.5,
+    "min_sd_l10": 2.0
+  },
+  "context": {
+    "home": true,
+    "rest_days": 2,
+    "opp_factor": 1.07
+  },
+  "expected": {
+    "side": "OVER",
+    "verdict": "FUERTE",
+    "flags": []
+  }
+}
