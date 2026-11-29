@@ -89,12 +89,24 @@ def agent_ingesta(run: Run):
         if df is None or len(df) == 0:
             raise RuntimeError("la fuente devolvió 0 filas")
         run.state.update(df=df, data_source=src, fallback=False)
+        stats = getattr(conn, "last_fetch_stats", None)
+        if stats:
+            run.log("ingesta", f"{src}: {stats.get('games_new', 0)} partidos nuevos, "
+                               f"{stats.get('games_cached', 0)} en caché"
+                    + (f", {len(stats['errors'])} con error" if stats.get("errors") else ""),
+                    "warn" if stats.get("errors") else "info")
+        if hasattr(conn, "next_games"):
+            try:
+                run.state["schedule"] = conn.next_games()
+                run.log("ingesta", f"calendario: próximo partido de {len(run.state['schedule'])} equipos")
+            except Exception as exc:
+                run.log("ingesta", f"no se pudo leer el calendario ({exc})", "warn")
     except Exception as exc:
         if src == "synthetic":
             raise
         run.log("ingesta", f"{src} falló ({type(exc).__name__}: {str(exc)[:120]})", "warn")
         df, used = None, None
-        for alt in ("csv_cache", "synthetic"):
+        for alt in ("nba_cdn", "csv_cache", "synthetic"):
             if alt == src:
                 continue
             try:
@@ -173,10 +185,11 @@ def agent_mercado(run: Run):
 
 
 def _prop_from_row(r, run: Run, line: float, over: float, under: float,
-                   home=None, opp=None, injury=None) -> dict:
+                   home=None, opp=None, injury=None, rest_days=None) -> dict:
     from model.factors import adjust, sd_from_mu
     opp_factor = float(run.state["team_def"].get(opp, 1.0)) if opp else 1.0
-    mu = adjust(float(r["base"]), b2b=False, home=home, opp_factor=opp_factor)
+    rest = int(rest_days) if rest_days is not None else 2
+    mu = adjust(float(r["base"]), b2b=rest <= 1, home=home, opp_factor=opp_factor)
     sd = sd_from_mu(mu, *run.state["sd_ab"])
     sd10 = r["s_sd10"] if r["s_sd10"] == r["s_sd10"] else sd
     prop = {
@@ -186,7 +199,7 @@ def _prop_from_row(r, run: Run, line: float, over: float, under: float,
         "recent": {"games": int(r["games"]), "stat_mean_l10": float(r["s_l10"]), "stat_sd_l10": float(sd10),
                    "min_mean_l5": float(r["min_l5"]), "min_mean_l10": float(r["min_l10"]),
                    "min_sd_l10": float(r["min_sd10"]) if r["min_sd10"] == r["min_sd10"] else 0.0},
-        "context": {"home": home, "rest_days": 2, "opp_factor": round(opp_factor, 3), "opp": opp},
+        "context": {"home": home, "rest_days": rest, "opp_factor": round(opp_factor, 3), "opp": opp},
     }
     if injury:
         prop["injury"] = {"status": injury.get("status"), "note": injury.get("note")}
@@ -202,10 +215,22 @@ def agent_reglas(run: Run):
     by_name = {n.lower(): r for n, r in zip(nxt["PLAYER_NAME"], nxt.to_dict("records"))}
     props = []
     if run.state["line_kind"] == "proxy":
-        top = nxt[nxt["min_l10"] >= 20].sort_values("s_l10", ascending=False).head(run.state["max_props"])
+        sched = run.state.get("schedule") or {}
+        pool = nxt[nxt["min_l10"] >= 20]
+        if sched:
+            # Solo jugadores cuyo equipo juega en la próxima fecha del calendario
+            slate = min(v["date"] for v in sched.values())
+            teams = {t for t, v in sched.items() if v["date"] == slate}
+            pool = pool[pool["TEAM_ABBREVIATION"].isin(teams)]
+            run.state["slate_date"] = slate
+            run.log("reglas", f"jornada {slate}: {len(teams)} equipos, {len(pool)} jugadores con ≥20 min")
+        top = pool.sort_values("s_l10", ascending=False).head(run.state["max_props"])
         for r in top.to_dict("records"):
+            g = sched.get(r["TEAM_ABBREVIATION"], {})
             props.append(_prop_from_row(r, run, math.floor(r["s_l10"]) + 0.5, -110, -110,
-                                        injury=run.state["injuries"].get(r["PLAYER_NAME"].lower())))
+                                        home=g.get("home"), opp=g.get("opp"),
+                                        injury=run.state["injuries"].get(r["PLAYER_NAME"].lower()),
+                                        rest_days=g.get("rest_days")))
     else:
         seen = set()
         for ln in run.state["lines"]:
@@ -291,6 +316,7 @@ def publish(run: Run):
         "generated_at": now(), "started_at": run.started, "stat": run.state.get("stat"),
         "data_source": run.state.get("data_source"), "fallback": run.state.get("fallback", False),
         "line_kind": run.state.get("line_kind"), "last_game_date": run.state.get("last_date"),
+        "slate_date": run.state.get("slate_date"),
         "rules_version": cfg.get("version"), "kpis": kpis, "flag_counts": flag_counts,
         "agents": run.agents, "connectors": connectors,
         "rules": {
@@ -317,7 +343,7 @@ def publish(run: Run):
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--source", default=os.environ.get("STATS_SOURCE", "nba_api"))
+    ap.add_argument("--source", default=os.environ.get("STATS_SOURCE", "nba_cdn"))
     ap.add_argument("--seasons", nargs="+", default=os.environ.get("NBA_SEASONS", "2024-25 2025-26").split())
     ap.add_argument("--stat", default=os.environ.get("PROP_STAT", "PTS"))
     ap.add_argument("--max-props", type=int, default=60)

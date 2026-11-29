@@ -13,8 +13,8 @@ on:
       source:
         description: "Fuente de estadísticas"
         type: choice
-        options: [nba_api, csv_cache, synthetic]
-        default: nba_api
+        options: [nba_cdn, nba_api, csv_cache, synthetic]
+        default: nba_cdn
       skip_backtest:
         description: "Omitir el backtest"
         type: boolean
@@ -32,7 +32,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      STATS_SOURCE: ${{ inputs.source || vars.STATS_SOURCE || 'nba_api' }}
+      STATS_SOURCE: ${{ inputs.source || vars.STATS_SOURCE || 'nba_cdn' }}
       NBA_SEASONS: ${{ vars.NBA_SEASONS || '2024-25 2025-26' }}
       PROP_STAT: ${{ vars.PROP_STAT || 'PTS' }}
       ODDS_MAX_EVENTS: ${{ vars.ODDS_MAX_EVENTS || '5' }}
@@ -68,6 +68,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/data
+          if [ -f data/nba_cdn_gamelog.csv ]; then git add data/nba_cdn_gamelog.csv; fi
           if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
           git commit -m "datos: corrida $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase origin main
