@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T23:40:25+00:00",
+ "generated_at": "2026-11-29T23:44:06+00:00",
  "models": [
   "bayes",
   "markov",
@@ -15,7 +15,7 @@
   "mercado": 0.5411
  },
  "card": {
-  "trained_at": "2026-11-29T23:40:24+00:00",
+  "trained_at": "2026-11-29T23:44:06+00:00",
   "n_train_val": 2336,
   "n_val": 584,
   "n_full": 2920,
@@ -26,8 +26,8 @@
     "logloss": 0.5859197997190381,
     "brier": 0.19935068533201644,
     "accuracy": 0.6952054794520548,
-    "val_s": 0.97,
-    "full_s": 0.96
+    "val_s": 1.19,
+    "full_s": 1.09
    },
    "markov": {
     "description": "Cadena de Markov de orden 3 sobre la forma W/L, combinada con log5",
@@ -42,16 +42,16 @@
     "logloss": 0.5856135056324897,
     "brier": 0.20130719257538257,
     "accuracy": 0.678082191780822,
-    "val_s": 1.18,
-    "full_s": 1.21
+    "val_s": 1.61,
+    "full_s": 1.36
    },
    "transformer": {
     "description": "Encoder Transformer (2 capas, 4 cabezas) sobre los últimos 10 partidos + Elo y cuota",
     "logloss": 0.6460343969340252,
     "brier": 0.22123665062237283,
     "accuracy": 0.666095890410959,
-    "val_s": 8.3,
-    "full_s": 10.1
+    "val_s": 12.51,
+    "full_s": 15.07
    },
    "mercado": {
     "description": "Cuota de cierre sin margen (DraftKings / ESPN BET vía ESPN); si falta, el Elo",
@@ -210,7 +210,9 @@
     "UTA": false,
     "PHX": false
    },
-   "alt_markets": {},
+   "alt_markets": {
+    "kalshi": 0.385
+   },
    "p_home_models": 0.3448791774732717,
    "flags": [],
    "fired": [
@@ -260,7 +262,9 @@
     "DET": false,
     "ORL": false
    },
-   "alt_markets": {},
+   "alt_markets": {
+    "kalshi": 0.395
+   },
    "p_home_models": 0.5725690644889441,
    "flags": [
     "MODELOS EN DESACUERDO"
@@ -321,7 +325,9 @@
     "NYK": false,
     "ATL": false
    },
-   "alt_markets": {},
+   "alt_markets": {
+    "kalshi": 0.345
+   },
    "p_home_models": 0.6596408480534939,
    "flags": [],
    "fired": [
@@ -371,7 +377,9 @@
     "TOR": false,
     "DEN": false
    },
-   "alt_markets": {},
+   "alt_markets": {
+    "kalshi": 0.47029702970297027
+   },
    "p_home_models": 0.46282588976179356,
    "flags": [
     "MODELOS EN DESACUERDO"
@@ -424,7 +432,9 @@
     "POR": false,
     "NOP": false
    },
-   "alt_markets": {},
+   "alt_markets": {
+    "kalshi": 0.815
+   },
    "p_home_models": 0.7896119279043584,
    "flags": [],
    "fired": [
@@ -475,7 +485,9 @@
     "GSW": false,
     "LAC": false
    },
-   "alt_markets": {},
+   "alt_markets": {
+    "kalshi": 0.5721393034825871
+   },
    "p_home_models": 0.6062394988222651,
    "flags": [],
    "fired": [
@@ -525,7 +537,9 @@
     "SAC": false,
     "MIN": false
    },
-   "alt_markets": {},
+   "alt_markets": {
+    "kalshi": 0.24
+   },
    "p_home_models": 0.2429425195019158,
    "flags": [
     "MODELOS EN DESACUERDO"
@@ -578,7 +592,9 @@
     "CHA": false,
     "WAS": false
    },
-   "alt_markets": {},
+   "alt_markets": {
+    "kalshi": 0.5911330049261084
+   },
    "p_home_models": 0.7361547652774505,
    "flags": [
     "MODELOS EN DESACUERDO",
@@ -633,7 +649,9 @@
     "DET": false,
     "DEN": false
    },
-   "alt_markets": {},
+   "alt_markets": {
+    "kalshi": 0.5577889447236181
+   },
    "p_home_models": 0.6516280271187112,
    "flags": [],
    "fired": [
@@ -683,7 +701,9 @@
     "BKN": false,
     "OKC": false
    },
-   "alt_markets": {},
+   "alt_markets": {
+    "kalshi": 0.1921182266009852
+   },
    "p_home_models": 0.29851153952261544,
    "flags": [
     "MODELOS EN DESACUERDO",
@@ -738,7 +758,9 @@
     "HOU": false,
     "LAL": false
    },
-   "alt_markets": {},
+   "alt_markets": {
+    "kalshi": 0.6616915422885573
+   },
    "p_home_models": 0.6449277764964961,
    "flags": [],
    "fired": [
@@ -796,7 +818,9 @@
     "DAL": false,
     "BOS": false
    },
-   "alt_markets": {},
+   "alt_markets": {
+    "kalshi": 0.42
+   },
    "p_home_models": 0.40729251866373317,
    "flags": [
     "MODELOS EN DESACUERDO"
@@ -857,7 +881,9 @@
     "MIL": false,
     "SAS": false
    },
-   "alt_markets": {},
+   "alt_markets": {
+    "kalshi": 0.155
+   },
    "p_home_models": 0.15477096900917228,
    "flags": [
     "MODELOS EN DESACUERDO"
@@ -918,7 +944,9 @@
     "SAC": false,
     "NOP": false
    },
-   "alt_markets": {},
+   "alt_markets": {
+    "kalshi": 0.472636815920398
+   },
    "p_home_models": 0.5538898013612262,
    "flags": [],
    "fired": [
@@ -968,7 +996,9 @@
     "CLE": false,
     "IND": false
    },
-   "alt_markets": {},
+   "alt_markets": {
+    "kalshi": 0.6732673267326732
+   },
    "p_home_models": 0.7767276935916441,
    "flags": [
     "MODELOS EN DESACUERDO",
@@ -1023,7 +1053,9 @@
     "PHI": false,
     "MEM": false
    },
-   "alt_markets": {},
+   "alt_markets": {
+    "kalshi": 0.599009900990099
+   },
    "p_home_models": 0.6152168975323993,
    "flags": [
     "MODELOS EN DESACUERDO"
@@ -1076,7 +1108,9 @@
     "MIA": false,
     "ATL": false
    },
-   "alt_markets": {},
+   "alt_markets": {
+    "kalshi": 0.615
+   },
    "p_home_models": 0.6305581453418581,
    "flags": [],
    "fired": [
@@ -1126,7 +1160,9 @@
     "CHI": false,
     "NYK": false
    },
-   "alt_markets": {},
+   "alt_markets": {
+    "kalshi": 0.2437810945273632
+   },
    "p_home_models": 0.31882049485781866,
    "flags": [
     "MODELOS EN DESACUERDO"
@@ -1179,7 +1215,9 @@
     "HOU": false,
     "TOR": false
    },
-   "alt_markets": {},
+   "alt_markets": {
+    "kalshi": 0.6881188118811882
+   },
    "p_home_models": 0.6881727047000162,
    "flags": [
     "MODELOS EN DESACUERDO"
@@ -1232,7 +1270,9 @@
     "PHX": false,
     "LAC": false
    },
-   "alt_markets": {},
+   "alt_markets": {
+    "kalshi": 0.6878048780487805
+   },
    "p_home_models": 0.749921441431333,
    "flags": [],
    "fired": [
@@ -1283,7 +1323,9 @@
     "POR": false,
     "MIN": false
    },
-   "alt_markets": {},
+   "alt_markets": {
+    "kalshi": 0.6119402985074628
+   },
    "p_home_models": 0.6004905607919268,
    "flags": [
     "MODELOS EN DESACUERDO"
@@ -1336,7 +1378,9 @@
     "GSW": false,
     "UTA": false
    },
-   "alt_markets": {},
+   "alt_markets": {
+    "kalshi": 0.6650485436893204
+   },
    "p_home_models": 0.7484387142500368,
    "flags": [
     "MODELOS EN DESACUERDO"

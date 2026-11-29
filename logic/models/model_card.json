@@ -1,5 +1,5 @@
 {
- "trained_at": "2026-11-29T23:40:24+00:00",
+ "trained_at": "2026-11-29T23:44:06+00:00",
  "n_train_val": 2336,
  "n_val": 584,
  "n_full": 2920,
@@ -10,8 +10,8 @@
    "logloss": 0.5859197997190381,
    "brier": 0.19935068533201644,
    "accuracy": 0.6952054794520548,
-   "val_s": 0.97,
-   "full_s": 0.96
+   "val_s": 1.19,
+   "full_s": 1.09
   },
   "markov": {
    "description": "Cadena de Markov de orden 3 sobre la forma W/L, combinada con log5",
@@ -26,16 +26,16 @@
    "logloss": 0.5856135056324897,
    "brier": 0.20130719257538257,
    "accuracy": 0.678082191780822,
-   "val_s": 1.18,
-   "full_s": 1.21
+   "val_s": 1.61,
+   "full_s": 1.36
   },
   "transformer": {
    "description": "Encoder Transformer (2 capas, 4 cabezas) sobre los últimos 10 partidos + Elo y cuota",
    "logloss": 0.6460343969340252,
    "brier": 0.22123665062237283,
    "accuracy": 0.666095890410959,
-   "val_s": 8.3,
-   "full_s": 10.1
+   "val_s": 12.51,
+   "full_s": 15.07
   },
   "mercado": {
    "description": "Cuota de cierre sin margen (DraftKings / ESPN BET vía ESPN); si falta, el Elo",
