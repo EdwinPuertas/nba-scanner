@@ -1,0 +1,36 @@
+name: Probar fuentes
+
+on: workflow_dispatch
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Códigos HTTP por fuente
+        run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          probe () {
+            code=$(curl -s -o /tmp/out -w "%{http_code}" -m 25 "${@:2}" "$1" || echo "timeout")
+            size=$(wc -c < /tmp/out 2>/dev/null || echo 0)
+            echo "| $code | $size | $1 | ${#@} |" >> "$GITHUB_STEP_SUMMARY"
+          }
+          echo "| code | bytes | url | args |" >> "$GITHUB_STEP_SUMMARY"
+          echo "|---|---|---|---|" >> "$GITHUB_STEP_SUMMARY"
+          probe https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json
+          probe https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json -A "$UA"
+          probe https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json -A "$UA" -H "Referer: https://www.nba.com/"
+          probe https://cdn.nba.com/static/json/liveData/boxscore/boxscore_0022500300.json -A "$UA" -H "Referer: https://www.nba.com/"
+          probe "https://stats.nba.com/stats/scoreboardv2?GameDate=2025-11-28&LeagueID=00&DayOffset=0" -A "$UA" -H "Referer: https://www.nba.com/"
+          probe "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20251128"
+          probe "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20251128" -A "$UA"
+          probe "https://site.web.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401809239"
+          probe "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2026/types/2/events?limit=5"
+          probe "https://www.basketball-reference.com/boxscores/?month=11&day=28&year=2025" -A "$UA"
+          probe "https://api.balldontlie.io/v1/games?dates[]=2025-11-28"
+          # Muestra un evento de ESPN para conocer su estructura
+          curl -s -m 25 "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20251128" | python3 -c "
+          import json,sys
+          d=json.load(sys.stdin); ev=d.get('events',[])
+          print('eventos', len(ev))
+          for e in ev[:3]: print(e['id'], e['date'], e['name'], e['status']['type']['name'])
+          " >> "$GITHUB_STEP_SUMMARY" || true
