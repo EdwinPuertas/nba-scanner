@@ -6,36 +6,24 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - name: Estructura de cuotas ESPN
-        run: |
-          for G in 401910050 401705029; do
-            echo "## Partido $G" >> "$GITHUB_STEP_SUMMARY"
-            echo '```' >> "$GITHUB_STEP_SUMMARY"
-            curl -s -m 30 "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/$G/competitions/$G/odds" | python3 -c "
-          import json,sys
-          d=json.load(sys.stdin); items=d.get('items',[])
-          print('count', d.get('count'), 'items', len(items))
-          for it in items[:2]:
-              it=dict(it)
-              for k in ('links','$ref'): it.pop(k,None)
-              s=json.dumps(it)[:2500]; print(s)
-          " >> "$GITHUB_STEP_SUMMARY" 2>&1 || echo "error" >> "$GITHUB_STEP_SUMMARY"
-            curl -s -m 30 "https://site.web.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=$G" | python3 -c "
-          import json,sys
-          d=json.load(sys.stdin); pc=d.get('pickcenter',[])
-          print('pickcenter', len(pc)); print(json.dumps(pc[:1])[:1500])
-          print('odds', json.dumps(d.get('odds',[])[:1])[:600])
-          " >> "$GITHUB_STEP_SUMMARY" 2>&1 || echo "error" >> "$GITHUB_STEP_SUMMARY"
-            echo '```' >> "$GITHUB_STEP_SUMMARY"
-          done
-      - name: Kalshi público (NBA)
+      - name: Series de Kalshi para partidos NBA
         run: |
           echo '## Kalshi' >> "$GITHUB_STEP_SUMMARY"
           echo '```' >> "$GITHUB_STEP_SUMMARY"
-          curl -s -m 30 "https://api.elections.kalshi.com/trade-api/v2/series?category=Sports" | python3 -c "
+          curl -s -m 60 "https://api.elections.kalshi.com/trade-api/v2/series?category=Sports" | python3 -c "
           import json,sys
-          d=json.load(sys.stdin); s=[x for x in d.get('series',[]) if 'NBA' in (x.get('ticker','')+x.get('title',''))]
-          print(len(s)); [print(x.get('ticker'), '|', x.get('title')) for x in s[:25]]
-          " >> "$GITHUB_STEP_SUMMARY" 2>&1 || echo "error kalshi" >> "$GITHUB_STEP_SUMMARY"
-          curl -s -o /dev/null -w "historical/markets %{http_code}\n" -m 30 "https://api.elections.kalshi.com/trade-api/v2/historical/markets?limit=1" >> "$GITHUB_STEP_SUMMARY"
+          d=json.load(sys.stdin); s=[x for x in d.get('series',[]) if 'NBA' in x.get('ticker','') or 'Pro Basketball' in x.get('title','')]
+          print('series NBA', len(s))
+          for x in s:
+              t=(x.get('ticker','')+' '+x.get('title','')).upper()
+              if any(k in t for k in ('GAME','WINNER','MONEY','MATCH')): print(x.get('ticker'),'|',x.get('title'))
+          " >> "$GITHUB_STEP_SUMMARY" 2>&1
+          for S in KXNBAGAME KXNBA; do
+            curl -s -m 60 "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=$S&status=open&limit=5" | python3 -c "
+          import json,sys
+          d=json.load(sys.stdin); m=d.get('markets',[])
+          print('$S open', len(m))
+          for x in m[:3]: print({k:x.get(k) for k in ('ticker','event_ticker','title','yes_sub_title','subtitle','yes_bid','yes_ask','last_price','close_time')})
+          " >> "$GITHUB_STEP_SUMMARY" 2>&1
+          done
           echo '```' >> "$GITHUB_STEP_SUMMARY"

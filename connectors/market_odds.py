@@ -75,7 +75,9 @@ def _ml(side: dict, when: str):
 
 def parse_core_odds(d: dict) -> dict | None:
     """Elige el proveedor previo al partido de mayor prioridad y extrae apertura/cierre."""
-    items = [it for it in d.get("items", []) if str((it.get("provider") or {}).get("id")) not in SKIP_PROVIDERS]
+    items = [it for it in d.get("items", [])
+             if str((it.get("provider") or {}).get("id")) not in SKIP_PROVIDERS
+             and "live" not in str((it.get("provider") or {}).get("name", "")).lower()]
     if not items:
         return None
     items.sort(key=lambda it: -int((it.get("provider") or {}).get("priority", 0) or 0))
