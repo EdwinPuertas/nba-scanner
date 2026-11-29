@@ -1,5 +1,5 @@
-"""Backtest walk-forward: se entrena con todo lo anterior a cada mes y se
-predice ese mes. Nunca se usa información futura.
+"""Backtest walk-forward: se entrena con todo lo anterior a cada mes (o semana,
+al inicio de temporada) y se predice ese periodo. Nunca se usa información futura.
 
 Líneas:
 - Si se pasa un CSV de líneas reales (ver docs/arquitectura.md), se usan.
@@ -61,10 +61,13 @@ def to_prop(row: pd.Series, stat: str) -> dict:
 def run(feats: pd.DataFrame, stat: str = "PTS", engine: str = "reglas",
         lines_csv: str | None = None, min_train_months: int = 2) -> dict:
     feats = feats.dropna(subset=["target", "s_l10"]).copy()
-    feats["month"] = feats["GAME_DATE"].dt.to_period("M")
+    # Mensual si hay historia suficiente; semanal al inicio de temporada
+    n_months = feats["GAME_DATE"].dt.to_period("M").nunique()
+    freq, min_train = ("M", min_train_months) if n_months > min_train_months + 1 else ("W", 3)
+    feats["month"] = feats["GAME_DATE"].dt.to_period(freq)
     months = sorted(feats["month"].unique())
     preds = []
-    for m in months[min_train_months:]:
+    for m in months[min_train:]:
         train = feats[feats["GAME_DATE"] < m.start_time]
         test = feats[feats["month"] == m]
         if len(train) < 500 or test.empty:
