@@ -27,8 +27,9 @@ regla baja_importante:
 # 2. BANDERAS ─ avisos para quien lee el panel
 
 # Los modelos no se ponen de acuerdo: el pronóstico es frágil.
+# (0.30: con 0.20 se activaba en casi todos los partidos porque el Transformer es muy extremo)
 regla modelos_en_desacuerdo:
-  ∀ p: Desacuerdo(p) > 0.20 → bandera(p, "MODELOS EN DESACUERDO")
+  ∀ p: Desacuerdo(p) > 0.30 → bandera(p, "MODELOS EN DESACUERDO")
 
 # El voto se partió (ningún equipo tiene mayoría clara de modelos).
 regla voto_dividido:
@@ -48,4 +49,4 @@ regla favorito:
   ∀ p, e: Prob(e, p) > 0.55 ∧ Votos(e, p) > Votos(Rival(e, p), p) → veredicto(p, "FAVORITO")
 
 regla favorito_claro:
-  ∀ p, e: Prob(e, p) ≥ 0.68 ∧ Votos(e, p) = Modelos(p) ∧ Desacuerdo(p) ≤ 0.20 → veredicto(p, "FAVORITO CLARO")
+  ∀ p, e: Prob(e, p) ≥ 0.68 ∧ Votos(e, p) = Modelos(p) ∧ Desacuerdo(p) ≤ 0.30 → veredicto(p, "FAVORITO CLARO")

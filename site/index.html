@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NBA Props Scanner · Monitor de agentes</title>
+<title>NBA Scanner · Monitor de agentes</title>
 <meta name="description" content="Monitor de agentes del escáner académico de props NBA: estado de agentes, veredictos, reglas y backtest.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,14 +30,16 @@ a{color:var(--accent2)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 /* header */
 header{border-bottom:1px solid var(--line);background:rgba(6,10,20,.85);backdrop-filter:blur(6px);position:sticky;top:0;z-index:20}
-.hdr{display:flex;align-items:center;gap:28px;height:64px}
+.hdr{display:flex;align-items:center;gap:18px;height:64px}
+@media (max-width:1450px){.pill{display:none}.brand .s{display:none}}
+@media (max-width:1100px){nav{display:none}}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text)}
 .brand svg{width:38px;height:38px}
-.brand .n{font-weight:800;letter-spacing:.22em;font-size:15px}
+.brand .n{font-weight:800;letter-spacing:.18em;font-size:14px;white-space:nowrap}
 .brand .n span{color:var(--accent)}
 .brand .s{font-size:9.5px;letter-spacing:.2em;color:var(--muted)}
 nav{display:flex;gap:4px;flex:1}
-nav a{color:var(--muted);text-decoration:none;font-size:11px;letter-spacing:.18em;padding:8px 12px;border:1px solid transparent}
+nav a{color:var(--muted);text-decoration:none;font-size:10.5px;letter-spacing:.12em;padding:8px 8px;border:1px solid transparent;white-space:nowrap}
 nav a:hover,nav a.on{color:var(--text);border-color:var(--line2);background:var(--panel)}
 .hdr-r{display:flex;gap:0;align-items:stretch}
 .pill{border:1px solid var(--line2);padding:9px 14px;font-size:10.5px;letter-spacing:.16em;color:var(--muted);display:flex;align-items:center;gap:8px;white-space:nowrap}
@@ -239,21 +241,21 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;colo
 <body>
 <header>
   <div class="wrap hdr">
-    <a class="brand" href="#top" aria-label="NBA Props Scanner, inicio">
+    <a class="brand" href="#top" aria-label="NBA Scanner, inicio">
       <svg viewBox="0 0 40 40" aria-hidden="true">
         <circle cx="20" cy="20" r="17" fill="none" stroke="#4f8cff" stroke-width="1.5"/>
         <ellipse cx="20" cy="20" rx="17" ry="6.5" fill="none" stroke="#24355c" stroke-width="1.2" transform="rotate(-25 20 20)"/>
         <path d="M3 20h34M20 3c-7 8-7 26 0 34M20 3c7 8 7 26 0 34" fill="none" stroke="#f5c542" stroke-width="1.4"/>
         <circle cx="33" cy="12" r="2" fill="#3ddc84"/>
       </svg>
-      <div><div class="n">NBA PROPS<span> SCANNER</span></div><div class="s">MONITOR DE AGENTES · PROYECTO ACADÉMICO</div></div>
+      <div><div class="n">NBA<span> SCANNER</span></div><div class="s">MONITOR DE AGENTES · PROYECTO ACADÉMICO</div></div>
     </a>
     <nav aria-label="Secciones">
       <a href="#victoria">VICTORIA</a><a href="#equipos">EQUIPOS</a><a href="#jugadores">JUGADORES</a><a href="#veredictos">PROPS</a><a href="#agentes">AGENTES</a><a href="#reglas">REGLAS</a><a href="#backtest">BACKTEST</a>
     </nav>
     <div class="hdr-r">
       <div class="pill"><span class="dot" id="liveDot"></span><span id="lastRun">CARGANDO…</span></div>
-      <a class="btn" id="runBtn" href="#" target="_blank" rel="noopener" hidden>VER EN GITHUB ACTIONS ↗</a>
+      <a class="btn" id="runBtn" href="#" target="_blank" rel="noopener" hidden>GITHUB ACTIONS ↗</a>
     </div>
   </div>
 </header>
