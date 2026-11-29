@@ -1,5 +1,5 @@
 {
- "trained_at": "2026-11-29T22:56:54+00:00",
+ "trained_at": "2026-11-29T22:59:04+00:00",
  "n_train_val": 2333,
  "n_val": 584,
  "n_full": 2917,
@@ -10,44 +10,44 @@
    "logloss": 0.5972408812269817,
    "brier": 0.2044920326585613,
    "accuracy": 0.6883561643835616,
-   "val_s": 1.15,
-   "full_s": 1.01
+   "val_s": 1.06,
+   "full_s": 1.06
   },
   "markov": {
    "description": "Cadena de Markov de orden 3 sobre la forma W/L, combinada con log5",
    "logloss": 0.640594484609291,
    "brier": 0.22472195330251032,
    "accuracy": 0.6386986301369864,
-   "val_s": 0.01,
-   "full_s": 0.01
+   "val_s": 0.0,
+   "full_s": 0.0
   },
   "arboles": {
    "description": "Gradient boosting de árboles (HistGradientBoosting)",
    "logloss": 0.6124164209598244,
    "brier": 0.211241027914514,
    "accuracy": 0.6695205479452054,
-   "val_s": 1.48,
-   "full_s": 1.47
+   "val_s": 0.92,
+   "full_s": 1.34
   },
   "transformer": {
    "description": "Encoder Transformer (2 capas, 4 cabezas) sobre los últimos 10 partidos de cada equipo",
-   "logloss": 0.6470048151808854,
-   "brier": 0.22277813903397733,
-   "accuracy": 0.6626712328767124,
-   "val_s": 11.86,
-   "full_s": 14.32
+   "logloss": 0.6550369934658414,
+   "brier": 0.22507382361973816,
+   "accuracy": 0.6746575342465754,
+   "val_s": 9.71,
+   "full_s": 11.61
   }
  },
  "ensamble": {
-  "logloss": 0.5907647874704457,
-  "brier": 0.2020352282561922,
-  "accuracy": 0.6832191780821918,
-  "accuracy_voto_duro": 0.6883561643835616,
+  "logloss": 0.5907940130614132,
+  "brier": 0.20202529989973145,
+  "accuracy": 0.6815068493150684,
+  "accuracy_voto_duro": 0.6866438356164384,
   "weights": {
-   "bayes": 0.4328,
-   "markov": 0.1464,
-   "arboles": 0.2961,
-   "transformer": 0.1247
+   "bayes": 0.4428,
+   "markov": 0.1498,
+   "arboles": 0.303,
+   "transformer": 0.1044
   }
  },
  "baselines": {
