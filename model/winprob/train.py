@@ -145,7 +145,8 @@ def train_and_predict(feats: pd.DataFrame, seqs, workers: int | None = None, inc
     for j, i in enumerate(upcoming):
         r = feats.loc[i]
         probs = {n: float(next_pred[n][j]) for n in names}
-        games.append({"game_id": str(r["game_id"]), "date": str(r["date"].date()), "home": str(r["home"]),
+        games.append({"game_id": str(r["game_id"]), "date": str(r["date"].date()), "status": int(r["status"]),
+                      "home": str(r["home"]),
                       "away": str(r["away"]),
                       "models": probs, **ensemble(probs, weights),
                       "context": {k: (float(r[k]) if isinstance(r[k], (int, float, np.floating, np.integer)) else r[k])

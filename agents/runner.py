@@ -388,8 +388,12 @@ def agent_logica(run: Run):
     for g in games:
         g["injuries"] = {t: injured.get(t, False) for t in (g["home"], g["away"])}
         alt = {}
-        ev = next((v for v in kal.values() if g["home"] in v and g["away"] in v), None)
-        if ev:
+        # Kalshi: mismo partido (fecha en el ticker, p. ej. 26DEC02) y aún sin empezar;
+        # en juego, su precio es en vivo y no es comparable con la cuota previa.
+        d = datetime.fromisoformat(g["date"])
+        code = f"{d:%y}{d.strftime('%b').upper()}{d:%d}"
+        ev = next((v for k, v in kal.items() if code in str(k) and g["home"] in v and g["away"] in v), None)
+        if ev and g.get("status", 1) == 1:
             s_ = ev[g["home"]] + ev[g["away"]]
             alt["kalshi"] = ev[g["home"]] / s_ if s_ > 0 else None
         if (g["home"], g["away"]) in toa:
