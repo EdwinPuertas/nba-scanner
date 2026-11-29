@@ -62,7 +62,10 @@ def available_models(include=None):
 def train_and_predict(feats: pd.DataFrame, seqs, workers: int | None = None, include=None) -> dict:
     names = available_models(include)
     done = feats.index[feats["home_win"].notna()].to_numpy()
-    upcoming = feats.index[(feats["status"] != 3) & feats["home_win"].isna()].to_numpy()
+    # Próximos = no terminados y con fecha de hoy en adelante (hora del Este de EE. UU.).
+    # ESPN deja algunos partidos aplazados de temporadas pasadas sin cerrar: se ignoran.
+    today = pd.Timestamp.now(tz="America/New_York").tz_localize(None).normalize()
+    upcoming = feats.index[(feats["status"] != 3) & feats["home_win"].isna() & (feats["date"] >= today)].to_numpy()
     if len(done) < 200:
         raise RuntimeError(f"pocos partidos terminados para entrenar ({len(done)})")
     cut = int(len(done) * 0.8)

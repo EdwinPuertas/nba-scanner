@@ -85,5 +85,9 @@ def games_from_players(seasons: int = 2, seed: int = 3, upcoming: int = 8) -> pd
     g = g.sort_values("date").reset_index(drop=True)
     g["home_pts"] = g["home_pts"].astype(float)
     g["away_pts"] = g["away_pts"].astype(float)
-    g.loc[g.index[-upcoming:], ["status", "home_pts", "away_pts"]] = [1, None, None]
+    if upcoming:
+        # los próximos partidos van a partir de hoy, como en producción
+        idx = g.index[-upcoming:]
+        g.loc[idx, ["status", "home_pts", "away_pts"]] = [1, None, None]
+        g.loc[idx, "date"] = pd.Timestamp.now().normalize() + pd.Timedelta(days=1)
     return g[["game_id", "date", "season", "home", "away", "home_pts", "away_pts", "status"]]
