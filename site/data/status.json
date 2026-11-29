@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-29T19:04:21+00:00",
- "started_at": "2026-11-29T19:04:17+00:00",
+ "generated_at": "2026-11-29T22:10:07+00:00",
+ "started_at": "2026-11-29T22:08:59+00:00",
  "stat": "PTS",
  "data_source": "synthetic",
- "fallback": false,
+ "fallback": true,
  "line_kind": "proxy",
  "last_game_date": "2025-04-06",
  "rules_version": "0.2.0",
@@ -16,7 +16,7 @@
   "evitar": 19,
   "flags_triggered": 14,
   "avg_score": 55.9,
-  "agents_ok": 6,
+  "agents_ok": 5,
   "agents_total": 7
  },
  "flag_counts": {
@@ -26,17 +26,17 @@
   {
    "name": "ingesta",
    "role": "Descarga game logs (conector stats)",
-   "status": "ok",
-   "started": "2026-11-29T19:04:17+00:00",
+   "status": "warn",
+   "started": "2026-11-29T22:08:59+00:00",
    "records": 36527,
-   "detail": "fuente synthetic",
-   "duration_s": 0.78
+   "detail": "fuente synthetic (respaldo)",
+   "duration_s": 61.43
   },
   {
    "name": "lesiones",
    "role": "Lee el reporte de lesiones",
    "status": "idle",
-   "started": "2026-11-29T19:04:18+00:00",
+   "started": "2026-11-29T22:10:00+00:00",
    "records": 0,
    "detail": "sin archivo (data/injuries.json)",
    "duration_s": 0.0
@@ -45,16 +45,16 @@
    "name": "features",
    "role": "Calcula features sin fuga",
    "status": "ok",
-   "started": "2026-11-29T19:04:18+00:00",
+   "started": "2026-11-29T22:10:00+00:00",
    "records": 270,
    "detail": "shift(1) antes de cada rolling",
-   "duration_s": 1.02
+   "duration_s": 1.68
   },
   {
    "name": "proyeccion",
    "role": "Proyecta μ y σ por jugador",
    "status": "ok",
-   "started": "2026-11-29T19:04:19+00:00",
+   "started": "2026-11-29T22:10:02+00:00",
    "records": 270,
    "detail": "σ = 0.48 + 1.06·√μ",
    "duration_s": 0.03
@@ -63,7 +63,7 @@
    "name": "mercado",
    "role": "Trae líneas de props",
    "status": "warn",
-   "started": "2026-11-29T19:04:19+00:00",
+   "started": "2026-11-29T22:10:02+00:00",
    "records": 0,
    "detail": "línea proxy (sin ODDS_API_KEY ni LINES_CSV)",
    "duration_s": 0.0
@@ -72,7 +72,7 @@
    "name": "reglas",
    "role": "Puntaje, veredicto y banderas",
    "status": "ok",
-   "started": "2026-11-29T19:04:19+00:00",
+   "started": "2026-11-29T22:10:02+00:00",
    "records": 60,
    "detail": "FUERTE 7 · VALOR 15 · NEUTRO 19 · EVITAR 19",
    "duration_s": 0.01
@@ -81,10 +81,10 @@
    "name": "backtest",
    "role": "Walk-forward y calibración",
    "status": "ok",
-   "started": "2026-11-29T19:04:19+00:00",
+   "started": "2026-11-29T22:10:02+00:00",
    "records": 32522,
    "detail": "MAE 3.23 · Brier 0.247",
-   "duration_s": 2.61
+   "duration_s": 4.87
   }
  ],
  "connectors": [
@@ -116,8 +116,8 @@
    "name": "nba_api",
    "kind": "stats",
    "description": "Game logs oficiales (stats.nba.com vía nba_api)",
-   "ok": false,
-   "detail": "pip install nba_api",
+   "ok": true,
+   "detail": "nba_api instalado",
    "active": false
   },
   {
@@ -239,6 +239,6 @@
    ]
   ]
  },
- "repo": null,
- "run_url": null
+ "repo": "EdwinPuertas/nba-scanner",
+ "run_url": "https://github.com/EdwinPuertas/nba-scanner/actions/runs/46316095463"
 }
