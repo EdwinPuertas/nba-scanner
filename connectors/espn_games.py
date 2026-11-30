@@ -87,7 +87,7 @@ class EspnGames(Connector):
         with open(dates_p, "w", encoding="utf-8") as f:
             json.dump(sorted(done), f)
 
-    def days_to_fetch(self, today: date, done: set, seasons: int, days_ahead: int = 4) -> list[date]:
+    def days_to_fetch(self, today: date, done: set, seasons: int, days_ahead: int = 14) -> list[date]:
         start = season_start(today)
         days = []
         for k in range(seasons):

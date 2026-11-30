@@ -200,6 +200,19 @@ tr.dt td{background:rgba(6,10,20,.6);padding:14px 18px}
 .folr:last-child{border-bottom:0}
 .tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
 .tools input,.tools select{font:inherit;font-size:12px;background:var(--panel);color:var(--text);border:1px solid var(--line2);padding:8px 10px}
+
+/* calendario e histórico */
+.days{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.day{font:inherit;font-size:10.5px;letter-spacing:.12em;background:var(--panel);color:var(--muted);border:1px solid var(--line2);padding:7px 10px;cursor:pointer;text-transform:uppercase}
+.day.on{color:var(--text);border-color:var(--accent);box-shadow:inset 0 -2px 0 var(--accent)}
+.day small{display:block;font-size:9px;color:var(--dim);letter-spacing:.08em}
+.st{font-size:9.5px;font-weight:800;letter-spacing:.14em;padding:2px 6px;border:1px solid}
+.st-1{color:var(--muted);border-color:var(--line2)} .st-2{color:var(--red);border-color:var(--red);animation:blink 1.6s infinite} .st-3{color:var(--green);border-color:rgba(61,220,132,.5)}
+@keyframes blink{50%{opacity:.45}}
+@media (prefers-reduced-motion:reduce){.st-2{animation:none}}
+.score b{font-size:14px}
+.win{color:var(--text);font-weight:800} .lose{color:var(--muted)}
+.hsum{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:12px}
 /* kpis */
 .kpis{display:grid;grid-template-columns:repeat(6,1fr);border:1px solid var(--line);background:var(--panel);margin:48px 0 0}
 .kpi{padding:14px 16px;border-right:1px solid var(--line);position:relative;min-height:104px}
@@ -251,7 +264,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;colo
       <div><div class="n">NBA<span> SCANNER</span></div><div class="s">MONITOR DE AGENTES · PROYECTO ACADÉMICO</div></div>
     </a>
     <nav aria-label="Secciones">
-      <a href="#victoria">VICTORIA</a><a href="#equipos">EQUIPOS</a><a href="#jugadores">JUGADORES</a><a href="#veredictos">PROPS</a><a href="#agentes">AGENTES</a><a href="#reglas">REGLAS</a><a href="#backtest">BACKTEST</a>
+      <a href="#calendario">CALENDARIO</a><a href="#victoria">VICTORIA</a><a href="#historico">HISTÓRICO</a><a href="#equipos">EQUIPOS</a><a href="#jugadores">JUGADORES</a><a href="#veredictos">PROPS</a><a href="#agentes">AGENTES</a><a href="#reglas">REGLAS</a><a href="#backtest">BACKTEST</a>
     </nav>
     <div class="hdr-r">
       <div class="pill"><span class="dot" id="liveDot"></span><span id="lastRun">CARGANDO…</span></div>
@@ -300,6 +313,15 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;colo
   </div>
 
 
+
+  <section class="sec" id="calendario">
+    <div class="sh"><div><div class="lbl"><b>00</b> · JORNADA</div><h2>Calendario de partidos</h2></div>
+      <p class="sub" id="calSub">Partidos de hoy y de los próximos 14 días, en hora de Bogotá.</p></div>
+    <div class="days" id="days" role="tablist" aria-label="Fechas"></div>
+    <div class="tbl"><table><thead><tr><th>Hora</th><th>Partido</th><th>Estado</th><th>Marcador</th><th>Predicción</th><th>Votos</th><th>Casa</th><th>Veredicto</th></tr></thead>
+    <tbody id="calBody"></tbody></table></div>
+  </section>
+
   <section class="sec" id="victoria">
     <div class="sh"><div><div class="lbl"><b>01</b> · ENSAMBLE + LÓGICA</div><h2>Probabilidad de victoria</h2></div>
       <p class="sub" id="wpSub">Cuatro modelos entrenados en paralelo votan; el ensamble pondera por su desempeño y las reglas FOL de <code>logic/rules.fol</code> ajustan y etiquetan.</p></div>
@@ -310,6 +332,22 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;colo
       <summary class="lbl" style="cursor:pointer"><b>REGLAS FOL</b> · logic/rules.fol · EDITABLES · <span id="folCount"></span> (clic para ver)</summary>
       <div id="folRules"></div>
     </details>
+  </section>
+
+
+  <section class="sec" id="historico">
+    <div class="sh"><div><div class="lbl"><b>02B</b> · ARCHIVO</div><h2>Histórico de partidos</h2></div>
+      <p class="sub" id="hSub">Todos los partidos terminados del historial, con la cuota de cierre de la casa y la predicción del sistema cuando existía.</p></div>
+    <div class="tools">
+      <select id="hSeason" aria-label="Temporada"></select>
+      <select id="hTeam" aria-label="Equipo"><option value="">Todos los equipos</option></select>
+      <select id="hType" aria-label="Fase"><option value="">Regular y playoffs</option><option value="2">Temporada regular</option><option value="3">Playoffs</option></select>
+      <input id="hFrom" type="date" aria-label="Desde"><input id="hTo" type="date" aria-label="Hasta">
+    </div>
+    <div class="hsum" id="hSum"></div>
+    <div class="tbl"><table><thead><tr><th>Fecha</th><th>Temp.</th><th>Partido</th><th>Marcador</th><th>Ganó</th><th>Casa (cierre)</th><th>Sistema</th></tr></thead>
+    <tbody id="hBody"></tbody></table></div>
+    <button class="more" id="hMore" hidden></button>
   </section>
 
   <section class="sec" id="equipos">
@@ -677,7 +715,7 @@ function renderKpis() {
 /* ---------- victoria ---------- */
 const MCOL = {bayes: "#b98cff", markov: "#4fd1d9", arboles: "#3ddc84", transformer: "#f5c542", mercado: "#ff7a59", ensamble: "#4f8cff", elo: "#8a94a8"};
 const MNAME = {bayes: "Bayes", markov: "Markov", arboles: "Árboles", transformer: "Transformer", mercado: "Mercado", kalshi: "Kalshi", the_odds_api: "The Odds API"};
-function tname(t) { const n = state.winprob && state.winprob.team_names; return (n && n[t]) || t; }
+function tname(t) { const n = (state.winprob && state.winprob.team_names) || (state.schedule && state.schedule.team_names) || (state.ghist && state.ghist.team_names); return (n && n[t]) || t; }
 function renderWinprob() {
   const w = state.winprob;
   if (!w) { $("#mstrip").innerHTML = ""; $("#games").innerHTML = '<div class="card empty">Sin probabilidades en esta corrida.</div>'; $("#folRules").innerHTML = ""; return; }
@@ -746,6 +784,115 @@ function renderTrack() {
       <div class="tbl" style="margin-top:8px"><table><thead><tr><th></th><th>Partido</th><th>Resultado</th><th>Predicción</th><th>Casa</th></tr></thead><tbody>${games}</tbody></table></div></details>` : ""}`;
 }
 
+
+/* ---------- calendario ---------- */
+const cal = {day: null};
+function bogTime(iso) {
+  if (!iso) return "—";
+  try { return new Date(iso).toLocaleTimeString("es-CO", {timeZone: "America/Bogota", hour: "2-digit", minute: "2-digit"}); } catch { return "—"; }
+}
+function dayLabel(d) {
+  try { return new Date(d + "T12:00:00").toLocaleDateString("es-CO", {weekday: "short", day: "numeric", month: "short"}); } catch { return d; }
+}
+const STATUS = {1: "PROGRAMADO", 2: "EN JUEGO", 3: "FINAL"};
+function renderCalendar() {
+  const sc = state.schedule;
+  if (!sc || !(sc.games || []).length) { $("#days").innerHTML = ""; $("#calBody").innerHTML = '<tr><td colspan="8" class="empty">Sin partidos en el calendario.</td></tr>'; return; }
+  const dates = [...new Set(sc.games.map(g => g.date))].sort();
+  if (!cal.day || !dates.includes(cal.day)) cal.day = dates.includes(sc.today) ? sc.today : dates.find(d => d >= sc.today) || dates[0];
+  $("#days").innerHTML = dates.map(d => {
+    const n = sc.games.filter(g => g.date === d).length;
+    const tag = d === sc.today ? "HOY" : d < sc.today ? "AYER" : dayLabel(d);
+    return `<button class="day ${d === cal.day ? "on" : ""}" role="tab" aria-selected="${d === cal.day}" data-d="${esc(d)}">${esc(tag)}<small>${esc(d)} · ${n} partidos</small></button>`;
+  }).join("");
+  const rows = sc.games.filter(g => g.date === cal.day);
+  $("#calSub").textContent = `${dayLabel(cal.day)} · ${rows.length} partidos · hora de Bogotá · datos de la corrida ${ago(sc.generated_at)}${live.ok ? " · marcadores en vivo desde ESPN" : ""}`;
+  $("#calBody").innerHTML = rows.map(g => {
+    const lv = live.games[g.game_id] || {};
+    const st = lv.status || g.status, hp = lv.home_pts ?? g.home_pts, ap = lv.away_pts ?? g.away_pts;
+    const ph = g.p_home, fav = ph == null ? null : ph >= 0.5 ? g.home : g.away;
+    const hw = st === 3 && hp != null ? hp > ap : null;
+    const okPred = st === 3 && ph != null && hw != null ? ((ph >= 0.5) === hw) : null;
+    return `<tr><td>${esc(bogTime(g.time_utc))}</td>
+      <td><span class="${hw === false ? "win" : hw === true ? "lose" : ""}">${esc(g.away)}</span> @ <span class="${hw === true ? "win" : hw === false ? "lose" : ""}">${esc(g.home)}</span>
+        <div class="mut" style="font-size:10px">${esc(tname(g.away))} en ${esc(tname(g.home))}</div></td>
+      <td><span class="st st-${st}">${STATUS[st] || st}</span>${lv.clock ? ` <span class="mut">${esc(lv.clock)}</span>` : ""}</td>
+      <td class="score">${hp != null ? `<b>${esc(ap)}</b> – <b>${esc(hp)}</b>` : '<span class="mut">—</span>'}</td>
+      <td>${ph != null ? `${esc(fav)} ${pct(Math.max(ph, 1 - ph), 0)}${okPred != null ? (okPred ? ' <span class="ok-t">✓</span>' : ' <span class="bad-t">✗</span>') : ""}` : '<span class="mut">—</span>'}</td>
+      <td>${g.votes ? `${esc(g.votes[0])}–${esc(g.votes[1])}` : "—"}</td>
+      <td>${g.market_p != null ? `${esc(g.market_p >= 0.5 ? g.home : g.away)} ${pct(Math.max(g.market_p, 1 - g.market_p), 0)}` : '<span class="mut">—</span>'}</td>
+      <td>${g.verdict ? `<span class="badge" style="--vcol:${g.verdict === "FAVORITO CLARO" ? "var(--green)" : g.verdict === "FAVORITO" ? "var(--accent)" : "var(--grey)"}">${esc(g.verdict)}</span>` : '<span class="mut">—</span>'}</td></tr>`;
+  }).join("");
+}
+$("#days").addEventListener("click", e => { const b = e.target.closest("[data-d]"); if (b) { cal.day = b.dataset.d; renderCalendar(); } });
+
+/* marcadores en vivo: se intenta leer ESPN desde el navegador; si no se puede, se usa la última corrida */
+const live = {ok: false, games: {}};
+const ABBR = {GS: "GSW", NY: "NYK", SA: "SAS", NO: "NOP", UTAH: "UTA", WSH: "WAS"};
+async function refreshLive() {
+  const sc = state.schedule;
+  if (!sc || !sc.games.some(g => g.date === sc.today)) return;
+  try {
+    const r = await fetch(`https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=${sc.today.replaceAll("-", "")}`, {cache: "no-store"});
+    if (!r.ok) throw new Error(r.status);
+    const d = await r.json();
+    for (const ev of d.events || []) {
+      const c = (ev.competitions || [{}])[0], t = (ev.status || {}).type || {};
+      const side = {}; for (const x of c.competitors || []) side[x.homeAway] = x;
+      live.games[String(ev.id)] = {status: t.completed ? 3 : t.state === "in" ? 2 : 1,
+        home_pts: side.home && t.state !== "pre" ? Number(side.home.score) : null,
+        away_pts: side.away && t.state !== "pre" ? Number(side.away.score) : null,
+        clock: t.state === "in" ? (ev.status.type.shortDetail || "") : ""};
+    }
+    live.ok = true;
+  } catch { live.ok = false; }
+  renderCalendar();
+}
+
+/* ---------- histórico ---------- */
+const hst = {season: "", team: "", type: "", from: "", to: "", all: false, init: false};
+function histRows() {
+  const h = state.ghist; if (!h) return [];
+  const C = h.columns, ix = Object.fromEntries(C.map((c, i) => [c, i]));
+  return h.games.map(r => ({id: r[ix.game_id], date: r[ix.date], season: r[ix.season], type: r[ix.season_type], home: r[ix.home], away: r[ix.away],
+    hp: r[ix.home_pts], ap: r[ix.away_pts], m: r[ix.market_p], p: r[ix.p_home]}));
+}
+function renderHistory() {
+  const all = histRows();
+  if (!all.length) { $("#hBody").innerHTML = '<tr><td colspan="7" class="empty">Sin historial.</td></tr>'; return; }
+  if (!hst.init) {
+    const seasons = [...new Set(all.map(r => r.season))].filter(Boolean).sort().reverse();
+    hst.season = seasons[0] || "";
+    $("#hSeason").innerHTML = '<option value="">Todas las temporadas</option>' + seasons.map(x => `<option ${x === hst.season ? "selected" : ""}>${esc(x)}</option>`).join("");
+    const teams = [...new Set(all.flatMap(r => [r.home, r.away]))].sort();
+    $("#hTeam").innerHTML = '<option value="">Todos los equipos</option>' + teams.map(t => `<option value="${esc(t)}">${esc(t)} · ${esc(tname(t))}</option>`).join("");
+    hst.init = true;
+  }
+  let rows = all.filter(r => (!hst.season || r.season === hst.season) && (!hst.team || r.home === hst.team || r.away === hst.team)
+    && (!hst.type || String(r.type) === hst.type) && (!hst.from || r.date >= hst.from) && (!hst.to || r.date <= hst.to));
+  const n = rows.length, hwins = rows.filter(r => r.hp > r.ap).length;
+  const withM = rows.filter(r => r.m != null), mOk = withM.filter(r => (r.m >= 0.5) === (r.hp > r.ap)).length;
+  const withP = rows.filter(r => r.p != null), pOk = withP.filter(r => (r.p >= 0.5) === (r.hp > r.ap)).length;
+  let teamLine = "";
+  if (hst.team) { const w = rows.filter(r => (r.home === hst.team) === (r.hp > r.ap)).length; teamLine = `<div class="ms" style="--mc:var(--green)"><div class="n">${esc(hst.team)}</div><div class="v">${w}–${n - w}</div><div class="d">récord en el filtro</div></div>`; }
+  $("#hSum").innerHTML = `<div class="ms"><div class="n">Partidos</div><div class="v">${n}</div><div class="d">en el filtro</div></div>
+    <div class="ms" style="--mc:var(--grey)"><div class="n">Gana el local</div><div class="v">${n ? pct(hwins / n, 1) : "—"}</div><div class="d">${hwins} de ${n}</div></div>
+    <div class="ms" style="--mc:${MCOL.mercado}"><div class="n">La casa acertó</div><div class="v">${withM.length ? pct(mOk / withM.length, 1) : "—"}</div><div class="d">${mOk} de ${withM.length} con cuota de cierre</div></div>
+    <div class="ms" style="--mc:var(--accent)"><div class="n">El sistema acertó</div><div class="v">${withP.length ? pct(pOk / withP.length, 1) : "—"}</div><div class="d">${withP.length ? `${pOk} de ${withP.length} predichos antes del partido` : "aún sin predicciones evaluadas"}</div></div>${teamLine}`;
+  const LIM = 60, mb = $("#hMore");
+  mb.hidden = n <= LIM; mb.textContent = hst.all ? "MOSTRAR MENOS" : `MOSTRAR LOS ${n} PARTIDOS`;
+  if (!hst.all) rows = rows.slice(0, LIM);
+  const mark = (p, r) => p == null ? '<span class="mut">—</span>' : `${esc(p >= 0.5 ? r.home : r.away)} ${pct(Math.max(p, 1 - p), 0)} ${(p >= 0.5) === (r.hp > r.ap) ? '<span class="ok-t">✓</span>' : '<span class="bad-t">✗</span>'}`;
+  $("#hBody").innerHTML = rows.map(r => `<tr><td>${esc(r.date)}</td><td class="mut">${esc(r.season)}${r.type === 3 ? " · PO" : ""}</td>
+    <td><span class="${r.ap > r.hp ? "win" : "lose"}">${esc(r.away)}</span> @ <span class="${r.hp > r.ap ? "win" : "lose"}">${esc(r.home)}</span></td>
+    <td class="score"><b>${esc(r.ap)}</b> – <b>${esc(r.hp)}</b></td><td><b>${esc(r.hp > r.ap ? r.home : r.away)}</b></td>
+    <td>${mark(r.m, r)}</td><td>${mark(r.p, r)}</td></tr>`).join("") || '<tr><td colspan="7" class="empty">Ningún partido coincide con el filtro.</td></tr>';
+  $("#hSub").textContent = `${all.length} partidos terminados en el historial · cuota de cierre de DraftKings / ESPN BET vía ESPN.`;
+}
+[["#hSeason", "season"], ["#hTeam", "team"], ["#hType", "type"], ["#hFrom", "from"], ["#hTo", "to"]].forEach(([sel, k]) =>
+  $(sel).addEventListener("change", e => { hst[k] = e.target.value; hst.all = false; renderHistory(); }));
+$("#hMore").addEventListener("click", () => { hst.all = !hst.all; renderHistory(); });
+
 /* ---------- equipos ---------- */
 function renderTeams() {
   const t = state.teams || [];
@@ -785,13 +932,13 @@ $("#pmore").addEventListener("click", () => { pstate.all = !pstate.all; renderPl
 /* ---------- wiring ---------- */
 function renderAll() {
   renderHeader(); renderTicker(); renderBanners(); renderPipe(); renderMcards(); renderStack(); renderChecks();
-  renderWinprob(); renderTrack(); renderTeams(); renderPlayers(); renderAgents(); renderFilters(); renderTable(); renderRules(); renderBacktest(); renderKpis(); buildDots();
+  renderCalendar(); renderWinprob(); renderTrack(); renderHistory(); renderTeams(); renderPlayers(); renderAgents(); renderFilters(); renderTable(); renderRules(); renderBacktest(); renderKpis(); buildDots();
   if (reduced) requestAnimationFrame(draw); else startViz();
 }
 async function load() {
-  const [status, verdicts, events, history, backtest, winprob, teams, players, track] = await Promise.all(["status.json", "verdicts.json", "events.json", "history.json", "backtest.json", "winprob.json", "teams.json", "players.json", "track_record.json"].map(getJSON));
+  const [status, verdicts, events, history, backtest, winprob, teams, players, track, schedule, ghist] = await Promise.all(["status.json", "verdicts.json", "events.json", "history.json", "backtest.json", "winprob.json", "teams.json", "players.json", "track_record.json", "schedule.json", "games_history.json"].map(getJSON));
   Object.assign(state, {status, verdicts: Array.isArray(verdicts) ? verdicts : [], events: Array.isArray(events) ? events : [], history: Array.isArray(history) ? history : [], backtest,
-    winprob, track, teams: Array.isArray(teams) ? teams : [], players: Array.isArray(players) ? players : []});
+    winprob, track, schedule, ghist, teams: Array.isArray(teams) ? teams : [], players: Array.isArray(players) ? players : []});
   renderAll();
 }
 $("#more").addEventListener("click", () => { state.showAll = !state.showAll; renderTable(); });
@@ -805,8 +952,9 @@ $("#vbody").addEventListener("click", e => { const tr = e.target.closest("tr.vr"
 $("#vbody").addEventListener("keydown", e => { const tr = e.target.closest("tr.vr"); if (tr && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); toggleRow(tr); } });
 const navObs = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) document.querySelectorAll("nav a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + en.target.id)); }), {rootMargin: "-40% 0px -55% 0px"});
 document.querySelectorAll("section.sec").forEach(s => navObs.observe(s));
-load();
+load().then(refreshLive);
 setInterval(load, 60000);
+setInterval(refreshLive, 30000);
 setInterval(renderHeader, 30000);
 </script>
 </body>

@@ -606,6 +606,87 @@ def build_teams(run: Run) -> list:
     return out
 
 
+def _season_label(y):
+    try:
+        y = int(y)
+        return f"{y - 1}-{str(y)[-2:]}"
+    except (TypeError, ValueError):
+        return None
+
+
+def _games_frame(run: Run):
+    import pandas as pd
+    g = run.state.get("games")
+    if g is None:
+        return None
+    g = g.copy()
+    for c, v in (("time_utc", None), ("season_type", 2)):
+        if c not in g:
+            g[c] = v
+    g["date"] = pd.to_datetime(g["date"])
+    g["time_utc"] = g["time_utc"].fillna("").astype(str)
+    return g
+
+
+def build_schedule(run: Run) -> dict:
+    """Partidos de hoy (incluidos los en juego) y de los próximos 14 días."""
+    import pandas as pd
+    g = _games_frame(run)
+    if g is None:
+        return {"games": []}
+    today = pd.Timestamp(datetime.now(timezone(timedelta(hours=-5))).date())
+    cur = g[(g["date"] >= today - pd.Timedelta(days=1)) & (g["date"] <= today + pd.Timedelta(days=14))]
+    preds = {x["game_id"]: x for x in run.state.get("winprob", {}).get("games", [])}
+    preds.update({x["game_id"]: x for x in run.state.get("winprob_games", [])})
+    odds = run.state.get("odds", {})
+    out = []
+    for r in cur.sort_values(["date", "time_utc"]).itertuples(index=False):
+        gid = str(r.game_id)
+        pr = preds.get(gid)
+        o = odds.get(gid) or {}
+        mp = o.get("p_home_close") or o.get("p_home_open")
+        out.append({"game_id": gid, "date": str(r.date.date()), "time_utc": r.time_utc or None, "home": r.home, "away": r.away,
+                    "status": int(r.status) if r.status == r.status else 1,
+                    "home_pts": None if pd.isna(r.home_pts) else int(r.home_pts),
+                    "away_pts": None if pd.isna(r.away_pts) else int(r.away_pts),
+                    "p_home": round(pr["p_home"], 4) if pr else None,
+                    "votes": [pr["votes_home"], pr["votes_away"]] if pr else None,
+                    "verdict": pr.get("verdict") if pr else None,
+                    "market_p": round(float(mp), 4) if mp not in (None, "") else None,
+                    "provider": o.get("provider")})
+    return {"generated_at": now(), "today": str(today.date()), "games": out, "team_names": TEAM_NAMES}
+
+
+def build_games_history(run: Run) -> dict:
+    """Todos los partidos terminados del historial con cuota de cierre y, si existe,
+    la predicción guardada antes del partido."""
+    import pandas as pd
+    g = _games_frame(run)
+    if g is None:
+        return {"games": []}
+    fin = g[g["status"] == 3].sort_values(["date", "time_utc"], ascending=False)
+    odds = run.state.get("odds", {})
+    pred = {}
+    for r in _read_pred_log():
+        if r["game_id"] not in pred or r["logged_at"] > pred[r["game_id"]]["logged_at"]:
+            pred[r["game_id"]] = r
+    rows = []
+    for r in fin.itertuples(index=False):
+        if pd.isna(r.home_pts) or pd.isna(r.away_pts):
+            continue
+        gid = str(r.game_id)
+        o = odds.get(gid) or {}
+        mp = o.get("p_home_close") or o.get("p_home_open")
+        p = pred.get(gid)
+        rows.append([gid, str(r.date.date()), _season_label(r.season), int(r.season_type) if r.season_type == r.season_type else 2,
+                     r.home, r.away, int(r.home_pts), int(r.away_pts),
+                     round(float(mp), 4) if mp not in (None, "") else None,
+                     round(float(p["p_home"]), 4) if p else None])
+    return {"generated_at": now(), "columns": ["game_id", "date", "season", "season_type", "home", "away",
+                                                "home_pts", "away_pts", "market_p", "p_home"],
+            "games": rows, "team_names": TEAM_NAMES}
+
+
 def publish(run: Run):
     os.makedirs(SITE_DATA, exist_ok=True)
     cfg = load_config()
@@ -654,6 +735,9 @@ def publish(run: Run):
     if run.state.get("track"):
         files["track_record.json"] = run.state["track"]
     files["players.json"] = build_players(run)
+    if "games" in run.state:
+        files["schedule.json"] = build_schedule(run)
+        files["games_history.json"] = build_games_history(run)
     files["teams.json"] = build_teams(run)
     if "winprob" in run.state:
         files["winprob.json"] = {
@@ -664,7 +748,8 @@ def publish(run: Run):
         }
     for name, obj in files.items():
         with open(os.path.join(SITE_DATA, name), "w", encoding="utf-8") as f:
-            json.dump(clean(obj), f, ensure_ascii=False, indent=1, default=str)
+            json.dump(clean(obj), f, ensure_ascii=False, default=str,
+                      **({"separators": (",", ":")} if name == "games_history.json" else {"indent": 1}))
     print(f"Publicado en {SITE_DATA}: {', '.join(files)}")
 
 

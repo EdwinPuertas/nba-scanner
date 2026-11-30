@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.0 — 2026-11-30
+- Vista Calendario: partidos de ayer, hoy y los próximos 14 días por fecha, hora de Bogotá, estado, marcador (en vivo desde ESPN si el navegador lo permite), predicción, votos, cuota y veredicto.
+- Vista Histórico: todos los partidos terminados con filtros (temporada, equipo, fase, fechas), récord del equipo, acierto de la casa y del sistema.
+- `site/data/schedule.json` y `site/data/games_history.json`.
+
 ## 0.5.0 — 2026-11-30
 - Job diario `retrain.yml` a las 4:07 a. m. (Bogotá): resultados del día anterior, evaluación y reentrenamiento.
 - Agente `evaluacion`: compara la última predicción previa de cada partido con el resultado real (día anterior y acumulado, frente al mercado).
