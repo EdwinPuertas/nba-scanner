@@ -56,7 +56,10 @@ La cuota de cierre incorpora información hasta el inicio del partido; para los 
 ## Despliegue (Vercel + GitHub Actions)
 
 - **Vercel** sirve el panel (`site/`) según `vercel.json`, sin build.
-- **GitHub Actions** (`agents.yml`) corre los agentes dos veces al día, actualiza `site/data/*.json` y hace commit. Cada commit en `main` redespliega Vercel.
+- **GitHub Actions** corre los agentes, actualiza `site/data/*.json` y hace commit. Cada commit en `main` redespliega Vercel.
+  - `retrain.yml` — **todos los días a las 4:07 a. m. (Bogotá)**: trae los resultados, box scores y cuotas de cierre del día anterior, compara las predicciones previas con lo que pasó (`site/data/track_record.json`) y reentrena los modelos en paralelo con todo el historial.
+  - `agents.yml` — 5:17 p. m. (Bogotá): refresca cuotas y predicciones antes de los partidos.
+  - Respaldo manual: modifica `.github/run-now` y haz push, o usa **Actions → Reentrenar → Run workflow**.
 
 Configuración (una vez):
 
@@ -64,7 +67,7 @@ Configuración (una vez):
 2. (Opcional) En GitHub, **Settings → Secrets and variables → Actions**:
    - Secreto `ODDS_API_KEY`: líneas reales de props de [The Odds API](https://the-odds-api.com).
    - Variables `NBA_SEASONS` (`2024-25 2025-26`), `PROP_STAT` (`PTS`), `STATS_SOURCE` (`nba_api`) y `ODDS_MAX_EVENTS` (`5`).
-3. **Actions → Agentes → Run workflow** para la primera corrida. Después corre solo a las 10:05 y 17:05 (hora de Bogotá).
+3. **Actions → Reentrenar (diario 4 a. m.) → Run workflow** para la primera corrida. Después corre solo.
 
 **Sobre los datos de la NBA:** la fuente por defecto es `espn`: el calendario y los box scores de la API pública de ESPN, sin API key (probado desde GitHub Actions; cdn.nba.com responde 403 y stats.nba.com no responde). Cada corrida descarga solo los partidos nuevos y guarda el caché en `data/espn_gamelog.csv`. También trae el próximo rival, la localía y los días de descanso de cada equipo. Si falla, el runner prueba `nba_cdn`, `csv_cache` y `synthetic`, y el panel avisa cuál se usó.
 

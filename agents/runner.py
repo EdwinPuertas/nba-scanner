@@ -408,7 +408,124 @@ def agent_logica(run: Run):
         p = max(g["p_home"], 1 - g["p_home"])
         run.log("logica", f"{g['away']} @ {g['home']}: {fav} {p:.0%} · votos {g['votes_home']}-{g['votes_away']}"
                 + (f" · {g.get('verdict')}" if g.get("verdict") else ""), "good" if p >= 0.65 else "info")
+    if run.state.get("data_source") != "synthetic":
+        n = log_predictions(run)
+        run.log("logica", f"{n} predicciones previas guardadas para evaluarlas cuando terminen los partidos")
     return {"records": len(games), "detail": f"{len(rules)} reglas FOL · {fired} disparos"}
+
+
+# ---------------------------------------------------------------- evaluación del día anterior
+
+PRED_LOG = os.path.join(ROOT, "data", "predictions_log.csv")
+PRED_FIELDS = ["game_id", "date", "logged_at", "home", "away", "p_home", "p_home_models", "market_p",
+               "has_market", "models"]
+
+
+def _read_pred_log():
+    import csv
+    if not os.path.exists(PRED_LOG):
+        return []
+    with open(PRED_LOG, encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def agent_evaluacion(run: Run):
+    """Compara las predicciones guardadas ANTES de cada partido con el resultado real.
+    Toma la última predicción previa al inicio de cada partido ya terminado."""
+    import numpy as np
+    if "games" not in run.state:
+        return {"status": "skipped", "records": 0, "detail": "sin historial"}
+    log = _read_pred_log()
+    if not log:
+        run.state["track"] = None
+        run.log("evaluacion", "todavía no hay predicciones guardadas para evaluar", "warn")
+        return {"status": "idle", "records": 0, "detail": "sin predicciones previas"}
+    g = run.state["games"]
+    finals = {str(r.game_id): r for r in g[g["status"] == 3].itertuples(index=False)}
+    last = {}
+    for r in log:                                   # la última predicción previa gana
+        if r["game_id"] in finals:
+            if r["game_id"] not in last or r["logged_at"] > last[r["game_id"]]["logged_at"]:
+                last[r["game_id"]] = r
+    rows = []
+    for gid, r in last.items():
+        f = finals[gid]
+        y = int(float(f.home_pts) > float(f.away_pts))
+        models = json.loads(r["models"]) if r.get("models") else {}
+        rows.append({"game_id": gid, "date": r["date"], "home": r["home"], "away": r["away"],
+                     "home_pts": int(f.home_pts), "away_pts": int(f.away_pts), "home_win": y,
+                     "p_home": float(r["p_home"]), "p_home_models": float(r["p_home_models"]),
+                     "market_p": float(r["market_p"]) if r.get("market_p") not in (None, "") else None,
+                     "has_market": r.get("has_market") in ("1", "True", "true"), "models": models})
+    if not rows:
+        run.state["track"] = None
+        return {"status": "idle", "records": 0, "detail": "ningún partido predicho ha terminado"}
+
+    def summary(rs):
+        if not rs:
+            return None
+        y = np.array([r["home_win"] for r in rs])
+        out = {"n": len(rs)}
+        for key, getter in (("sistema", lambda r: r["p_home"]), ("ensamble", lambda r: r["p_home_models"])):
+            p = np.clip(np.array([getter(r) for r in rs]), 1e-4, 1 - 1e-4)
+            out[key] = {"accuracy": float(np.mean((p > 0.5) == (y == 1))),
+                        "logloss": float(-np.mean(y * np.log(p) + (1 - y) * np.log(1 - p))),
+                        "brier": float(np.mean((p - y) ** 2))}
+        mk = [r for r in rs if r["has_market"] and r["market_p"] is not None]
+        if mk:
+            ym = np.array([r["home_win"] for r in mk])
+            pm = np.clip(np.array([r["market_p"] for r in mk]), 1e-4, 1 - 1e-4)
+            ps = np.clip(np.array([r["p_home"] for r in mk]), 1e-4, 1 - 1e-4)
+            out["mercado"] = {"n": len(mk), "accuracy": float(np.mean((pm > 0.5) == (ym == 1))),
+                              "logloss": float(-np.mean(ym * np.log(pm) + (1 - ym) * np.log(1 - pm)))}
+            out["sistema_en_partidos_con_cuota"] = {"logloss": float(-np.mean(ym * np.log(ps) + (1 - ym) * np.log(1 - ps)))}
+        per = {}
+        for r in rs:
+            for m, p in r["models"].items():
+                per.setdefault(m, []).append((p, r["home_win"]))
+        out["modelos"] = {m: {"accuracy": float(np.mean([(p > 0.5) == (yy == 1) for p, yy in v])), "n": len(v)}
+                          for m, v in per.items()}
+        return out
+
+    rows.sort(key=lambda r: (r["date"], r["game_id"]))
+    yesterday = (datetime.now(timezone(timedelta(hours=-5))) - timedelta(days=1)).date().isoformat()
+    last_day = max(r["date"] for r in rows)
+    day = yesterday if any(r["date"] == yesterday for r in rows) else last_day
+    day_rows = [r for r in rows if r["date"] == day]
+    track = {"day": day, "dia": summary(day_rows), "acumulado": summary(rows),
+             "desde": rows[0]["date"], "partidos": rows[-60:][::-1]}
+    run.state["track"] = track
+    d = track["dia"]
+    run.log("evaluacion", f"{day}: el sistema acertó {round(d['sistema']['accuracy'] * d['n'])} de {d['n']} "
+            f"({d['sistema']['accuracy']:.0%}) · log-loss {d['sistema']['logloss']:.3f}"
+            + (f" · mercado {d['mercado']['accuracy']:.0%}" if d.get("mercado") else ""), "good" if d["sistema"]["accuracy"] >= 0.6 else "info")
+    a = track["acumulado"]
+    run.log("evaluacion", f"acumulado desde {track['desde']}: {a['sistema']['accuracy']:.1%} en {a['n']} partidos")
+    return {"records": len(rows), "detail": f"{day}: {d['sistema']['accuracy']:.0%} de {d['n']} · acumulado {a['sistema']['accuracy']:.0%} de {a['n']}"}
+
+
+def log_predictions(run: Run):
+    """Guarda las predicciones de partidos que AÚN NO empiezan (para evaluarlas mañana)."""
+    import csv
+    games = [g for g in run.state.get("winprob_games", []) if g.get("status", 1) == 1]
+    if not games:
+        return 0
+    exists = os.path.exists(PRED_LOG)
+    os.makedirs(os.path.dirname(PRED_LOG), exist_ok=True)
+    stamp = now()
+    with open(PRED_LOG, "a", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=PRED_FIELDS)
+        if not exists:
+            w.writeheader()
+        for g in games:
+            ctx = g.get("context", {})
+            w.writerow({"game_id": g["game_id"], "date": g["date"], "logged_at": stamp, "home": g["home"],
+                        "away": g["away"], "p_home": round(g["p_home"], 5),
+                        "p_home_models": round(g.get("p_home_models", g["p_home"]), 5),
+                        "market_p": round(ctx["market_p"], 5) if ctx.get("has_market") else "",
+                        "has_market": int(bool(ctx.get("has_market"))),
+                        "models": json.dumps({k: round(v, 5) for k, v in g["models"].items()})})
+    return len(games)
 
 
 # ---------------------------------------------------------------- publicación
@@ -534,6 +651,8 @@ def publish(run: Run):
              "history.json": history}
     if "backtest" in run.state:
         files["backtest.json"] = run.state["backtest"]
+    if run.state.get("track"):
+        files["track_record.json"] = run.state["track"]
     files["players.json"] = build_players(run)
     files["teams.json"] = build_teams(run)
     if "winprob" in run.state:
@@ -574,6 +693,7 @@ def main(argv=None) -> int:
         ("mercado", "Trae líneas de props", agent_mercado, True),
         ("reglas", "Puntaje, veredicto y banderas", agent_reglas, True),
         ("historial", "Historial de partidos (ESPN, en paralelo)", agent_historial, False),
+        ("evaluacion", "Compara las predicciones de ayer con los resultados", agent_evaluacion, False),
         ("cuotas", "Cuotas de casas de apuestas (historial y en vivo)", agent_cuotas, False),
         ("modelos", "Entrena Bayes, Markov, Árboles y Transformer en paralelo + mercado", agent_modelos, False),
         ("logica", "Ensamble con votación + reglas FOL", agent_logica, False),

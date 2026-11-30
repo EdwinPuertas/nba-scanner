@@ -30,7 +30,7 @@ class TestRunner(unittest.TestCase):
                 st = json.load(f)
             self.assertEqual(st["data_source"], "synthetic")
             self.assertEqual(st["line_kind"], "proxy")
-            self.assertEqual(len(st["agents"]), 11)
+            self.assertEqual(len(st["agents"]), 12)
             self.assertEqual({a["name"] for a in st["agents"] if a["status"] == "error"}, set())
             with open(os.path.join(tmp, "verdicts.json"), encoding="utf-8") as f:
                 v = json.load(f)
@@ -114,3 +114,45 @@ class TestMarketFeature(unittest.TestCase):
         f, _, _ = build(games_from_players(), with_sequences=False, odds={})
         self.assertEqual(int(f["has_market"].sum()), 0)
         self.assertTrue((f["market_p"] == f["elo_prob"]).all())
+
+
+@unittest.skipUnless(HAVE, "requiere pandas y scikit-learn")
+class TestEvaluacion(unittest.TestCase):
+    def test_yesterday_predictions_scored_against_results(self):
+        import csv
+        import json as _json
+        import pandas as pd
+        import agents.runner as runner
+        tmp = tempfile.mkdtemp()
+        old = runner.PRED_LOG
+        runner.PRED_LOG = os.path.join(tmp, "log.csv")
+        try:
+            games = pd.DataFrame([
+                {"game_id": "1", "date": pd.Timestamp("2026-11-29"), "season": 2027, "home": "BOS", "away": "LAL",
+                 "home_pts": 110, "away_pts": 100, "status": 3},
+                {"game_id": "2", "date": pd.Timestamp("2026-11-29"), "season": 2027, "home": "DEN", "away": "UTA",
+                 "home_pts": 95, "away_pts": 101, "status": 3},
+                {"game_id": "3", "date": pd.Timestamp("2026-12-01"), "season": 2027, "home": "MIA", "away": "NYK",
+                 "home_pts": None, "away_pts": None, "status": 1}])
+            with open(runner.PRED_LOG, "w", newline="", encoding="utf-8") as f:
+                w = csv.DictWriter(f, fieldnames=runner.PRED_FIELDS)
+                w.writeheader()
+                base = {"home": "BOS", "away": "LAL", "date": "2026-11-29", "has_market": 1, "market_p": 0.6,
+                        "models": _json.dumps({"bayes": 0.7, "markov": 0.4})}
+                # dos predicciones del partido 1: debe usarse la más reciente (0.8)
+                w.writerow({**base, "game_id": "1", "logged_at": "2026-11-29T09:00:00", "p_home": 0.3, "p_home_models": 0.3})
+                w.writerow({**base, "game_id": "1", "logged_at": "2026-11-29T22:00:00", "p_home": 0.8, "p_home_models": 0.75})
+                w.writerow({**base, "game_id": "2", "home": "DEN", "away": "UTA", "logged_at": "2026-11-29T22:00:00",
+                            "p_home": 0.7, "p_home_models": 0.7})
+            run = runner.Run()
+            run.state["games"] = games
+            res = runner.agent_evaluacion(run)
+            t = run.state["track"]
+            self.assertEqual(t["dia"]["n"], 2)
+            self.assertAlmostEqual(t["dia"]["sistema"]["accuracy"], 0.5)        # acierta BOS, falla DEN
+            self.assertEqual(t["partidos"][0]["p_home"] if t["partidos"][0]["game_id"] == "1" else t["partidos"][1]["p_home"], 0.8)
+            self.assertEqual(t["dia"]["modelos"]["bayes"]["n"], 2)
+            self.assertIn("50%", res["detail"])
+        finally:
+            runner.PRED_LOG = old
+            shutil.rmtree(tmp)

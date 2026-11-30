@@ -270,7 +270,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;colo
   <div class="hero">
     <div>
       <div class="eyebrow">ESCÁNER DE PROPS · NBA</div>
-      <h1>Once agentes.<br><em>Cada partido,<br>auditado.</em></h1>
+      <h1>Doce agentes.<br><em>Cada partido,<br>auditado.</em></h1>
       <p class="lead">Los agentes descargan el historial de ESPN, entrenan en paralelo cuatro modelos (Bayes, Markov, Árboles y Transformer) que, junto con las cuotas de las casas de apuestas, votan quién gana cada partido, y pasan el resultado por reglas en lógica de primer orden que puedes leer y editar. También evalúan los props de todos los jugadores de la jornada.</p>
       <label class="sr" for="q">Buscar jugador</label>
       <div class="search"><span>›</span><input id="q" type="search" placeholder="buscar jugador · ej. LeBron" autocomplete="off"><a href="#veredictos">VER</a></div>
@@ -303,6 +303,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;colo
   <section class="sec" id="victoria">
     <div class="sh"><div><div class="lbl"><b>01</b> · ENSAMBLE + LÓGICA</div><h2>Probabilidad de victoria</h2></div>
       <p class="sub" id="wpSub">Cuatro modelos entrenados en paralelo votan; el ensamble pondera por su desempeño y las reglas FOL de <code>logic/rules.fol</code> ajustan y etiquetan.</p></div>
+    <div class="card" id="track" style="margin-bottom:16px"></div>
     <div class="mstrip" id="mstrip"></div>
     <div class="games" id="games"></div>
     <details class="card" style="margin-top:16px">
@@ -389,7 +390,7 @@ const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const RANK = {FUERTE: 3, VALOR: 2, NEUTRO: 1, EVITAR: 0};
 const VCOL = {FUERTE: "#3ddc84", VALOR: "#4f8cff", NEUTRO: "#8a94a8", EVITAR: "#ff4d5e"};
 const LVCOL = {info: "#aab6cf", warn: "#f5c542", error: "#ff4d5e", good: "#3ddc84", danger: "#ff4d5e"};
-const AG_LABEL = {ingesta: "Ingesta", lesiones: "Lesiones", features: "Features", proyeccion: "Proyección", mercado: "Mercado", reglas: "Reglas", historial: "Historial", cuotas: "Cuotas", modelos: "Modelos", logica: "Lógica", backtest: "Backtest"};
+const AG_LABEL = {ingesta: "Ingesta", lesiones: "Lesiones", features: "Features", proyeccion: "Proyección", mercado: "Mercado", reglas: "Reglas", historial: "Historial", evaluacion: "Evaluación", cuotas: "Cuotas", modelos: "Modelos", logica: "Lógica", backtest: "Backtest"};
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const state = {status: null, verdicts: [], events: [], history: [], backtest: null, filter: "TODOS", q: "", showAll: false, sortK: "vrank", sortDir: -1, open: new Set()};
 
@@ -721,6 +722,30 @@ function renderWinprob() {
   $("#folRules").innerHTML = (w.rules || []).map(r => `<div class="folr"><div style="display:flex;justify-content:space-between"><b>${esc(r.name)}</b><span class="mut">disparó ${esc(r.fired)} ${r.fired === 1 ? "vez" : "veces"}</span></div><pre class="fol">${esc(r.text)}</pre></div>`).join("") || '<div class="empty">sin reglas</div>';
 }
 
+
+/* ---------- evaluación del día anterior ---------- */
+function renderTrack() {
+  const t = state.track, el = $("#track");
+  if (!t || !t.dia) { el.innerHTML = '<div class="lbl"><b>EVALUACIÓN</b> · AYER</div><p class="sub" style="margin:8px 0 0">Todavía no hay partidos terminados con predicción guardada. El job de las 4:00 a. m. los compara con los resultados reales.</p>'; return; }
+  const d = t.dia, a = t.acumulado;
+  const hit = n => `${Math.round(n.sistema.accuracy * d.n)} de ${d.n}`;
+  const games = (t.partidos || []).filter(g => g.date === t.day).map(g => {
+    const ok = (g.p_home > 0.5) === (g.home_win === 1);
+    const fav = g.p_home >= 0.5 ? g.home : g.away;
+    return `<tr><td>${ok ? '<span class="ok-t">✓</span>' : '<span class="bad-t">✗</span>'}</td><td>${esc(g.away)} @ <b>${esc(g.home)}</b></td>
+      <td>${esc(g.away_pts)}–${esc(g.home_pts)}</td><td>${esc(fav)} ${pct(Math.max(g.p_home, 1 - g.p_home), 0)}</td>
+      <td class="mut">${g.market_p != null ? pct(g.market_p, 0) + " local" : "—"}</td></tr>`;
+  }).join("");
+  el.innerHTML = `<div class="lbl"><b>EVALUACIÓN</b> · PREDICCIONES PREVIAS VS RESULTADO REAL</div>
+    <div class="mstrip" style="margin:10px 0 0">
+      <div class="ms" style="--mc:var(--accent)"><div class="n">Ayer · ${esc(t.day)}</div><div class="v">${pct(d.sistema.accuracy, 0)}</div><div class="d">${hit(d)} aciertos · log-loss ${num(d.sistema.logloss, 3)}</div></div>
+      ${d.mercado ? `<div class="ms" style="--mc:${MCOL.mercado}"><div class="n">Mercado ayer</div><div class="v">${pct(d.mercado.accuracy, 0)}</div><div class="d">log-loss ${num(d.mercado.logloss, 3)} en ${esc(d.mercado.n)} partidos</div></div>` : ""}
+      <div class="ms" style="--mc:var(--green)"><div class="n">Acumulado</div><div class="v">${pct(a.sistema.accuracy, 1)}</div><div class="d">${esc(a.n)} partidos desde ${esc(t.desde)} · log-loss ${num(a.sistema.logloss, 3)}${a.mercado ? ` · mercado ${num(a.mercado.logloss, 3)}` : ""}</div></div>
+    </div>
+    ${games ? `<details style="margin-top:10px"><summary class="lbl" style="cursor:pointer"><b>PARTIDOS DE AYER</b> (clic para ver)</summary>
+      <div class="tbl" style="margin-top:8px"><table><thead><tr><th></th><th>Partido</th><th>Resultado</th><th>Predicción</th><th>Casa</th></tr></thead><tbody>${games}</tbody></table></div></details>` : ""}`;
+}
+
 /* ---------- equipos ---------- */
 function renderTeams() {
   const t = state.teams || [];
@@ -760,13 +785,13 @@ $("#pmore").addEventListener("click", () => { pstate.all = !pstate.all; renderPl
 /* ---------- wiring ---------- */
 function renderAll() {
   renderHeader(); renderTicker(); renderBanners(); renderPipe(); renderMcards(); renderStack(); renderChecks();
-  renderWinprob(); renderTeams(); renderPlayers(); renderAgents(); renderFilters(); renderTable(); renderRules(); renderBacktest(); renderKpis(); buildDots();
+  renderWinprob(); renderTrack(); renderTeams(); renderPlayers(); renderAgents(); renderFilters(); renderTable(); renderRules(); renderBacktest(); renderKpis(); buildDots();
   if (reduced) requestAnimationFrame(draw); else startViz();
 }
 async function load() {
-  const [status, verdicts, events, history, backtest, winprob, teams, players] = await Promise.all(["status.json", "verdicts.json", "events.json", "history.json", "backtest.json", "winprob.json", "teams.json", "players.json"].map(getJSON));
+  const [status, verdicts, events, history, backtest, winprob, teams, players, track] = await Promise.all(["status.json", "verdicts.json", "events.json", "history.json", "backtest.json", "winprob.json", "teams.json", "players.json", "track_record.json"].map(getJSON));
   Object.assign(state, {status, verdicts: Array.isArray(verdicts) ? verdicts : [], events: Array.isArray(events) ? events : [], history: Array.isArray(history) ? history : [], backtest,
-    winprob, teams: Array.isArray(teams) ? teams : [], players: Array.isArray(players) ? players : []});
+    winprob, track, teams: Array.isArray(teams) ? teams : [], players: Array.isArray(players) ? players : []});
   renderAll();
 }
 $("#more").addEventListener("click", () => { state.showAll = !state.showAll; renderTable(); });

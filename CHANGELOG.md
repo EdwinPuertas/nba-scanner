@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0 — 2026-11-30
+- Job diario `retrain.yml` a las 4:07 a. m. (Bogotá): resultados del día anterior, evaluación y reentrenamiento.
+- Agente `evaluacion`: compara la última predicción previa de cada partido con el resultado real (día anterior y acumulado, frente al mercado).
+- `data/predictions_log.csv`: registro de predicciones previas al partido.
+- Panel: bloque "Evaluación" con los aciertos de ayer y el acumulado.
+
 ## 0.4.0 — 2026-11-29
 - Cuotas de casas de apuestas: historial de apertura/cierre (DraftKings / ESPN BET vía ESPN), Kalshi y The Odds API.
 - La probabilidad sin margen entra como feature (Bayes, Árboles, Transformer) y como quinto votante `mercado`, ponderado por su acierto.

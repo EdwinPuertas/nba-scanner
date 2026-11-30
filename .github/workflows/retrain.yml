@@ -1,0 +1,27 @@
+name: Reentrenar (diario 4 a. m.)
+
+# Todos los días a las 4:07 a. m. de Bogotá (09:07 UTC), cuando ya terminaron
+# todos los partidos de la noche anterior:
+#   1. descarga los resultados, box scores y cuotas de cierre del día anterior,
+#   2. compara las predicciones guardadas antes de cada partido con el resultado,
+#   3. reentrena en paralelo los modelos con todo el historial y publica.
+# Minuto 7 y no 0: GitHub retrasa o descarta más los cron en la hora en punto.
+# Respaldo: un push que modifique .github/run-now también lo dispara.
+
+on:
+  schedule:
+    - cron: "7 9 * * *"
+  push:
+    branches: [main]
+    paths: [".github/run-now"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  reentrenar:
+    uses: ./.github/workflows/agents.yml
+    with:
+      source: espn
+      skip_backtest: false
