@@ -75,7 +75,8 @@ h1 em{font-style:normal;color:var(--accent)}
 .steps .row{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
 .pipe{display:grid;grid-template-columns:repeat(var(--n,7),1fr);gap:0;position:relative}
 .pipe::before{content:"";position:absolute;left:7%;right:7%;top:13px;border-top:1px dashed var(--line2)}
-.pn{text-align:center;position:relative}
+.pn{text-align:center;position:relative;margin-bottom:10px}
+.pipe.multi::before{display:none}
 .pn .c{width:27px;height:27px;border-radius:50%;margin:0 auto 7px;border:1px solid var(--line2);background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:700}
 .pn .t{font-size:8.5px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
 .pn.ok .c{border-color:var(--green);color:var(--green);box-shadow:0 0 0 3px rgba(61,220,132,.12)}
@@ -490,7 +491,8 @@ function renderPipe() {
   const ag = (state.status && state.status.agents) || [];
   $("#pipeCount").textContent = ag.length || 7;
   const names = ag.length ? ag : Object.keys(AG_LABEL).map(n => ({name: n, status: "idle"}));
-  $("#pipe").style.setProperty("--n", names.length);
+  $("#pipe").style.setProperty("--n", Math.min(names.length, 6));
+  $("#pipe").classList.toggle("multi", names.length > 6);
   $("#pipe").innerHTML = names.map((a, i) => `<div class="pn ${esc(a.status)}" title="${esc(a.name)}: ${esc(a.status)}"><div class="c">${i + 1}</div><div class="t">${esc(AG_LABEL[a.name] || a.name)}</div></div>`).join("");
   const s = state.status, k = (s && s.kpis) || {};
   const note = $("#note");
