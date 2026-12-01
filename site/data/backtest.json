@@ -2,13 +2,13 @@
  "engine": "reglas",
  "stat": "PTS",
  "line_kind": "proxy",
- "n_games": 3254,
- "mae_model": 4.517219792338415,
- "mae_baseline_l10": 4.503684842099101,
- "mae_baseline_season": 4.469052264042379,
- "brier": 0.249499755137739,
+ "n_games": 3400,
+ "mae_model": 4.533517470092618,
+ "mae_baseline_l10": 4.521918183940242,
+ "mae_baseline_season": 4.484510238851832,
+ "brier": 0.2494036676398326,
  "brier_coinflip": 0.25,
- "logloss": 0.6922782221761674,
+ "logloss": 0.6920747320326852,
  "calibration": [
   {
    "p_pred": 0.286,
@@ -17,23 +17,23 @@
   },
   {
    "p_pred": 0.372,
-   "p_real": 0.399,
-   "n": 263
+   "p_real": 0.395,
+   "n": 281
   },
   {
    "p_pred": 0.458,
-   "p_real": 0.449,
-   "n": 1527
+   "p_real": 0.451,
+   "n": 1595
   },
   {
    "p_pred": 0.538,
-   "p_real": 0.504,
-   "n": 1308
+   "p_real": 0.499,
+   "n": 1361
   },
   {
    "p_pred": 0.627,
-   "p_real": 0.458,
-   "n": 144
+   "p_real": 0.47,
+   "n": 151
   },
   {
    "p_pred": 0.716,
@@ -43,24 +43,24 @@
  ],
  "by_verdict": {
   "FUERTE": {
-   "n": 200,
-   "hit_rate": 0.535,
-   "roi": 0.0214
+   "n": 207,
+   "hit_rate": 0.5314,
+   "roi": 0.0145
   },
   "VALOR": {
-   "n": 382,
-   "hit_rate": 0.5445,
-   "roi": 0.0395
+   "n": 408,
+   "hit_rate": 0.5564,
+   "roi": 0.0622
   },
   "NEUTRO": {
-   "n": 557,
-   "hit_rate": 0.5889,
-   "roi": 0.1242
+   "n": 583,
+   "hit_rate": 0.5866,
+   "roi": 0.1199
   },
   "EVITAR": {
-   "n": 2115,
-   "hit_rate": 0.5144,
-   "roi": -0.0179
+   "n": 2202,
+   "hit_rate": 0.5104,
+   "roi": -0.0255
   }
  }
 }

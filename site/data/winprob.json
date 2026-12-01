@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T01:51:39+00:00",
+ "generated_at": "2026-12-01T10:53:17+00:00",
  "models": [
   "bayes",
   "markov",
@@ -8,83 +8,83 @@
   "mercado"
  ],
  "weights": {
-  "bayes": 0.1848,
-  "markov": 0.0531,
-  "arboles": 0.1787,
-  "transformer": 0.0389,
-  "mercado": 0.5445
+  "bayes": 0.1888,
+  "markov": 0.0545,
+  "arboles": 0.1689,
+  "transformer": 0.0591,
+  "mercado": 0.5288
  },
  "card": {
-  "trained_at": "2026-12-01T01:51:39+00:00",
-  "n_train_val": 2341,
-  "n_val": 586,
-  "n_full": 2927,
-  "val_from": "2026-03-17",
+  "trained_at": "2026-12-01T10:53:17+00:00",
+  "n_train_val": 2347,
+  "n_val": 587,
+  "n_full": 2934,
+  "val_from": "2026-03-18",
   "models": {
    "bayes": {
     "description": "Naive Bayes gaussiano calibrado sobre 7 features (incluye la cuota del mercado)",
-    "logloss": 0.5903881246220278,
-    "brier": 0.20147201779903545,
-    "accuracy": 0.6877133105802048,
-    "val_s": 1.13,
+    "logloss": 0.5930224463340192,
+    "brier": 0.20266042968997558,
+    "accuracy": 0.686541737649063,
+    "val_s": 1.3,
     "full_s": 1.11
    },
    "markov": {
     "description": "Cadena de Markov de orden 3 sobre la forma W/L, combinada con log5",
-    "logloss": 0.6402283117325236,
-    "brier": 0.2245495041370989,
-    "accuracy": 0.6484641638225256,
-    "val_s": 0.01,
-    "full_s": 0.01
+    "logloss": 0.6427354186243033,
+    "brier": 0.22569891578534684,
+    "accuracy": 0.645655877342419,
+    "val_s": 0.0,
+    "full_s": 0.0
    },
    "arboles": {
     "description": "Gradient boosting de árboles (HistGradientBoosting), con la cuota del mercado como feature",
-    "logloss": 0.5917229469070624,
-    "brier": 0.20430881909584733,
-    "accuracy": 0.6706484641638225,
-    "val_s": 1.61,
-    "full_s": 1.63
+    "logloss": 0.5974788930768807,
+    "brier": 0.20645731845823875,
+    "accuracy": 0.6729131175468483,
+    "val_s": 1.09,
+    "full_s": 1.06
    },
    "transformer": {
     "description": "Encoder Transformer (2 capas, 4 cabezas) sobre los últimos 10 partidos + Elo y cuota",
-    "logloss": 0.6527484609561608,
-    "brier": 0.22302828081707196,
-    "accuracy": 0.6604095563139932,
-    "val_s": 11.0,
-    "full_s": 13.5
+    "logloss": 0.63944882794461,
+    "brier": 0.2219619723931596,
+    "accuracy": 0.6541737649063032,
+    "val_s": 10.11,
+    "full_s": 11.92
    },
    "mercado": {
     "description": "Cuota de cierre sin margen (DraftKings / ESPN BET vía ESPN); si falta, el Elo",
-    "logloss": 0.547153826199025,
-    "brier": 0.18579004242994657,
-    "accuracy": 0.7030716723549488,
+    "logloss": 0.5518226131274244,
+    "brier": 0.18769845223616127,
+    "accuracy": 0.7018739352640545,
     "val_s": 0.0,
     "full_s": 0.0
    }
   },
   "ensamble": {
-   "logloss": 0.5556980362899292,
-   "brier": 0.18843381381844407,
-   "accuracy": 0.7030716723549488,
-   "accuracy_voto_duro": 0.689419795221843,
+   "logloss": 0.5606602718616297,
+   "brier": 0.19048811817359895,
+   "accuracy": 0.6984667802385008,
+   "accuracy_voto_duro": 0.6984667802385008,
    "weights": {
-    "bayes": 0.1848,
-    "markov": 0.0531,
-    "arboles": 0.1787,
-    "transformer": 0.0389,
-    "mercado": 0.5445
+    "bayes": 0.1888,
+    "markov": 0.0545,
+    "arboles": 0.1689,
+    "transformer": 0.0591,
+    "mercado": 0.5288
    }
   },
   "baselines": {
    "elo": {
-    "logloss": 0.582299401779301,
-    "brier": 0.19940174400417843,
-    "accuracy": 0.6979522184300341
+    "logloss": 0.5862780257984607,
+    "brier": 0.20096164932414917,
+    "accuracy": 0.6950596252129472
    },
    "siempre_local": {
-    "accuracy": 0.5460750853242321,
-    "logloss": 0.6888953240651712,
-    "brier": 0.24787708651236476
+    "accuracy": 0.5485519591141397,
+    "logloss": 0.6884251579002457,
+    "brier": 0.24764270726617885
    }
   },
   "market_coverage": {
@@ -94,9 +94,9 @@
   "monthly": [
    {
     "month": "2026-03",
-    "n": 109,
-    "ens_acc": 0.7798165137614679,
-    "market_acc": 0.7614678899082569
+    "n": 103,
+    "ens_acc": 0.7572815533980582,
+    "market_acc": 0.7475728155339806
    },
    {
     "month": "2026-04",
@@ -124,36 +124,36 @@
    },
    {
     "month": "2026-11",
-    "n": 208,
-    "ens_acc": 0.6634615384615384,
-    "market_acc": 0.6682692307692307
+    "n": 215,
+    "ens_acc": 0.6651162790697674,
+    "market_acc": 0.6744186046511628
    }
   ],
   "solo_con_cuota": {
-   "n": 586,
+   "n": 587,
    "bayes": {
-    "logloss": 0.5903881246220278,
-    "accuracy": 0.6877133105802048
+    "logloss": 0.5930224463340192,
+    "accuracy": 0.686541737649063
    },
    "markov": {
-    "logloss": 0.6402283117325236,
-    "accuracy": 0.6484641638225256
+    "logloss": 0.6427354186243033,
+    "accuracy": 0.645655877342419
    },
    "arboles": {
-    "logloss": 0.5917229469070624,
-    "accuracy": 0.6706484641638225
+    "logloss": 0.5974788930768807,
+    "accuracy": 0.6729131175468483
    },
    "transformer": {
-    "logloss": 0.6527484609561608,
-    "accuracy": 0.6604095563139932
+    "logloss": 0.63944882794461,
+    "accuracy": 0.6541737649063032
    },
    "mercado": {
-    "logloss": 0.547153826199025,
-    "accuracy": 0.7030716723549488
+    "logloss": 0.5518226131274244,
+    "accuracy": 0.7018739352640545
    },
    "ensamble": {
-    "logloss": 0.5556980362899292,
-    "accuracy": 0.7030716723549488
+    "logloss": 0.5606602718616297,
+    "accuracy": 0.6984667802385008
    }
   },
   "skipped": [],
@@ -163,7 +163,7 @@
   {
    "name": "visitante_cansado",
    "text": "regla visitante_cansado:\n  ∀ p, e: Visitante(e, p) ∧ BackToBack(e, p) ∧ ¬BackToBack(Rival(e, p), p) → ajustar(e, p, -0.02)",
-   "fired": 3
+   "fired": 0
   },
   {
    "name": "baja_importante",
@@ -173,7 +173,7 @@
   {
    "name": "modelos_en_desacuerdo",
    "text": "regla modelos_en_desacuerdo:\n  ∀ p: Desacuerdo(p) > 0.30 → bandera(p, \"MODELOS EN DESACUERDO\")",
-   "fired": 12
+   "fired": 10
   },
   {
    "name": "voto_dividido",
@@ -183,7 +183,7 @@
   {
    "name": "favorito_en_caida",
    "text": "regla favorito_en_caida:\n  ∀ p, e: Favorito(e, p) ∧ EnCaida(e, p) → bandera(p, \"FAVORITO EN MALA RACHA\")",
-   "fired": 6
+   "fired": 4
   },
   {
    "name": "diferencia_con_mercado",
@@ -193,417 +193,20 @@
   {
    "name": "partido_parejo",
    "text": "regla partido_parejo:\n  ∀ p, e: Local(e, p) ∧ Prob(e, p) ≥ 0.45 ∧ Prob(e, p) ≤ 0.55 → veredicto(p, \"PAREJO\")",
-   "fired": 2
+   "fired": 3
   },
   {
    "name": "favorito",
    "text": "regla favorito:\n  ∀ p, e: Prob(e, p) > 0.55 ∧ Votos(e, p) > Votos(Rival(e, p), p) → veredicto(p, \"FAVORITO\")",
-   "fired": 24
+   "fired": 19
   },
   {
    "name": "favorito_claro",
    "text": "regla favorito_claro:\n  ∀ p, e: Prob(e, p) ≥ 0.68 ∧ Votos(e, p) = Modelos(p) ∧ Desacuerdo(p) ≤ 0.30 → veredicto(p, \"FAVORITO CLARO\")",
-   "fired": 4
+   "fired": 6
   }
  ],
  "games": [
-  {
-   "game_id": "401910061",
-   "date": "2026-11-30",
-   "status": 2,
-   "home": "CHA",
-   "away": "WAS",
-   "models": {
-    "bayes": 0.6377933948648964,
-    "markov": 0.477995502730485,
-    "arboles": 0.7330856860270556,
-    "transformer": 0.6741474270820618,
-    "mercado": 0.5823742190069057
-   },
-   "p_home": 0.6175752898218088,
-   "votes_home": 4,
-   "votes_away": 1,
-   "n_models": 5,
-   "disagreement": 0.25509018329657057,
-   "context": {
-    "home_elo": 1439.3816166311537,
-    "away_elo": 1325.4232302912314,
-    "elo_diff": 183.9583863399223,
-    "home_rest": 2.0,
-    "away_rest": 2.0,
-    "home_b2b": 0.0,
-    "away_b2b": 0.0,
-    "home_win10": 0.1,
-    "away_win10": 0.3,
-    "home_streak": -7.0,
-    "away_streak": -2.0,
-    "home_form3": "LLL",
-    "away_form3": "WLL",
-    "has_market": 1.0,
-    "market_p": 0.5823742190069057,
-    "market_spread": -3.5
-   },
-   "market_provider": "DraftKings",
-   "market_p_open": 0.5455613883883099,
-   "injuries": {
-    "CHA": false,
-    "WAS": false
-   },
-   "alt_markets": {},
-   "p_home_models": 0.6175752898218088,
-   "flags": [
-    "FAVORITO EN MALA RACHA"
-   ],
-   "fired": [
-    "favorito_en_caida(CHA)",
-    "favorito(CHA)"
-   ],
-   "verdict": "FAVORITO",
-   "verdict_rule": "favorito"
-  },
-  {
-   "game_id": "401910062",
-   "date": "2026-11-30",
-   "status": 2,
-   "home": "DET",
-   "away": "DEN",
-   "models": {
-    "bayes": 0.6577276989343579,
-    "markov": 0.7238723480121233,
-    "arboles": 0.6082215273688483,
-    "transformer": 0.5016428232192993,
-    "mercado": 0.6305231081767394
-   },
-   "p_home": 0.6315086256087916,
-   "votes_home": 5,
-   "votes_away": 0,
-   "n_models": 5,
-   "disagreement": 0.22222952479282398,
-   "context": {
-    "home_elo": 1621.296822282859,
-    "away_elo": 1547.9118828557214,
-    "elo_diff": 143.38493942713762,
-    "home_rest": 1.0,
-    "away_rest": 1.0,
-    "home_b2b": 1.0,
-    "away_b2b": 1.0,
-    "home_win10": 0.6,
-    "away_win10": 0.6,
-    "home_streak": -1.0,
-    "away_streak": -1.0,
-    "home_form3": "WWL",
-    "away_form3": "LWL",
-    "has_market": 1.0,
-    "market_p": 0.6305231081767394,
-    "market_spread": -4.5
-   },
-   "market_provider": "DraftKings",
-   "market_p_open": 0.5220323446605121,
-   "injuries": {
-    "DET": false,
-    "DEN": false
-   },
-   "alt_markets": {},
-   "p_home_models": 0.6315086256087916,
-   "flags": [],
-   "fired": [
-    "favorito(DET)"
-   ],
-   "verdict": "FAVORITO",
-   "verdict_rule": "favorito"
-  },
-  {
-   "game_id": "401910063",
-   "date": "2026-11-30",
-   "status": 2,
-   "home": "BKN",
-   "away": "OKC",
-   "models": {
-    "bayes": 0.29305429781453357,
-    "markov": 0.7899461400359067,
-    "arboles": 0.2676324975419613,
-    "transformer": 0.09599999338388443,
-    "mercado": 0.25964745116722243
-   },
-   "p_home": 0.2890409384859666,
-   "votes_home": 1,
-   "votes_away": 4,
-   "n_models": 5,
-   "disagreement": 0.6939461466520223,
-   "context": {
-    "home_elo": 1314.0135643966037,
-    "away_elo": 1583.4370369927997,
-    "elo_diff": -199.423472596196,
-    "home_rest": 2.0,
-    "away_rest": 2.0,
-    "home_b2b": 0.0,
-    "away_b2b": 0.0,
-    "home_win10": 0.3,
-    "away_win10": 0.2,
-    "home_streak": 1.0,
-    "away_streak": -4.0,
-    "home_form3": "WLW",
-    "away_form3": "LLL",
-    "has_market": 1.0,
-    "market_p": 0.25964745116722243,
-    "market_spread": 9.5
-   },
-   "market_provider": "DraftKings",
-   "market_p_open": 0.30579226455689773,
-   "injuries": {
-    "BKN": false,
-    "OKC": false
-   },
-   "alt_markets": {},
-   "p_home_models": 0.2890409384859666,
-   "flags": [
-    "MODELOS EN DESACUERDO",
-    "FAVORITO EN MALA RACHA"
-   ],
-   "fired": [
-    "modelos_en_desacuerdo",
-    "favorito_en_caida(OKC)",
-    "favorito(OKC)"
-   ],
-   "verdict": "FAVORITO",
-   "verdict_rule": "favorito"
-  },
-  {
-   "game_id": "401910064",
-   "date": "2026-11-30",
-   "status": 2,
-   "home": "HOU",
-   "away": "LAL",
-   "models": {
-    "bayes": 0.7012162159921439,
-    "markov": 0.6591600730371272,
-    "arboles": 0.6037171090697341,
-    "transformer": 0.5119091868400574,
-    "mercado": 0.6455755040381151
-   },
-   "p_home": 0.663899533301213,
-   "votes_home": 5,
-   "votes_away": 0,
-   "n_models": 5,
-   "disagreement": 0.18930702915208653,
-   "context": {
-    "home_elo": 1633.8480904465591,
-    "away_elo": 1607.8378578953461,
-    "elo_diff": 96.010232551213,
-    "home_rest": 2.0,
-    "away_rest": 1.0,
-    "home_b2b": 0.0,
-    "away_b2b": 1.0,
-    "home_win10": 0.8,
-    "away_win10": 0.8,
-    "home_streak": 3.0,
-    "away_streak": 1.0,
-    "home_form3": "WWW",
-    "away_form3": "WLW",
-    "has_market": 1.0,
-    "market_p": 0.6455755040381151,
-    "market_spread": -5.5
-   },
-   "market_provider": "DraftKings",
-   "market_p_open": 0.7183937805457628,
-   "injuries": {
-    "HOU": false,
-    "LAL": false
-   },
-   "alt_markets": {},
-   "p_home_models": 0.643899533301213,
-   "flags": [],
-   "fired": [
-    "visitante_cansado(LAL)",
-    "favorito(HOU)"
-   ],
-   "adjustments": [
-    {
-     "rule": "visitante_cansado",
-     "team": "LAL",
-     "delta": -0.02
-    }
-   ],
-   "verdict": "FAVORITO",
-   "verdict_rule": "favorito"
-  },
-  {
-   "game_id": "401910065",
-   "date": "2026-11-30",
-   "status": 2,
-   "home": "DAL",
-   "away": "BOS",
-   "models": {
-    "bayes": 0.5028873760512059,
-    "markov": 0.7372675828617623,
-    "arboles": 0.21684988033973285,
-    "transformer": 0.5471758246421814,
-    "mercado": 0.448558885283451
-   },
-   "p_home": 0.45635902197635264,
-   "votes_home": 3,
-   "votes_away": 2,
-   "n_models": 5,
-   "disagreement": 0.5204177025220295,
-   "context": {
-    "home_elo": 1492.32599842292,
-    "away_elo": 1617.5376258002846,
-    "elo_diff": -55.21162737736449,
-    "home_rest": 3.0,
-    "away_rest": 1.0,
-    "home_b2b": 0.0,
-    "away_b2b": 1.0,
-    "home_win10": 0.7,
-    "away_win10": 0.4,
-    "home_streak": 5.0,
-    "away_streak": -2.0,
-    "home_form3": "WWW",
-    "away_form3": "WLL",
-    "has_market": 1.0,
-    "market_p": 0.448558885283451,
-    "market_spread": 2.5
-   },
-   "market_provider": "DraftKings",
-   "market_p_open": 0.40983606557377045,
-   "injuries": {
-    "DAL": false,
-    "BOS": false
-   },
-   "alt_markets": {},
-   "p_home_models": 0.4363590219763526,
-   "flags": [
-    "MODELOS EN DESACUERDO"
-   ],
-   "fired": [
-    "visitante_cansado(BOS)",
-    "modelos_en_desacuerdo",
-    "partido_parejo(DAL)"
-   ],
-   "adjustments": [
-    {
-     "rule": "visitante_cansado",
-     "team": "BOS",
-     "delta": -0.02
-    }
-   ],
-   "verdict": "PAREJO",
-   "verdict_rule": "partido_parejo"
-  },
-  {
-   "game_id": "401910066",
-   "date": "2026-11-30",
-   "status": 2,
-   "home": "MIL",
-   "away": "SAS",
-   "models": {
-    "bayes": 0.2731000752726533,
-    "markov": 0.4524917197939999,
-    "arboles": 0.14775833088997356,
-    "transformer": 0.11047832667827606,
-    "mercado": 0.25219341165681564
-   },
-   "p_home": 0.26251753751640705,
-   "votes_home": 0,
-   "votes_away": 5,
-   "n_models": 5,
-   "disagreement": 0.3420133931157238,
-   "context": {
-    "home_elo": 1321.4918506478205,
-    "away_elo": 1718.2028390234057,
-    "elo_diff": -326.7109883755852,
-    "home_rest": 2.0,
-    "away_rest": 1.0,
-    "home_b2b": 0.0,
-    "away_b2b": 1.0,
-    "home_win10": 0.2,
-    "away_win10": 0.8,
-    "home_streak": 1.0,
-    "away_streak": 2.0,
-    "home_form3": "LLW",
-    "away_form3": "LWW",
-    "has_market": 1.0,
-    "market_p": 0.25219341165681564,
-    "market_spread": 8.5
-   },
-   "market_provider": "DraftKings",
-   "market_p_open": 0.1512486809708055,
-   "injuries": {
-    "MIL": false,
-    "SAS": false
-   },
-   "alt_markets": {},
-   "p_home_models": 0.24251753751640706,
-   "flags": [
-    "MODELOS EN DESACUERDO"
-   ],
-   "fired": [
-    "visitante_cansado(SAS)",
-    "modelos_en_desacuerdo",
-    "favorito(SAS)"
-   ],
-   "adjustments": [
-    {
-     "rule": "visitante_cansado",
-     "team": "SAS",
-     "delta": -0.02
-    }
-   ],
-   "verdict": "FAVORITO",
-   "verdict_rule": "favorito"
-  },
-  {
-   "game_id": "401910067",
-   "date": "2026-11-30",
-   "status": 1,
-   "home": "SAC",
-   "away": "NOP",
-   "models": {
-    "bayes": 0.3930967063644996,
-    "markov": 0.4933101100467104,
-    "arboles": 0.6383014874899114,
-    "transformer": 0.6895098686218262,
-    "mercado": 0.4675324675324675
-   },
-   "p_home": 0.4942968764549046,
-   "votes_home": 2,
-   "votes_away": 3,
-   "n_models": 5,
-   "disagreement": 0.29641316225732656,
-   "context": {
-    "home_elo": 1296.382942048217,
-    "away_elo": 1355.0120852294813,
-    "elo_diff": 11.370856818735774,
-    "home_rest": 1.0,
-    "away_rest": 1.0,
-    "home_b2b": 1.0,
-    "away_b2b": 1.0,
-    "home_win10": 0.1,
-    "away_win10": 0.2,
-    "home_streak": -3.0,
-    "away_streak": -1.0,
-    "home_form3": "LLL",
-    "away_form3": "LWL",
-    "has_market": 1.0,
-    "market_p": 0.4675324675324675,
-    "market_spread": 1.5
-   },
-   "market_provider": "DraftKings",
-   "market_p_open": 0.47701647875108416,
-   "injuries": {
-    "SAC": false,
-    "NOP": false
-   },
-   "alt_markets": {
-    "kalshi": 0.46499999999999997
-   },
-   "p_home_models": 0.4942968764549046,
-   "flags": [],
-   "fired": [
-    "partido_parejo(SAC)"
-   ],
-   "verdict": "PAREJO",
-   "verdict_rule": "partido_parejo"
-  },
   {
    "game_id": "401910068",
    "date": "2026-12-01",
@@ -611,17 +214,17 @@
    "home": "CLE",
    "away": "IND",
    "models": {
-    "bayes": 0.7535304579933211,
-    "markov": 0.477995502730485,
-    "arboles": 0.774924256611396,
-    "transformer": 0.9262911081314087,
-    "mercado": 0.806942478538778
+    "bayes": 0.7167748009762287,
+    "markov": 0.47788723815576917,
+    "arboles": 0.507947127906975,
+    "transformer": 0.5357781052589417,
+    "mercado": 0.5829926410466066
    },
-   "p_home": 0.7785258581592873,
+   "p_home": 0.5870564957639621,
    "votes_home": 4,
    "votes_away": 1,
    "n_models": 5,
-   "disagreement": 0.44829560540092367,
+   "disagreement": 0.23888756282045953,
    "context": {
     "home_elo": 1531.82844987326,
     "away_elo": 1353.3661092146353,
@@ -636,26 +239,24 @@
     "away_streak": -2.0,
     "home_form3": "LLL",
     "away_form3": "WLL",
-    "has_market": 0.0,
-    "market_p": 0.806942478538778,
-    "market_spread": 0.0
+    "has_market": 1.0,
+    "market_p": 0.5829926410466066,
+    "market_spread": -3.5
    },
-   "market_provider": null,
-   "market_p_open": null,
+   "market_provider": "Draft Kings",
+   "market_p_open": 0.5879515763247836,
    "injuries": {
     "CLE": false,
     "IND": false
    },
    "alt_markets": {
-    "kalshi": 0.575
+    "kalshi": 0.5771144278606966
    },
-   "p_home_models": 0.7785258581592873,
+   "p_home_models": 0.5870564957639621,
    "flags": [
-    "MODELOS EN DESACUERDO",
     "FAVORITO EN MALA RACHA"
    ],
    "fired": [
-    "modelos_en_desacuerdo",
     "favorito_en_caida(CLE)",
     "favorito(CLE)"
    ],
@@ -669,17 +270,17 @@
    "home": "PHI",
    "away": "MEM",
    "models": {
-    "bayes": 0.5637571716293133,
-    "markov": 0.6156614339484072,
-    "arboles": 0.5204927252874347,
-    "transformer": 0.6722661256790161,
-    "mercado": 0.6711531505991014
+    "bayes": 0.5551434514994422,
+    "markov": 0.6168292727572258,
+    "arboles": 0.5369523369833166,
+    "transformer": 0.36087965965270996,
+    "mercado": 0.6571490374215877
    },
-   "p_home": 0.6214800402587466,
-   "votes_home": 5,
-   "votes_away": 0,
+   "p_home": 0.5978881387849779,
+   "votes_home": 4,
+   "votes_away": 1,
    "n_models": 5,
-   "disagreement": 0.15177340039158138,
+   "disagreement": 0.29626937776887774,
    "context": {
     "home_elo": 1557.5483106558406,
     "away_elo": 1503.6171314992948,
@@ -694,12 +295,12 @@
     "away_streak": -1.0,
     "home_form3": "WWL",
     "away_form3": "WWL",
-    "has_market": 0.0,
-    "market_p": 0.6711531505991014,
-    "market_spread": 0.0
+    "has_market": 1.0,
+    "market_p": 0.6571490374215877,
+    "market_spread": -5.5
    },
-   "market_provider": null,
-   "market_p_open": null,
+   "market_provider": "Draft Kings",
+   "market_p_open": 0.6483375959079284,
    "injuries": {
     "PHI": false,
     "MEM": false
@@ -707,7 +308,7 @@
    "alt_markets": {
     "kalshi": 0.655
    },
-   "p_home_models": 0.6214800402587466,
+   "p_home_models": 0.5978881387849779,
    "flags": [],
    "fired": [
     "favorito(PHI)"
@@ -722,17 +323,17 @@
    "home": "MIA",
    "away": "ATL",
    "models": {
-    "bayes": 0.6247157345165191,
+    "bayes": 0.621565370752453,
     "markov": 0.48996048705749534,
-    "arboles": 0.7081557231922322,
-    "transformer": 0.6445268392562866,
-    "mercado": 0.5577723483918482
+    "arboles": 0.6468455727348424,
+    "transformer": 0.787678599357605,
+    "mercado": 0.551441114716549
    },
-   "p_home": 0.5967909350822885,
+   "p_home": 0.5914013323285243,
    "votes_home": 4,
    "votes_away": 1,
    "n_models": 5,
-   "disagreement": 0.21819523613473685,
+   "disagreement": 0.29771811230010964,
    "context": {
     "home_elo": 1567.1608582858996,
     "away_elo": 1596.8364240355688,
@@ -747,20 +348,20 @@
     "away_streak": 6.0,
     "home_form3": "LWW",
     "away_form3": "WWW",
-    "has_market": 0.0,
-    "market_p": 0.5577723483918482,
-    "market_spread": 0.0
+    "has_market": 1.0,
+    "market_p": 0.551441114716549,
+    "market_spread": -2.5
    },
-   "market_provider": null,
-   "market_p_open": null,
+   "market_provider": "Draft Kings",
+   "market_p_open": 0.5713889081696397,
    "injuries": {
     "MIA": false,
     "ATL": false
    },
    "alt_markets": {
-    "kalshi": 0.56
+    "kalshi": 0.5495049504950495
    },
-   "p_home_models": 0.5967909350822885,
+   "p_home_models": 0.5914013323285243,
    "flags": [],
    "fired": [
     "favorito(MIA)"
@@ -775,17 +376,17 @@
    "home": "CHI",
    "away": "NYK",
    "models": {
-    "bayes": 0.321756455427316,
-    "markov": 0.7372675828617623,
-    "arboles": 0.4648930142262065,
-    "transformer": 0.5319523215293884,
-    "mercado": 0.27862549152901545
+    "bayes": 0.31838219909596355,
+    "markov": 0.7362509272014411,
+    "arboles": 0.4554169455814315,
+    "transformer": 0.33774420619010925,
+    "mercado": 0.26605757887603226
    },
-   "p_home": 0.3540904087001928,
-   "votes_home": 2,
-   "votes_away": 3,
+   "p_home": 0.33777430969501204,
+   "votes_home": 1,
+   "votes_away": 4,
    "n_models": 5,
-   "disagreement": 0.45864209133274686,
+   "disagreement": 0.4701933483254089,
    "context": {
     "home_elo": 1416.830661463689,
     "away_elo": 1652.08663896811,
@@ -800,20 +401,20 @@
     "away_streak": -2.0,
     "home_form3": "WWW",
     "away_form3": "WLL",
-    "has_market": 0.0,
-    "market_p": 0.27862549152901545,
-    "market_spread": 0.0
+    "has_market": 1.0,
+    "market_p": 0.26605757887603226,
+    "market_spread": 8.5
    },
-   "market_provider": null,
-   "market_p_open": null,
+   "market_provider": "Draft Kings",
+   "market_p_open": 0.2602997935553361,
    "injuries": {
     "CHI": false,
     "NYK": false
    },
    "alt_markets": {
-    "kalshi": 0.27363184079601993
+    "kalshi": 0.255
    },
-   "p_home_models": 0.3540904087001928,
+   "p_home_models": 0.33777430969501204,
    "flags": [
     "MODELOS EN DESACUERDO"
    ],
@@ -831,37 +432,37 @@
    "home": "HOU",
    "away": "TOR",
    "models": {
-    "bayes": 0.7673425637279523,
-    "markov": 0.6035049288061336,
-    "arboles": 0.377573452730671,
-    "transformer": 0.7740514278411865,
-    "mercado": 0.7655788598211476
+    "bayes": 0.7519567858654586,
+    "markov": 0.60448533640023,
+    "arboles": 0.4192222786341905,
+    "transformer": 0.3610088527202606,
+    "mercado": 0.6619351587434906
    },
-   "p_home": 0.6882916832151391,
-   "votes_home": 4,
-   "votes_away": 1,
+   "p_home": 0.6170257674291082,
+   "votes_home": 3,
+   "votes_away": 2,
    "n_models": 5,
-   "disagreement": 0.3964779751105155,
+   "disagreement": 0.39094793314519793,
    "context": {
-    "home_elo": 1633.8480904465591,
+    "home_elo": 1638.6221110063227,
     "away_elo": 1498.2508269739067,
-    "elo_diff": 205.59726347265246,
-    "home_rest": 3.0,
+    "elo_diff": 210.37128403241604,
+    "home_rest": 1.0,
     "away_rest": 2.0,
-    "home_b2b": 0.0,
+    "home_b2b": 1.0,
     "away_b2b": 0.0,
     "home_win10": 0.8,
     "away_win10": 0.3,
-    "home_streak": 3.0,
+    "home_streak": 4.0,
     "away_streak": 2.0,
     "home_form3": "WWW",
     "away_form3": "LWW",
-    "has_market": 0.0,
-    "market_p": 0.7655788598211476,
-    "market_spread": 0.0
+    "has_market": 1.0,
+    "market_p": 0.6619351587434906,
+    "market_spread": -5.5
    },
-   "market_provider": null,
-   "market_p_open": null,
+   "market_provider": "Draft Kings",
+   "market_p_open": 0.6968889481047232,
    "injuries": {
     "HOU": false,
     "TOR": false
@@ -869,7 +470,7 @@
    "alt_markets": {
     "kalshi": 0.665
    },
-   "p_home_models": 0.6882916832151391,
+   "p_home_models": 0.6170257674291082,
    "flags": [
     "MODELOS EN DESACUERDO"
    ],
@@ -887,17 +488,17 @@
    "home": "PHX",
    "away": "LAC",
    "models": {
-    "bayes": 0.7628525196774987,
-    "markov": 0.56738768718802,
-    "arboles": 0.8351123842704445,
-    "transformer": 0.7385590672492981,
-    "mercado": 0.7201141894087221
+    "bayes": 0.7610987464752826,
+    "markov": 0.5663182431378306,
+    "arboles": 0.8012501085384239,
+    "transformer": 0.6792884469032288,
+    "mercado": 0.6819983408609089
    },
-   "p_home": 0.7411701387442609,
+   "p_home": 0.7106065401229021,
    "votes_home": 5,
    "votes_away": 0,
    "n_models": 5,
-   "disagreement": 0.2677246970824245,
+   "disagreement": 0.2349318654005933,
    "context": {
     "home_elo": 1505.9268784650235,
     "away_elo": 1411.758683675621,
@@ -912,20 +513,20 @@
     "away_streak": -7.0,
     "home_form3": "LLL",
     "away_form3": "LLL",
-    "has_market": 0.0,
-    "market_p": 0.7201141894087221,
-    "market_spread": 0.0
+    "has_market": 1.0,
+    "market_p": 0.6819983408609089,
+    "market_spread": -6.5
    },
-   "market_provider": null,
-   "market_p_open": null,
+   "market_provider": "Draft Kings",
+   "market_p_open": 0.6593990903072883,
    "injuries": {
     "PHX": false,
     "LAC": false
    },
    "alt_markets": {
-    "kalshi": 0.681592039800995
+    "kalshi": 0.6965174129353234
    },
-   "p_home_models": 0.7411701387442609,
+   "p_home_models": 0.7106065401229021,
    "flags": [
     "FAVORITO EN MALA RACHA"
    ],
@@ -944,17 +545,17 @@
    "home": "POR",
    "away": "MIN",
    "models": {
-    "bayes": 0.5887701207884823,
-    "markov": 0.6591600730371272,
-    "arboles": 0.5056823921317505,
-    "transformer": 0.8011497259140015,
-    "mercado": 0.5868843333519336
+    "bayes": 0.5744801744329768,
+    "markov": 0.6598465473145779,
+    "arboles": 0.45681319206597776,
+    "transformer": 0.5027506947517395,
+    "mercado": 0.5616508121282673
    },
-   "p_home": 0.5848948055221093,
-   "votes_home": 5,
-   "votes_away": 0,
+   "p_home": 0.5482379336214276,
+   "votes_home": 4,
+   "votes_away": 1,
    "n_models": 5,
-   "disagreement": 0.295467333782251,
+   "disagreement": 0.20303335524860017,
    "context": {
     "home_elo": 1604.3574209202811,
     "away_elo": 1613.3650804233384,
@@ -969,26 +570,26 @@
     "away_streak": 1.0,
     "home_form3": "WWW",
     "away_form3": "WLW",
-    "has_market": 0.0,
-    "market_p": 0.5868843333519336,
-    "market_spread": 0.0
+    "has_market": 1.0,
+    "market_p": 0.5616508121282673,
+    "market_spread": -2.5
    },
-   "market_provider": null,
-   "market_p_open": null,
+   "market_provider": "Draft Kings",
+   "market_p_open": 0.5616508121282673,
    "injuries": {
     "POR": false,
     "MIN": false
    },
    "alt_markets": {
-    "kalshi": 0.53
+    "kalshi": 0.565
    },
-   "p_home_models": 0.5848948055221093,
+   "p_home_models": 0.5482379336214276,
    "flags": [],
    "fired": [
-    "favorito(POR)"
+    "partido_parejo(POR)"
    ],
-   "verdict": "FAVORITO",
-   "verdict_rule": "favorito"
+   "verdict": "PAREJO",
+   "verdict_rule": "partido_parejo"
   },
   {
    "game_id": "401910075",
@@ -997,17 +598,17 @@
    "home": "GSW",
    "away": "UTA",
    "models": {
-    "bayes": 0.727520398666434,
-    "markov": 0.7262021589793916,
-    "arboles": 0.7372742067094109,
-    "transformer": 0.17751847207546234,
-    "mercado": 0.7565007022278223
+    "bayes": 0.6811258729322561,
+    "markov": 0.7245067028166893,
+    "arboles": 0.533007339222774,
+    "transformer": 0.041492510586977005,
+    "mercado": 0.593369754159424
    },
-   "p_home": 0.723578105981119,
+   "p_home": 0.5742758255004898,
    "votes_home": 4,
    "votes_away": 1,
    "n_models": 5,
-   "disagreement": 0.57898223015236,
+   "disagreement": 0.6830141922297123,
    "context": {
     "home_elo": 1467.2777741490784,
     "away_elo": 1340.3531251864922,
@@ -1022,20 +623,20 @@
     "away_streak": 1.0,
     "home_form3": "WLW",
     "away_form3": "LLW",
-    "has_market": 0.0,
-    "market_p": 0.7565007022278223,
-    "market_spread": 0.0
+    "has_market": 1.0,
+    "market_p": 0.593369754159424,
+    "market_spread": -3.5
    },
-   "market_provider": null,
-   "market_p_open": null,
+   "market_provider": "Draft Kings",
+   "market_p_open": 0.6011770505026364,
    "injuries": {
     "GSW": false,
     "UTA": false
    },
    "alt_markets": {
-    "kalshi": 0.615
+    "kalshi": 0.605
    },
-   "p_home_models": 0.723578105981119,
+   "p_home_models": 0.5742758255004898,
    "flags": [
     "MODELOS EN DESACUERDO"
    ],
@@ -1053,33 +654,33 @@
    "home": "DET",
    "away": "MEM",
    "models": {
-    "bayes": 0.6563917414060529,
-    "markov": 0.6156614339484072,
-    "arboles": 0.5768930913727486,
-    "transformer": 0.7916542291641235,
-    "mercado": 0.7465642127786082
+    "bayes": 0.6552288099492618,
+    "markov": 0.6284445415165083,
+    "arboles": 0.602925653285646,
+    "transformer": 0.5141721963882446,
+    "mercado": 0.7537884520487896
    },
-   "p_home": 0.6943831747552458,
+   "p_home": 0.6887136085601052,
    "votes_home": 5,
    "votes_away": 0,
    "n_models": 5,
-   "disagreement": 0.21476113779137496,
+   "disagreement": 0.239616255660545,
    "context": {
-    "home_elo": 1621.296822282859,
+    "home_elo": 1627.9935559908686,
     "away_elo": 1503.6171314992948,
-    "elo_diff": 187.67969078356418,
-    "home_rest": 3.0,
+    "elo_diff": 194.37642449157374,
+    "home_rest": 2.0,
     "away_rest": 3.0,
     "home_b2b": 0.0,
     "away_b2b": 0.0,
     "home_win10": 0.6,
     "away_win10": 0.8,
-    "home_streak": -1.0,
+    "home_streak": 1.0,
     "away_streak": -1.0,
-    "home_form3": "WWL",
+    "home_form3": "WLW",
     "away_form3": "WWL",
     "has_market": 0.0,
-    "market_p": 0.7465642127786082,
+    "market_p": 0.7537884520487896,
     "market_spread": 0.0
    },
    "market_provider": null,
@@ -1089,9 +690,9 @@
     "MEM": false
    },
    "alt_markets": {
-    "kalshi": 0.7222222222222222
+    "kalshi": 0.71
    },
-   "p_home_models": 0.6943831747552458,
+   "p_home_models": 0.6887136085601052,
    "flags": [],
    "fired": [
     "favorito(DET)",
@@ -1107,33 +708,33 @@
    "home": "PHI",
    "away": "DEN",
    "models": {
-    "bayes": 0.6576980112656514,
-    "markov": 0.7238723480121233,
-    "arboles": 0.6194645549417162,
-    "transformer": 0.4908939599990845,
-    "mercado": 0.6126402691690828
+    "bayes": 0.6605722169913956,
+    "markov": 0.7119571143012902,
+    "arboles": 0.7010558192629559,
+    "transformer": 0.5948976874351501,
+    "mercado": 0.6217478591311936
    },
-   "p_home": 0.6233569317359506,
-   "votes_home": 4,
-   "votes_away": 1,
+   "p_home": 0.6458001663902626,
+   "votes_home": 5,
+   "votes_away": 0,
    "n_models": 5,
-   "disagreement": 0.23297838801303883,
+   "disagreement": 0.11705942686614002,
    "context": {
     "home_elo": 1557.5483106558406,
-    "away_elo": 1547.9118828557214,
-    "elo_diff": 79.63642780011924,
+    "away_elo": 1541.2151491477118,
+    "elo_diff": 86.3331615081288,
     "home_rest": 4.0,
-    "away_rest": 3.0,
+    "away_rest": 2.0,
     "home_b2b": 0.0,
     "away_b2b": 0.0,
     "home_win10": 0.7,
     "away_win10": 0.6,
     "home_streak": -1.0,
-    "away_streak": -1.0,
+    "away_streak": -2.0,
     "home_form3": "WWL",
-    "away_form3": "LWL",
+    "away_form3": "WLL",
     "has_market": 0.0,
-    "market_p": 0.6126402691690828,
+    "market_p": 0.6217478591311936,
     "market_spread": 0.0
    },
    "market_provider": null,
@@ -1143,9 +744,9 @@
     "DEN": false
    },
    "alt_markets": {
-    "kalshi": 0.3613861386138614
+    "kalshi": 0.365
    },
-   "p_home_models": 0.6233569317359506,
+   "p_home_models": 0.6458001663902626,
    "flags": [],
    "fired": [
     "favorito(PHI)"
@@ -1160,33 +761,33 @@
    "home": "BOS",
    "away": "CHA",
    "models": {
-    "bayes": 0.766820374551085,
-    "markov": 0.6790123456790124,
-    "arboles": 0.8473301422309049,
-    "transformer": 0.9322404265403748,
-    "mercado": 0.806667618463835
+    "bayes": 0.7662375748716239,
+    "markov": 0.6076263718657373,
+    "arboles": 0.7877204965589432,
+    "transformer": 0.8328357338905334,
+    "mercado": 0.8153135601533711
    },
-   "p_home": 0.8046765280352375,
+   "p_home": 0.7911065750957744,
    "votes_home": 5,
    "votes_away": 0,
    "n_models": 5,
-   "disagreement": 0.2532280808613624,
+   "disagreement": 0.22520936202479613,
    "context": {
-    "home_elo": 1617.5376258002846,
-    "away_elo": 1439.3816166311537,
-    "elo_diff": 248.1560091691308,
-    "home_rest": 3.0,
-    "away_rest": 4.0,
+    "home_elo": 1632.561557646961,
+    "away_elo": 1444.6056952864226,
+    "elo_diff": 257.9558623605385,
+    "home_rest": 2.0,
+    "away_rest": 2.0,
     "home_b2b": 0.0,
     "away_b2b": 0.0,
     "home_win10": 0.4,
-    "away_win10": 0.1,
-    "home_streak": -2.0,
-    "away_streak": -7.0,
-    "home_form3": "WLL",
-    "away_form3": "LLL",
+    "away_win10": 0.2,
+    "home_streak": 1.0,
+    "away_streak": 1.0,
+    "home_form3": "LLW",
+    "away_form3": "LLW",
     "has_market": 0.0,
-    "market_p": 0.806667618463835,
+    "market_p": 0.8153135601533711,
     "market_spread": 0.0
    },
    "market_provider": null,
@@ -1196,9 +797,9 @@
     "CHA": false
    },
    "alt_markets": {
-    "kalshi": 0.8434343434343434
+    "kalshi": 0.801980198019802
    },
-   "p_home_models": 0.8046765280352375,
+   "p_home_models": 0.7911065750957744,
    "flags": [],
    "fired": [
     "favorito(BOS)",
@@ -1214,33 +815,33 @@
    "home": "DAL",
    "away": "ORL",
    "models": {
-    "bayes": 0.5760563071920063,
-    "markov": 0.6035049288061336,
-    "arboles": 0.3821200035292812,
-    "transformer": 0.8533737063407898,
-    "mercado": 0.5812928129999553
+    "bayes": 0.4521307800611919,
+    "markov": 0.5750596635557539,
+    "arboles": 0.48359641587007235,
+    "transformer": 0.6518417000770569,
+    "mercado": 0.560107430658705
    },
-   "p_home": 0.5564963357745034,
-   "votes_home": 4,
-   "votes_away": 1,
+   "p_home": 0.5330378276039138,
+   "votes_home": 3,
+   "votes_away": 2,
    "n_models": 5,
-   "disagreement": 0.4712537028115086,
+   "disagreement": 0.199710920015865,
    "context": {
-    "home_elo": 1492.32599842292,
+    "home_elo": 1477.3020665762435,
     "away_elo": 1505.3321832455565,
-    "elo_diff": 56.99381517736356,
-    "home_rest": 5.0,
+    "elo_diff": 41.969883330687026,
+    "home_rest": 2.0,
     "away_rest": 3.0,
     "home_b2b": 0.0,
     "away_b2b": 0.0,
-    "home_win10": 0.7,
+    "home_win10": 0.6,
     "away_win10": 0.7,
-    "home_streak": 5.0,
+    "home_streak": -1.0,
     "away_streak": 2.0,
-    "home_form3": "WWW",
+    "home_form3": "WWL",
     "away_form3": "LWW",
     "has_market": 0.0,
-    "market_p": 0.5812928129999553,
+    "market_p": 0.560107430658705,
     "market_spread": 0.0
    },
    "market_provider": null,
@@ -1250,18 +851,15 @@
     "ORL": false
    },
    "alt_markets": {
-    "kalshi": 0.5025125628140703
+    "kalshi": 0.5050505050505051
    },
-   "p_home_models": 0.5564963357745034,
-   "flags": [
-    "MODELOS EN DESACUERDO"
-   ],
+   "p_home_models": 0.5330378276039138,
+   "flags": [],
    "fired": [
-    "modelos_en_desacuerdo",
-    "favorito(DAL)"
+    "partido_parejo(DAL)"
    ],
-   "verdict": "FAVORITO",
-   "verdict_rule": "favorito"
+   "verdict": "PAREJO",
+   "verdict_rule": "partido_parejo"
   },
   {
    "game_id": "401910080",
@@ -1270,33 +868,33 @@
    "home": "MIL",
    "away": "NYK",
    "models": {
-    "bayes": 0.2748941297448024,
-    "markov": 0.6037502893741801,
-    "arboles": 0.21444828315377515,
-    "transformer": 0.3668312728404999,
-    "mercado": 0.18240998516246945
+    "bayes": 0.2765322888266716,
+    "markov": 0.646251890257075,
+    "arboles": 0.21938188093528713,
+    "transformer": 0.538521945476532,
+    "mercado": 0.19999506743210266
    },
-   "p_home": 0.23477345717664813,
-   "votes_home": 1,
-   "votes_away": 4,
+   "p_home": 0.26204145832938214,
+   "votes_home": 2,
+   "votes_away": 3,
    "n_models": 5,
-   "disagreement": 0.42134030421171065,
+   "disagreement": 0.4462568228249723,
    "context": {
-    "home_elo": 1321.4918506478205,
+    "home_elo": 1341.2572869198452,
     "away_elo": 1652.08663896811,
-    "elo_diff": -260.5947883202896,
-    "home_rest": 4.0,
+    "elo_diff": -240.8293520482648,
+    "home_rest": 2.0,
     "away_rest": 3.0,
     "home_b2b": 0.0,
     "away_b2b": 0.0,
-    "home_win10": 0.2,
+    "home_win10": 0.3,
     "away_win10": 0.6,
-    "home_streak": 1.0,
+    "home_streak": 2.0,
     "away_streak": -2.0,
-    "home_form3": "LLW",
+    "home_form3": "LWW",
     "away_form3": "WLL",
     "has_market": 0.0,
-    "market_p": 0.18240998516246945,
+    "market_p": 0.19999506743210266,
     "market_spread": 0.0
    },
    "market_provider": null,
@@ -1306,9 +904,9 @@
     "NYK": false
    },
    "alt_markets": {
-    "kalshi": 0.20398009950248755
+    "kalshi": 0.25
    },
-   "p_home_models": 0.23477345717664813,
+   "p_home_models": 0.26204145832938214,
    "flags": [
     "MODELOS EN DESACUERDO"
    ],
@@ -1326,33 +924,33 @@
    "home": "NOP",
    "away": "LAL",
    "models": {
-    "bayes": 0.27483923571919255,
-    "markov": 0.5355527201020763,
-    "arboles": 0.5178386995426653,
-    "transformer": 0.30452877283096313,
-    "mercado": 0.25875879575184046
+    "bayes": 0.27966854084420967,
+    "markov": 0.7340577937733673,
+    "arboles": 0.2861398773020397,
+    "transformer": 0.22172075510025024,
+    "mercado": 0.2747852057185367
    },
-   "p_home": 0.3245062493566029,
-   "votes_home": 2,
-   "votes_away": 3,
+   "p_home": 0.29951675728300853,
+   "votes_home": 1,
+   "votes_away": 4,
    "n_models": 5,
-   "disagreement": 0.27679392435023586,
+   "disagreement": 0.5123370386731171,
    "context": {
-    "home_elo": 1355.0120852294813,
-    "away_elo": 1607.8378578953461,
-    "elo_diff": -182.82577266586486,
-    "home_rest": 3.0,
-    "away_rest": 3.0,
+    "home_elo": 1364.4745140492864,
+    "away_elo": 1603.0638373355825,
+    "elo_diff": -168.58932328629612,
+    "home_rest": 2.0,
+    "away_rest": 2.0,
     "home_b2b": 0.0,
     "away_b2b": 0.0,
-    "home_win10": 0.2,
-    "away_win10": 0.8,
-    "home_streak": -1.0,
-    "away_streak": 1.0,
-    "home_form3": "LWL",
-    "away_form3": "WLW",
+    "home_win10": 0.3,
+    "away_win10": 0.7,
+    "home_streak": 1.0,
+    "away_streak": -1.0,
+    "home_form3": "WLW",
+    "away_form3": "LWL",
     "has_market": 0.0,
-    "market_p": 0.25875879575184046,
+    "market_p": 0.2747852057185367,
     "market_spread": 0.0
    },
    "market_provider": null,
@@ -1362,11 +960,14 @@
     "LAL": false
    },
    "alt_markets": {
-    "kalshi": 0.24257425742574257
+    "kalshi": 0.22613065326633167
    },
-   "p_home_models": 0.3245062493566029,
-   "flags": [],
+   "p_home_models": 0.29951675728300853,
+   "flags": [
+    "MODELOS EN DESACUERDO"
+   ],
    "fired": [
+    "modelos_en_desacuerdo",
     "favorito(LAL)"
    ],
    "verdict": "FAVORITO",
@@ -1379,33 +980,33 @@
    "home": "OKC",
    "away": "BKN",
    "models": {
-    "bayes": 0.7655494336246608,
-    "markov": 0.38690606525071164,
-    "arboles": 0.8845830027034619,
-    "transformer": 0.9531441330909729,
-    "mercado": 0.8758689449561463
+    "bayes": 0.7679748469329518,
+    "markov": 0.619099233788077,
+    "arboles": 0.9114139294885303,
+    "transformer": 0.47151830792427063,
+    "mercado": 0.8805137532266483
    },
-   "p_home": 0.8340811772876192,
+   "p_home": 0.8260721695206282,
    "votes_home": 4,
    "votes_away": 1,
    "n_models": 5,
-   "disagreement": 0.5662380678402612,
+   "disagreement": 0.43989562156425965,
    "context": {
-    "home_elo": 1583.4370369927997,
-    "away_elo": 1314.0135643966037,
-    "elo_diff": 339.423472596196,
-    "home_rest": 4.0,
-    "away_rest": 4.0,
+    "home_elo": 1587.2089455508806,
+    "away_elo": 1310.2416558385228,
+    "elo_diff": 346.9672897123578,
+    "home_rest": 2.0,
+    "away_rest": 2.0,
     "home_b2b": 0.0,
     "away_b2b": 0.0,
-    "home_win10": 0.2,
+    "home_win10": 0.3,
     "away_win10": 0.3,
-    "home_streak": -4.0,
-    "away_streak": 1.0,
-    "home_form3": "LLL",
-    "away_form3": "WLW",
+    "home_streak": 1.0,
+    "away_streak": -1.0,
+    "home_form3": "LLW",
+    "away_form3": "LWL",
     "has_market": 0.0,
-    "market_p": 0.8758689449561463,
+    "market_p": 0.8805137532266483,
     "market_spread": 0.0
    },
    "market_provider": null,
@@ -1415,16 +1016,14 @@
     "BKN": false
    },
    "alt_markets": {
-    "kalshi": 0.77
+    "kalshi": 0.7989949748743718
    },
-   "p_home_models": 0.8340811772876192,
+   "p_home_models": 0.8260721695206282,
    "flags": [
-    "MODELOS EN DESACUERDO",
-    "FAVORITO EN MALA RACHA"
+    "MODELOS EN DESACUERDO"
    ],
    "fired": [
     "modelos_en_desacuerdo",
-    "favorito_en_caida(OKC)",
     "favorito(OKC)"
    ],
    "verdict": "FAVORITO",
@@ -1437,33 +1036,33 @@
    "home": "PHX",
    "away": "SAC",
    "models": {
-    "bayes": 0.7713995348498344,
-    "markov": 0.56738768718802,
-    "arboles": 0.7461863025378612,
-    "transformer": 0.8814681768417358,
-    "mercado": 0.8332980997490447
+    "bayes": 0.772066154507984,
+    "markov": 0.5663182431378306,
+    "arboles": 0.8486265965693596,
+    "transformer": 0.6726917624473572,
+    "mercado": 0.8407279491494801
    },
-   "p_home": 0.7940463398859474,
+   "p_home": 0.8042160674468233,
    "votes_home": 5,
    "votes_away": 0,
    "n_models": 5,
-   "disagreement": 0.3140804896537158,
+   "disagreement": 0.28230835343152894,
    "context": {
     "home_elo": 1505.9268784650235,
-    "away_elo": 1296.382942048217,
-    "elo_diff": 279.54393641680645,
+    "away_elo": 1286.920513228412,
+    "elo_diff": 289.0063652366116,
     "home_rest": 3.0,
-    "away_rest": 3.0,
+    "away_rest": 2.0,
     "home_b2b": 0.0,
     "away_b2b": 0.0,
     "home_win10": 0.6,
     "away_win10": 0.1,
     "home_streak": -3.0,
-    "away_streak": -3.0,
+    "away_streak": -4.0,
     "home_form3": "LLL",
     "away_form3": "LLL",
     "has_market": 0.0,
-    "market_p": 0.8332980997490447,
+    "market_p": 0.8407279491494801,
     "market_spread": 0.0
    },
    "market_provider": null,
@@ -1473,20 +1072,19 @@
     "SAC": false
    },
    "alt_markets": {
-    "kalshi": 0.76
+    "kalshi": 0.77
    },
-   "p_home_models": 0.7940463398859474,
+   "p_home_models": 0.8042160674468233,
    "flags": [
-    "MODELOS EN DESACUERDO",
     "FAVORITO EN MALA RACHA"
    ],
    "fired": [
-    "modelos_en_desacuerdo",
     "favorito_en_caida(PHX)",
-    "favorito(PHX)"
+    "favorito(PHX)",
+    "favorito_claro(PHX)"
    ],
-   "verdict": "FAVORITO",
-   "verdict_rule": "favorito"
+   "verdict": "FAVORITO CLARO",
+   "verdict_rule": "favorito_claro"
   },
   {
    "game_id": "401910084",
@@ -1495,17 +1093,17 @@
    "home": "LAC",
    "away": "MIN",
    "models": {
-    "bayes": 0.2773519817391049,
-    "markov": 0.38690606525071164,
-    "arboles": 0.5010888955114833,
-    "transformer": 0.38803014159202576,
+    "bayes": 0.2771064337213719,
+    "markov": 0.3887733887733888,
+    "arboles": 0.5132401218632975,
+    "transformer": 0.1750035434961319,
     "mercado": 0.31917031457776623
    },
-   "p_home": 0.3502265527136249,
+   "p_home": 0.3392781449123086,
    "votes_home": 1,
    "votes_away": 4,
    "n_models": 5,
-   "disagreement": 0.22373691377237837,
+   "disagreement": 0.3382365783671656,
    "context": {
     "home_elo": 1411.758683675621,
     "away_elo": 1613.3650804233384,
@@ -1531,11 +1129,14 @@
     "MIN": false
    },
    "alt_markets": {
-    "kalshi": 0.27450980392156865
+    "kalshi": 0.3034825870646766
    },
-   "p_home_models": 0.3502265527136249,
-   "flags": [],
+   "p_home_models": 0.3392781449123086,
+   "flags": [
+    "MODELOS EN DESACUERDO"
+   ],
    "fired": [
+    "modelos_en_desacuerdo",
     "favorito(MIN)"
    ],
    "verdict": "FAVORITO",
@@ -1548,17 +1149,17 @@
    "home": "ATL",
    "away": "IND",
    "models": {
-    "bayes": 0.7709420921290278,
-    "markov": 0.7372675828617623,
-    "arboles": 0.9079331165452434,
-    "transformer": 0.96226966381073,
+    "bayes": 0.7713519558683879,
+    "markov": 0.7362509272014411,
+    "arboles": 0.9368413391725937,
+    "transformer": 0.6162780523300171,
     "mercado": 0.8586934304711881
    },
-   "p_home": 0.8488575180158382,
+   "p_home": 0.8344051054020093,
    "votes_home": 5,
    "votes_away": 0,
    "n_models": 5,
-   "disagreement": 0.22500208094896768,
+   "disagreement": 0.3205632868425766,
    "context": {
     "home_elo": 1596.8364240355688,
     "away_elo": 1353.3661092146353,
@@ -1584,16 +1185,18 @@
     "IND": false
    },
    "alt_markets": {
-    "kalshi": 0.7185929648241206
+    "kalshi": 0.712121212121212
    },
-   "p_home_models": 0.8488575180158382,
-   "flags": [],
-   "fired": [
-    "favorito(ATL)",
-    "favorito_claro(ATL)"
+   "p_home_models": 0.8344051054020093,
+   "flags": [
+    "MODELOS EN DESACUERDO"
    ],
-   "verdict": "FAVORITO CLARO",
-   "verdict_rule": "favorito_claro"
+   "fired": [
+    "modelos_en_desacuerdo",
+    "favorito(ATL)"
+   ],
+   "verdict": "FAVORITO",
+   "verdict_rule": "favorito"
   },
   {
    "game_id": "401910088",
@@ -1602,33 +1205,33 @@
    "home": "SAS",
    "away": "TOR",
    "models": {
-    "bayes": 0.771007441715179,
-    "markov": 0.4983370288248337,
-    "arboles": 0.7081832165887012,
-    "transformer": 0.9301207065582275,
-    "mercado": 0.8414555176243403
+    "bayes": 0.769377228628873,
+    "markov": 0.5750596635557539,
+    "arboles": 0.6663089666155299,
+    "transformer": 0.371404230594635,
+    "mercado": 0.8256806269202329
    },
-   "p_home": 0.789850437095533,
+   "p_home": 0.7476338990439405,
    "votes_home": 4,
    "votes_away": 1,
    "n_models": 5,
-   "disagreement": 0.4317836777333938,
+   "disagreement": 0.4542763963255979,
    "context": {
-    "home_elo": 1718.2028390234057,
+    "home_elo": 1698.437402751381,
     "away_elo": 1498.2508269739067,
-    "elo_diff": 289.952012049499,
-    "home_rest": 3.0,
+    "elo_diff": 270.1865757774742,
+    "home_rest": 2.0,
     "away_rest": 3.0,
     "home_b2b": 0.0,
     "away_b2b": 0.0,
-    "home_win10": 0.8,
+    "home_win10": 0.7,
     "away_win10": 0.3,
-    "home_streak": 2.0,
+    "home_streak": -1.0,
     "away_streak": 2.0,
-    "home_form3": "LWW",
+    "home_form3": "WWL",
     "away_form3": "LWW",
     "has_market": 0.0,
-    "market_p": 0.8414555176243403,
+    "market_p": 0.8256806269202329,
     "market_spread": 0.0
    },
    "market_provider": null,
@@ -1638,9 +1241,9 @@
     "TOR": false
    },
    "alt_markets": {
-    "kalshi": 0.8190954773869347
+    "kalshi": 0.81
    },
-   "p_home_models": 0.789850437095533,
+   "p_home_models": 0.7476338990439405,
    "flags": [
     "MODELOS EN DESACUERDO"
    ],
@@ -1650,6 +1253,172 @@
    ],
    "verdict": "FAVORITO",
    "verdict_rule": "favorito"
+  },
+  {
+   "game_id": "401910086",
+   "date": "2026-12-03",
+   "status": 1,
+   "home": "MIA",
+   "away": "WAS",
+   "models": {
+    "bayes": 0.7727493819285458,
+    "markov": 0.722712822324267,
+    "arboles": 0.904977474498071,
+    "transformer": 0.6548130512237549,
+    "mercado": 0.861114574643679
+   },
+   "p_home": 0.8321072552408836,
+   "votes_home": 5,
+   "votes_away": 0,
+   "n_models": 5,
+   "disagreement": 0.2501644232743161,
+   "context": {
+    "home_elo": 1567.1608582858996,
+    "away_elo": 1320.1991516359626,
+    "elo_diff": 316.961706649937,
+    "home_rest": 4.0,
+    "away_rest": 3.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_win10": 0.9,
+    "away_win10": 0.3,
+    "home_streak": 2.0,
+    "away_streak": -3.0,
+    "home_form3": "LWW",
+    "away_form3": "LLL",
+    "has_market": 0.0,
+    "market_p": 0.861114574643679,
+    "market_spread": 0.0
+   },
+   "market_provider": null,
+   "market_p_open": null,
+   "injuries": {
+    "MIA": false,
+    "WAS": false
+   },
+   "alt_markets": {
+    "kalshi": 0.7722772277227723
+   },
+   "p_home_models": 0.8321072552408836,
+   "flags": [],
+   "fired": [
+    "favorito(MIA)",
+    "favorito_claro(MIA)"
+   ],
+   "verdict": "FAVORITO CLARO",
+   "verdict_rule": "favorito_claro"
+  },
+  {
+   "game_id": "401910087",
+   "date": "2026-12-03",
+   "status": 1,
+   "home": "CHI",
+   "away": "CLE",
+   "models": {
+    "bayes": 0.5540257232231653,
+    "markov": 0.7993002758527887,
+    "arboles": 0.364058685601252,
+    "transformer": 0.3275178074836731,
+    "mercado": 0.43560263969602936
+   },
+   "p_home": 0.45930848102200533,
+   "votes_home": 2,
+   "votes_away": 3,
+   "n_models": 5,
+   "disagreement": 0.47178246836911564,
+   "context": {
+    "home_elo": 1416.830661463689,
+    "away_elo": 1531.82844987326,
+    "elo_diff": -44.99778840957106,
+    "home_rest": 5.0,
+    "away_rest": 4.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_win10": 0.6,
+    "away_win10": 0.4,
+    "home_streak": 3.0,
+    "away_streak": -3.0,
+    "home_form3": "WWW",
+    "away_form3": "LLL",
+    "has_market": 0.0,
+    "market_p": 0.43560263969602936,
+    "market_spread": 0.0
+   },
+   "market_provider": null,
+   "market_p_open": null,
+   "injuries": {
+    "CHI": false,
+    "CLE": false
+   },
+   "alt_markets": {
+    "kalshi": 0.385
+   },
+   "p_home_models": 0.45930848102200533,
+   "flags": [
+    "MODELOS EN DESACUERDO",
+    "FAVORITO EN MALA RACHA"
+   ],
+   "fired": [
+    "modelos_en_desacuerdo",
+    "favorito_en_caida(CLE)",
+    "partido_parejo(CHI)"
+   ],
+   "verdict": "PAREJO",
+   "verdict_rule": "partido_parejo"
+  },
+  {
+   "game_id": "401910089",
+   "date": "2026-12-03",
+   "status": 1,
+   "home": "POR",
+   "away": "UTA",
+   "models": {
+    "bayes": 0.7715459227981645,
+    "markov": 0.7386867790594498,
+    "arboles": 0.9147816684343725,
+    "transformer": 0.6682892441749573,
+    "mercado": 0.8724373556762741
+   },
+   "p_home": 0.841189572536699,
+   "votes_home": 5,
+   "votes_away": 0,
+   "n_models": 5,
+   "disagreement": 0.2464924242594152,
+   "context": {
+    "home_elo": 1604.3574209202811,
+    "away_elo": 1340.3531251864922,
+    "elo_diff": 334.0042957337889,
+    "home_rest": 4.0,
+    "away_rest": 4.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_win10": 0.7,
+    "away_win10": 0.3,
+    "home_streak": 4.0,
+    "away_streak": 1.0,
+    "home_form3": "WWW",
+    "away_form3": "LLW",
+    "has_market": 0.0,
+    "market_p": 0.8724373556762741,
+    "market_spread": 0.0
+   },
+   "market_provider": null,
+   "market_p_open": null,
+   "injuries": {
+    "POR": false,
+    "UTA": false
+   },
+   "alt_markets": {
+    "kalshi": 0.7788944723618091
+   },
+   "p_home_models": 0.841189572536699,
+   "flags": [],
+   "fired": [
+    "favorito(POR)",
+    "favorito_claro(POR)"
+   ],
+   "verdict": "FAVORITO CLARO",
+   "verdict_rule": "favorito_claro"
   }
  ],
  "team_names": {
