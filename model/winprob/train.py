@@ -96,6 +96,17 @@ def train_and_predict(feats: pd.DataFrame, seqs, workers: int | None = None, inc
     metrics["ensamble"] = {"logloss": log_loss(yv, ens_val), "brier": brier(yv, ens_val),
                            "accuracy": accuracy(yv, ens_val),
                            "accuracy_voto_duro": float(np.mean(vote_val == (yv == 1)))}
+    # acierto mensual en validación: ensamble frente a la casa (para la vista Backtest)
+    vdf = pd.DataFrame({"month": feats.loc[va, "date"].dt.to_period("M").astype(str).to_numpy(), "y": yv,
+                        "ens": ens_val, "mk": feats.loc[va, "market_p"].to_numpy(),
+                        "has": feats.loc[va, "has_market"].to_numpy()})
+    monthly = []
+    for mth, d in vdf.groupby("month"):
+        dm = d[d["has"] == 1]
+        monthly.append({"month": mth, "n": int(len(d)),
+                        "ens_acc": float(np.mean((d["ens"] > 0.5) == (d["y"] == 1))),
+                        "market_acc": float(np.mean((dm["mk"] > 0.5) == (dm["y"] == 1))) if len(dm) else None})
+    metrics["monthly"] = monthly
     base_elo = feats.loc[va, "elo_prob"].to_numpy()
     metrics["base_elo"] = {"logloss": log_loss(yv, base_elo), "brier": brier(yv, base_elo),
                            "accuracy": accuracy(yv, base_elo)}
@@ -135,6 +146,7 @@ def train_and_predict(feats: pd.DataFrame, seqs, workers: int | None = None, inc
         "ensamble": {**metrics["ensamble"], "weights": weights},
         "baselines": {"elo": metrics["base_elo"], "siempre_local": metrics["base_local"]},
         "market_coverage": metrics["market_coverage"],
+        "monthly": metrics["monthly"],
         "solo_con_cuota": metrics.get("solo_con_cuota"),
         "skipped": [n for n in (include or list(MODELS)) if n not in names and n not in failed],
         "failed": failed,

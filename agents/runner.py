@@ -599,7 +599,7 @@ def build_teams(run: Run) -> list:
         out.append({"team": t, "name": TEAM_NAMES.get(t, t), "wins": s.get("wins"), "losses": s.get("losses"),
                     "elo": round(s["elo"], 1) if "elo" in s else None, "win10": s.get("win10"),
                     "margin10": round(s["margin10"], 1) if "margin10" in s else None,
-                    "streak": s.get("streak"), "form3": s.get("form3"), "next": nx})
+                    "streak": s.get("streak"), "form3": s.get("form3"), "form10": s.get("form10"), "next": nx})
     out.sort(key=lambda x: -(x["elo"] or 0))
     for i, x in enumerate(out, 1):
         x["rank"] = i

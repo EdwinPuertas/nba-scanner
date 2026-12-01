@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.0 — 2026-11-30
+- Rediseño del panel con el sistema visual del CIIAA (Industry, acento #093ad8, Barlow / Barlow Condensed, marcos blueprint).
+- Sidebar con estado en vivo y navegación numerada; resumen con radar de props y conteo por veredicto; pipeline de 6 etapas.
+- Calendario con votos por modelo (B/M/Á/T/C) y selección de partido que actualiza la vista Victoria.
+- Victoria: probabilidad final, barras por modelo con peso, reglas FOL disparadas y su efecto.
+- Equipos con los últimos 10 partidos; Backtest con acierto mensual del ensamble frente a la casa.
+- La versión anterior queda en `/v1.html`.
+
 ## 0.6.0 — 2026-11-30
 - Vista Calendario: partidos de ayer, hoy y los próximos 14 días por fecha, hora de Bogotá, estado, marcador (en vivo desde ESPN si el navegador lo permite), predicción, votos, cuota y veredicto.
 - Vista Histórico: todos los partidos terminados con filtros (temporada, equipo, fase, fechas), récord del equipo, acierto de la casa y del sistema.

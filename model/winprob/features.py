@@ -70,6 +70,7 @@ class TeamTracker:
             "win_season": w / (w + l) if (w + l) else 0.5,
             "games": w + l, "rest": min(rest, 7), "b2b": int(rest <= 1), "streak": streak,
             "form3": "".join(self.results[team][-3:]),
+            "form10": "".join(self.results[team][-10:]),
         }
 
     def sequence(self, team) -> np.ndarray:
