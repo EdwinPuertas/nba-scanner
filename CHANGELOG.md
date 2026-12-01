@@ -6,7 +6,7 @@
 - Calendario con votos por modelo (B/M/Á/T/C) y selección de partido que actualiza la vista Victoria.
 - Victoria: probabilidad final, barras por modelo con peso, reglas FOL disparadas y su efecto.
 - Equipos con los últimos 10 partidos; Backtest con acierto mensual del ensamble frente a la casa.
-- La versión anterior queda en `/v1.html`.
+- Se retiró la versión anterior del panel (`/v1.html`).
 
 ## 0.6.0 — 2026-11-30
 - Vista Calendario: partidos de ayer, hoy y los próximos 14 días por fecha, hora de Bogotá, estado, marcador (en vivo desde ESPN si el navegador lo permite), predicción, votos, cuota y veredicto.
