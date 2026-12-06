@@ -1,29 +1,28 @@
 {
- "generated_at": "2026-12-05T17:56:05+00:00",
- "started_at": "2026-12-05T17:55:39+00:00",
+ "generated_at": "2026-12-06T03:15:01+00:00",
+ "started_at": "2026-12-06T03:14:34+00:00",
  "stat": "PTS",
  "data_source": "espn",
  "fallback": false,
  "line_kind": "proxy",
- "last_game_date": "2026-12-04",
+ "last_game_date": "2026-12-05",
  "slate_date": "2026-12-05",
  "rules_version": "0.2.0",
  "kpis": {
   "players": 490,
-  "props_scored": 42,
-  "fuerte": 10,
-  "valor": 8,
-  "neutro": 11,
-  "evitar": 13,
-  "flags_triggered": 10,
-  "avg_score": 57.9,
+  "props_scored": 22,
+  "fuerte": 5,
+  "valor": 2,
+  "neutro": 6,
+  "evitar": 9,
+  "flags_triggered": 5,
+  "avg_score": 54.5,
   "agents_ok": 11,
   "agents_total": 12
  },
  "flag_counts": {
-  "EDGE_SOSPECHOSO": 2,
-  "MUESTRA_INSUFICIENTE": 1,
-  "SIN_VENTAJA": 6,
+  "EDGE_SOSPECHOSO": 1,
+  "SIN_VENTAJA": 3,
   "ROL_CAMBIANTE": 1
  },
  "agents": [
@@ -31,16 +30,16 @@
    "name": "ingesta",
    "role": "Descarga game logs (conector stats)",
    "status": "ok",
-   "started": "2026-12-05T17:55:39+00:00",
-   "records": 7197,
+   "started": "2026-12-06T03:14:34+00:00",
+   "records": 7221,
    "detail": "fuente espn",
-   "duration_s": 1.48
+   "duration_s": 1.23
   },
   {
    "name": "lesiones",
    "role": "Lee el reporte de lesiones",
    "status": "idle",
-   "started": "2026-12-05T17:55:40+00:00",
+   "started": "2026-12-06T03:14:35+00:00",
    "records": 0,
    "detail": "sin archivo (data/injuries.json)",
    "duration_s": 0.0
@@ -49,7 +48,7 @@
    "name": "features",
    "role": "Calcula features sin fuga",
    "status": "ok",
-   "started": "2026-12-05T17:55:40+00:00",
+   "started": "2026-12-06T03:14:35+00:00",
    "records": 490,
    "detail": "shift(1) antes de cada rolling",
    "duration_s": 1.15
@@ -58,16 +57,16 @@
    "name": "proyeccion",
    "role": "Proyecta μ y σ por jugador",
    "status": "ok",
-   "started": "2026-12-05T17:55:41+00:00",
+   "started": "2026-12-06T03:14:36+00:00",
    "records": 490,
-   "detail": "σ = 2.05 + 1.18·√μ",
+   "detail": "σ = 2.08 + 1.17·√μ",
    "duration_s": 0.01
   },
   {
    "name": "mercado",
    "role": "Trae líneas de props",
    "status": "warn",
-   "started": "2026-12-05T17:55:41+00:00",
+   "started": "2026-12-06T03:14:36+00:00",
    "records": 0,
    "detail": "línea proxy (sin ODDS_API_KEY ni LINES_CSV)",
    "duration_s": 0.0
@@ -76,53 +75,53 @@
    "name": "reglas",
    "role": "Puntaje, veredicto y banderas",
    "status": "ok",
-   "started": "2026-12-05T17:55:41+00:00",
-   "records": 42,
-   "detail": "FUERTE 10 · VALOR 8 · NEUTRO 11 · EVITAR 13",
+   "started": "2026-12-06T03:14:36+00:00",
+   "records": 22,
+   "detail": "FUERTE 5 · VALOR 2 · NEUTRO 6 · EVITAR 9",
    "duration_s": 0.01
   },
   {
    "name": "historial",
    "role": "Historial de partidos (ESPN, en paralelo)",
    "status": "ok",
-   "started": "2026-12-05T17:55:41+00:00",
-   "records": 3050,
+   "started": "2026-12-06T03:14:36+00:00",
+   "records": 3051,
    "detail": "temporadas 2025–2027",
-   "duration_s": 0.26
+   "duration_s": 0.17
   },
   {
    "name": "evaluacion",
    "role": "Compara las predicciones de ayer con los resultados",
    "status": "ok",
-   "started": "2026-12-05T17:55:41+00:00",
-   "records": 31,
-   "detail": "2026-12-04: 50% de 2 · acumulado 65% de 31",
+   "started": "2026-12-06T03:14:36+00:00",
+   "records": 32,
+   "detail": "2026-12-04: 50% de 2 · acumulado 66% de 32",
    "duration_s": 0.01
   },
   {
    "name": "cuotas",
    "role": "Cuotas de casas de apuestas (historial y en vivo)",
    "status": "ok",
-   "started": "2026-12-05T17:55:41+00:00",
+   "started": "2026-12-06T03:14:36+00:00",
    "records": 2975,
    "detail": "2975 partidos con cuota · en vivo: kalshi",
-   "duration_s": 0.3
+   "duration_s": 0.28
   },
   {
    "name": "modelos",
    "role": "Entrena Bayes, Markov, Árboles y Transformer en paralelo + mercado",
    "status": "ok",
-   "started": "2026-12-05T17:55:42+00:00",
-   "records": 2958,
+   "started": "2026-12-06T03:14:37+00:00",
+   "records": 2959,
    "detail": "5 modelos en paralelo · ensamble log-loss 0.568",
-   "duration_s": 23.01
+   "duration_s": 23.87
   },
   {
    "name": "logica",
    "role": "Ensamble con votación + reglas FOL",
    "status": "ok",
-   "started": "2026-12-05T17:56:05+00:00",
-   "records": 13,
+   "started": "2026-12-06T03:15:01+00:00",
+   "records": 12,
    "detail": "9 reglas FOL · 20 disparos",
    "duration_s": 0.01
   },
@@ -130,10 +129,10 @@
    "name": "backtest",
    "role": "Walk-forward y calibración",
    "status": "ok",
-   "started": "2026-12-05T17:56:05+00:00",
-   "records": 3885,
-   "detail": "MAE 4.56 · Brier 0.250",
-   "duration_s": 0.41
+   "started": "2026-12-06T03:15:01+00:00",
+   "records": 3909,
+   "detail": "MAE 4.56 · Brier 0.249",
+   "duration_s": 0.42
   }
  ],
  "connectors": [
@@ -337,5 +336,5 @@
   ]
  },
  "repo": "EdwinPuertas/nba-scanner",
- "run_url": "https://github.com/EdwinPuertas/nba-scanner/actions/runs/47550583747"
+ "run_url": "https://github.com/EdwinPuertas/nba-scanner/actions/runs/47602177553"
 }
