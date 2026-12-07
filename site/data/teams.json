@@ -14,7 +14,7 @@
    "opp": "MEM",
    "home": false,
    "date": "2026-12-08",
-   "p_win": 0.7015,
+   "p_win": 0.7053,
    "votes": 5,
    "n_models": 5,
    "verdict": "FAVORITO CLARO"
@@ -36,7 +36,7 @@
    "opp": "ATL",
    "home": false,
    "date": "2026-12-08",
-   "p_win": 0.5659,
+   "p_win": 0.5599,
    "votes": 4,
    "n_models": 5,
    "verdict": "FAVORITO"
@@ -148,7 +148,7 @@
    "opp": "BOS",
    "home": true,
    "date": "2026-12-08",
-   "p_win": 0.4341,
+   "p_win": 0.4401,
    "votes": 1,
    "n_models": 5,
    "verdict": "FAVORITO"
@@ -170,7 +170,7 @@
    "opp": "IND",
    "home": false,
    "date": "2026-12-07",
-   "p_win": 0.5374,
+   "p_win": 0.4525,
    "votes": 3,
    "n_models": 5,
    "verdict": "PAREJO"
@@ -234,22 +234,18 @@
  {
   "team": "DEN",
   "name": "Denver Nuggets",
-  "wins": 11,
+  "wins": 12,
   "losses": 9,
-  "elo": 1531.5,
+  "elo": 1534.2,
   "win10": 0.5,
-  "margin10": -3.3,
-  "streak": -3,
-  "form3": "LLL",
-  "form10": "WLWWWLWLLL",
+  "margin10": -2.8,
+  "streak": 1,
+  "form3": "LLW",
+  "form10": "LWWWLWLLLW",
   "next": {
-   "opp": "SAC",
-   "home": true,
-   "date": "2026-12-06",
-   "p_win": 0.8408,
-   "votes": 5,
-   "n_models": 5,
-   "verdict": "FAVORITO"
+   "opp": "GSW",
+   "home": false,
+   "date": "2026-12-10"
   },
   "rank": 13
  },
@@ -286,7 +282,7 @@
    "opp": "SAS",
    "home": true,
    "date": "2026-12-08",
-   "p_win": 0.2985,
+   "p_win": 0.2947,
    "votes": 0,
    "n_models": 5,
    "verdict": "FAVORITO CLARO"
@@ -326,10 +322,10 @@
    "opp": "CHA",
    "home": true,
    "date": "2026-12-07",
-   "p_win": 0.6762,
+   "p_win": 0.6858,
    "votes": 5,
    "n_models": 5,
-   "verdict": "FAVORITO"
+   "verdict": "FAVORITO CLARO"
   },
   "rank": 17
  },
@@ -384,8 +380,8 @@
    "opp": "NOP",
    "home": false,
    "date": "2026-12-07",
-   "p_win": 0.5438,
-   "votes": 2,
+   "p_win": 0.5296,
+   "votes": 3,
    "n_models": 5,
    "verdict": "PAREJO"
   },
@@ -406,10 +402,10 @@
    "opp": "TOR",
    "home": false,
    "date": "2026-12-07",
-   "p_win": 0.3238,
+   "p_win": 0.3142,
    "votes": 0,
    "n_models": 5,
-   "verdict": "FAVORITO"
+   "verdict": "FAVORITO CLARO"
   },
   "rank": 21
  },
@@ -446,8 +442,8 @@
    "opp": "BKN",
    "home": true,
    "date": "2026-12-07",
-   "p_win": 0.6479,
-   "votes": 5,
+   "p_win": 0.6392,
+   "votes": 4,
    "n_models": 5,
    "verdict": "FAVORITO"
   },
@@ -468,7 +464,7 @@
    "opp": "MIA",
    "home": true,
    "date": "2026-12-07",
-   "p_win": 0.4626,
+   "p_win": 0.5475,
    "votes": 2,
    "n_models": 5,
    "verdict": "PAREJO"
@@ -508,8 +504,8 @@
    "opp": "GSW",
    "home": true,
    "date": "2026-12-07",
-   "p_win": 0.4562,
-   "votes": 3,
+   "p_win": 0.4704,
+   "votes": 2,
    "n_models": 5,
    "verdict": "PAREJO"
   },
@@ -566,8 +562,8 @@
    "opp": "CHI",
    "home": false,
    "date": "2026-12-07",
-   "p_win": 0.3521,
-   "votes": 0,
+   "p_win": 0.3608,
+   "votes": 1,
    "n_models": 5,
    "verdict": "FAVORITO"
   },
@@ -577,21 +573,17 @@
   "team": "SAC",
   "name": "Sacramento Kings",
   "wins": 2,
-  "losses": 19,
-  "elo": 1283.1,
+  "losses": 20,
+  "elo": 1280.4,
   "win10": 0.1,
   "margin10": -13.3,
-  "streak": -5,
+  "streak": -6,
   "form3": "LLL",
-  "form10": "LLLLWLLLLL",
+  "form10": "LLLWLLLLLL",
   "next": {
-   "opp": "DEN",
-   "home": false,
-   "date": "2026-12-06",
-   "p_win": 0.1592,
-   "votes": 0,
-   "n_models": 5,
-   "verdict": "FAVORITO"
+   "opp": "MIN",
+   "home": true,
+   "date": "2026-12-10"
   },
   "rank": 30
  }
