@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T07:41:13+00:00",
- "started_at": "2026-12-08T07:40:40+00:00",
+ "generated_at": "2026-12-08T21:20:01+00:00",
+ "started_at": "2026-12-08T21:19:23+00:00",
  "stat": "PTS",
  "data_source": "espn",
  "fallback": false,
@@ -30,16 +30,16 @@
    "name": "ingesta",
    "role": "Descarga game logs (conector stats)",
    "status": "ok",
-   "started": "2026-12-08T07:40:40+00:00",
+   "started": "2026-12-08T21:19:23+00:00",
    "records": 7493,
    "detail": "fuente espn",
-   "duration_s": 1.26
+   "duration_s": 3.03
   },
   {
    "name": "lesiones",
    "role": "Lee el reporte de lesiones",
    "status": "idle",
-   "started": "2026-12-08T07:40:41+00:00",
+   "started": "2026-12-08T21:19:27+00:00",
    "records": 0,
    "detail": "sin archivo (data/injuries.json)",
    "duration_s": 0.0
@@ -48,16 +48,16 @@
    "name": "features",
    "role": "Calcula features sin fuga",
    "status": "ok",
-   "started": "2026-12-08T07:40:41+00:00",
+   "started": "2026-12-08T21:19:27+00:00",
    "records": 492,
    "detail": "shift(1) antes de cada rolling",
-   "duration_s": 1.2
+   "duration_s": 2.05
   },
   {
    "name": "proyeccion",
    "role": "Proyecta μ y σ por jugador",
    "status": "ok",
-   "started": "2026-12-08T07:40:42+00:00",
+   "started": "2026-12-08T21:19:29+00:00",
    "records": 492,
    "detail": "σ = 1.88 + 1.26·√μ",
    "duration_s": 0.01
@@ -66,7 +66,7 @@
    "name": "mercado",
    "role": "Trae líneas de props",
    "status": "warn",
-   "started": "2026-12-08T07:40:42+00:00",
+   "started": "2026-12-08T21:19:29+00:00",
    "records": 0,
    "detail": "línea proxy (sin ODDS_API_KEY ni LINES_CSV)",
    "duration_s": 0.0
@@ -75,25 +75,25 @@
    "name": "reglas",
    "role": "Puntaje, veredicto y banderas",
    "status": "ok",
-   "started": "2026-12-08T07:40:42+00:00",
+   "started": "2026-12-08T21:19:29+00:00",
    "records": 39,
    "detail": "FUERTE 6 · VALOR 6 · NEUTRO 4 · EVITAR 23",
-   "duration_s": 0.02
+   "duration_s": 0.01
   },
   {
    "name": "historial",
    "role": "Historial de partidos (ESPN, en paralelo)",
    "status": "ok",
-   "started": "2026-12-08T07:40:42+00:00",
+   "started": "2026-12-08T21:19:29+00:00",
    "records": 3077,
    "detail": "temporadas 2025–2027",
-   "duration_s": 0.19
+   "duration_s": 0.24
   },
   {
    "name": "evaluacion",
    "role": "Compara las predicciones de ayer con los resultados",
    "status": "ok",
-   "started": "2026-12-08T07:40:43+00:00",
+   "started": "2026-12-08T21:19:29+00:00",
    "records": 44,
    "detail": "2026-12-07: 75% de 4 · acumulado 68% de 44",
    "duration_s": 0.01
@@ -102,37 +102,37 @@
    "name": "cuotas",
    "role": "Cuotas de casas de apuestas (historial y en vivo)",
    "status": "ok",
-   "started": "2026-12-08T07:40:43+00:00",
+   "started": "2026-12-08T21:19:29+00:00",
    "records": 2981,
    "detail": "2981 partidos con cuota · en vivo: kalshi",
-   "duration_s": 0.87
+   "duration_s": 0.91
   },
   {
    "name": "modelos",
    "role": "Entrena Bayes, Markov, Árboles y Transformer en paralelo + mercado",
    "status": "ok",
-   "started": "2026-12-08T07:40:44+00:00",
+   "started": "2026-12-08T21:19:30+00:00",
    "records": 2971,
    "detail": "5 modelos en paralelo · ensamble log-loss 0.570",
-   "duration_s": 29.51
+   "duration_s": 30.14
   },
   {
    "name": "logica",
    "role": "Ensamble con votación + reglas FOL",
    "status": "ok",
-   "started": "2026-12-08T07:41:13+00:00",
+   "started": "2026-12-08T21:20:00+00:00",
    "records": 15,
-   "detail": "9 reglas FOL · 25 disparos",
+   "detail": "9 reglas FOL · 28 disparos",
    "duration_s": 0.01
   },
   {
    "name": "backtest",
    "role": "Walk-forward y calibración",
    "status": "ok",
-   "started": "2026-12-08T07:41:13+00:00",
+   "started": "2026-12-08T21:20:00+00:00",
    "records": 4179,
    "detail": "MAE 4.55 · Brier 0.249",
-   "duration_s": 0.45
+   "duration_s": 0.72
   }
  ],
  "connectors": [
@@ -336,5 +336,5 @@
   ]
  },
  "repo": "EdwinPuertas/nba-scanner",
- "run_url": "https://github.com/EdwinPuertas/nba-scanner/actions/runs/48012592813"
+ "run_url": "https://github.com/EdwinPuertas/nba-scanner/actions/runs/48163708106"
 }
