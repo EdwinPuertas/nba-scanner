@@ -1,202 +1,19 @@
 {
- "generated_at": "2026-12-20T00:56:40+00:00",
- "today": "2026-12-19",
+ "generated_at": "2026-12-20T15:13:59+00:00",
+ "today": "2026-12-20",
  "games": [
-  {
-   "game_id": "401910133",
-   "date": "2026-12-18",
-   "time_utc": "2026-12-19T00:00Z",
-   "home": "CHA",
-   "away": "OKC",
-   "status": 3,
-   "home_pts": 121,
-   "away_pts": 109,
-   "p_home": null,
-   "votes": null,
-   "verdict": null,
-   "market_p": 0.4014,
-   "provider": "Draft Kings"
-  },
-  {
-   "game_id": "401910135",
-   "date": "2026-12-18",
-   "time_utc": "2026-12-19T00:00Z",
-   "home": "WAS",
-   "away": "NYK",
-   "status": 3,
-   "home_pts": 108,
-   "away_pts": 105,
-   "p_home": null,
-   "votes": null,
-   "verdict": null,
-   "market_p": 0.2489,
-   "provider": "Draft Kings"
-  },
-  {
-   "game_id": "401910139",
-   "date": "2026-12-18",
-   "time_utc": "2026-12-19T00:00Z",
-   "home": "TOR",
-   "away": "GSW",
-   "status": 3,
-   "home_pts": 115,
-   "away_pts": 112,
-   "p_home": null,
-   "votes": null,
-   "verdict": null,
-   "market_p": 0.4286,
-   "provider": "Draft Kings"
-  },
-  {
-   "game_id": "401910136",
-   "date": "2026-12-18",
-   "time_utc": "2026-12-19T00:30Z",
-   "home": "BOS",
-   "away": "UTA",
-   "status": 3,
-   "home_pts": 144,
-   "away_pts": 129,
-   "p_home": null,
-   "votes": null,
-   "verdict": null,
-   "market_p": 0.8207,
-   "provider": "Draft Kings"
-  },
-  {
-   "game_id": "401910137",
-   "date": "2026-12-18",
-   "time_utc": "2026-12-19T00:30Z",
-   "home": "BKN",
-   "away": "ORL",
-   "status": 3,
-   "home_pts": 97,
-   "away_pts": 101,
-   "p_home": null,
-   "votes": null,
-   "verdict": null,
-   "market_p": 0.4304,
-   "provider": "Draft Kings"
-  },
-  {
-   "game_id": "401910138",
-   "date": "2026-12-18",
-   "time_utc": "2026-12-19T00:30Z",
-   "home": "DET",
-   "away": "CLE",
-   "status": 3,
-   "home_pts": 118,
-   "away_pts": 109,
-   "p_home": null,
-   "votes": null,
-   "verdict": null,
-   "market_p": 0.49,
-   "provider": "Draft Kings"
-  },
-  {
-   "game_id": "401910134",
-   "date": "2026-12-18",
-   "time_utc": "2026-12-19T01:00Z",
-   "home": "MIA",
-   "away": "LAC",
-   "status": 3,
-   "home_pts": 117,
-   "away_pts": 106,
-   "p_home": null,
-   "votes": null,
-   "verdict": null,
-   "market_p": 0.7616,
-   "provider": "Draft Kings"
-  },
-  {
-   "game_id": "401910140",
-   "date": "2026-12-18",
-   "time_utc": "2026-12-19T01:00Z",
-   "home": "MEM",
-   "away": "HOU",
-   "status": 3,
-   "home_pts": 104,
-   "away_pts": 131,
-   "p_home": null,
-   "votes": null,
-   "verdict": null,
-   "market_p": 0.3466,
-   "provider": "Draft Kings"
-  },
-  {
-   "game_id": "401910141",
-   "date": "2026-12-18",
-   "time_utc": "2026-12-19T01:00Z",
-   "home": "MIL",
-   "away": "PHX",
-   "status": 3,
-   "home_pts": 113,
-   "away_pts": 119,
-   "p_home": null,
-   "votes": null,
-   "verdict": null,
-   "market_p": 0.2992,
-   "provider": "Draft Kings"
-  },
-  {
-   "game_id": "401910142",
-   "date": "2026-12-18",
-   "time_utc": "2026-12-19T01:00Z",
-   "home": "MIN",
-   "away": "LAL",
-   "status": 3,
-   "home_pts": 116,
-   "away_pts": 131,
-   "p_home": null,
-   "votes": null,
-   "verdict": null,
-   "market_p": 0.511,
-   "provider": "Draft Kings"
-  },
-  {
-   "game_id": "401910143",
-   "date": "2026-12-18",
-   "time_utc": "2026-12-19T01:00Z",
-   "home": "NOP",
-   "away": "SAC",
-   "status": 3,
-   "home_pts": 112,
-   "away_pts": 123,
-   "p_home": null,
-   "votes": null,
-   "verdict": null,
-   "market_p": 0.7254,
-   "provider": "Draft Kings"
-  },
-  {
-   "game_id": "401910144",
-   "date": "2026-12-18",
-   "time_utc": "2026-12-19T01:00Z",
-   "home": "SAS",
-   "away": "CHI",
-   "status": 3,
-   "home_pts": 107,
-   "away_pts": 111,
-   "p_home": null,
-   "votes": null,
-   "verdict": null,
-   "market_p": 0.8233,
-   "provider": "Draft Kings"
-  },
   {
    "game_id": "401910145",
    "date": "2026-12-19",
    "time_utc": "2026-12-19T23:00Z",
    "home": "CHA",
    "away": "POR",
-   "status": 2,
-   "home_pts": null,
-   "away_pts": null,
-   "p_home": 0.4867,
-   "votes": [
-    2,
-    3
-   ],
-   "verdict": "PAREJO",
+   "status": 3,
+   "home_pts": 108,
+   "away_pts": 119,
+   "p_home": null,
+   "votes": null,
+   "verdict": null,
    "market_p": 0.3983,
    "provider": "DraftKings"
   },
@@ -206,15 +23,12 @@
    "time_utc": "2026-12-20T00:00Z",
    "home": "ATL",
    "away": "ORL",
-   "status": 2,
-   "home_pts": null,
-   "away_pts": null,
-   "p_home": 0.5357,
-   "votes": [
-    4,
-    1
-   ],
-   "verdict": "PAREJO",
+   "status": 3,
+   "home_pts": 99,
+   "away_pts": 91,
+   "p_home": null,
+   "votes": null,
+   "verdict": null,
    "market_p": 0.583,
    "provider": "DraftKings"
   },
@@ -224,16 +38,13 @@
    "time_utc": "2026-12-20T01:00Z",
    "home": "DAL",
    "away": "CHI",
-   "status": 1,
-   "home_pts": null,
-   "away_pts": null,
-   "p_home": 0.7258,
-   "votes": [
-    5,
-    0
-   ],
-   "verdict": "FAVORITO CLARO",
-   "market_p": 0.6456,
+   "status": 3,
+   "home_pts": 128,
+   "away_pts": 107,
+   "p_home": null,
+   "votes": null,
+   "verdict": null,
+   "market_p": 0.6557,
    "provider": "DraftKings"
   },
   {
@@ -242,16 +53,13 @@
    "time_utc": "2026-12-20T02:00Z",
    "home": "DEN",
    "away": "LAL",
-   "status": 1,
-   "home_pts": null,
-   "away_pts": null,
-   "p_home": 0.6807,
-   "votes": [
-    4,
-    1
-   ],
-   "verdict": "FAVORITO",
-   "market_p": 0.6969,
+   "status": 3,
+   "home_pts": 106,
+   "away_pts": 114,
+   "p_home": null,
+   "votes": null,
+   "verdict": null,
+   "market_p": 0.6851,
    "provider": "DraftKings"
   },
   {
@@ -263,14 +71,14 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.7198,
+   "p_home": 0.6288,
    "votes": [
     5,
     0
    ],
-   "verdict": "FAVORITO CLARO",
-   "market_p": null,
-   "provider": null
+   "verdict": "FAVORITO",
+   "market_p": 0.5731,
+   "provider": "DraftKings"
   },
   {
    "game_id": "401910150",
@@ -281,14 +89,14 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.463,
+   "p_home": 0.356,
    "votes": [
-    2,
-    3
+    1,
+    4
    ],
-   "verdict": "PAREJO",
-   "market_p": null,
-   "provider": null
+   "verdict": "FAVORITO",
+   "market_p": 0.2777,
+   "provider": "DraftKings"
   },
   {
    "game_id": "401910151",
@@ -299,14 +107,14 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.6506,
+   "p_home": 0.6275,
    "votes": [
     5,
     0
    ],
    "verdict": "FAVORITO",
-   "market_p": null,
-   "provider": null
+   "market_p": 0.6305,
+   "provider": "DraftKings"
   },
   {
    "game_id": "401910152",
@@ -317,14 +125,14 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.7093,
+   "p_home": 0.7286,
    "votes": [
     5,
     0
    ],
    "verdict": "FAVORITO CLARO",
-   "market_p": null,
-   "provider": null
+   "market_p": 0.7116,
+   "provider": "DraftKings"
   },
   {
    "game_id": "401910153",
@@ -335,14 +143,14 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.8382,
+   "p_home": 0.7954,
    "votes": [
     5,
     0
    ],
    "verdict": "FAVORITO CLARO",
-   "market_p": null,
-   "provider": null
+   "market_p": 0.8344,
+   "provider": "DraftKings"
   },
   {
    "game_id": "401910154",
@@ -353,14 +161,14 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.5242,
+   "p_home": 0.4343,
    "votes": [
-    4,
-    1
+    2,
+    3
    ],
-   "verdict": "PAREJO",
-   "market_p": null,
-   "provider": null
+   "verdict": "FAVORITO",
+   "market_p": 0.4934,
+   "provider": "DraftKings"
   },
   {
    "game_id": "401910155",
@@ -371,14 +179,14 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.1872,
+   "p_home": 0.2555,
    "votes": [
     0,
     5
    ],
    "verdict": "FAVORITO CLARO",
-   "market_p": null,
-   "provider": null
+   "market_p": 0.2299,
+   "provider": "DraftKings"
   },
   {
    "game_id": "401910156",
@@ -389,14 +197,14 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.7402,
+   "p_home": 0.7249,
    "votes": [
     5,
     0
    ],
    "verdict": "FAVORITO CLARO",
-   "market_p": null,
-   "provider": null
+   "market_p": 0.7182,
+   "provider": "DraftKings"
   },
   {
    "game_id": "401910157",
@@ -407,14 +215,14 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.3315,
+   "p_home": 0.3246,
    "votes": [
     1,
     4
    ],
    "verdict": "FAVORITO",
-   "market_p": null,
-   "provider": null
+   "market_p": 0.3735,
+   "provider": "DraftKings"
   },
   {
    "game_id": "401910158",
@@ -425,14 +233,14 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.5193,
+   "p_home": 0.3951,
    "votes": [
-    2,
-    3
+    1,
+    4
    ],
-   "verdict": "PAREJO",
-   "market_p": null,
-   "provider": null
+   "verdict": "FAVORITO",
+   "market_p": 0.3581,
+   "provider": "DraftKings"
   },
   {
    "game_id": "401910159",
@@ -443,12 +251,12 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.6326,
+   "p_home": 0.4898,
    "votes": [
-    5,
-    0
+    3,
+    2
    ],
-   "verdict": "FAVORITO",
+   "verdict": "PAREJO",
    "market_p": null,
    "provider": null
   },
@@ -461,7 +269,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.4041,
+   "p_home": 0.433,
    "votes": [
     2,
     3
@@ -479,12 +287,12 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.8482,
+   "p_home": 0.8211,
    "votes": [
     5,
     0
    ],
-   "verdict": "FAVORITO CLARO",
+   "verdict": "FAVORITO",
    "market_p": null,
    "provider": null
   },
@@ -497,7 +305,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.4101,
+   "p_home": 0.3966,
    "votes": [
     1,
     4
@@ -515,7 +323,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.7094,
+   "p_home": 0.7261,
    "votes": [
     5,
     0
@@ -533,7 +341,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.6948,
+   "p_home": 0.7274,
    "votes": [
     4,
     1
@@ -551,7 +359,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.2925,
+   "p_home": 0.3211,
    "votes": [
     0,
     5
@@ -569,7 +377,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.9039,
+   "p_home": 0.9024,
    "votes": [
     5,
     0
@@ -587,7 +395,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.7797,
+   "p_home": 0.7768,
    "votes": [
     5,
     0
@@ -605,10 +413,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.4878,
+   "p_home": 0.4825,
    "votes": [
-    2,
-    3
+    1,
+    4
    ],
    "verdict": "PAREJO",
    "market_p": null,
@@ -623,12 +431,12 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.3589,
+   "p_home": 0.365,
    "votes": [
     1,
     4
    ],
-   "verdict": null,
+   "verdict": "FAVORITO",
    "market_p": null,
    "provider": null
   },
@@ -641,12 +449,12 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.6117,
+   "p_home": 0.5543,
    "votes": [
     4,
     1
    ],
-   "verdict": null,
+   "verdict": "FAVORITO",
    "market_p": null,
    "provider": null
   },
@@ -659,12 +467,12 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.5327,
+   "p_home": 0.5176,
    "votes": [
     2,
     3
    ],
-   "verdict": null,
+   "verdict": "PAREJO",
    "market_p": null,
    "provider": null
   },
@@ -677,10 +485,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.556,
+   "p_home": 0.5284,
    "votes": [
-    4,
-    1
+    3,
+    2
    ],
    "verdict": null,
    "market_p": null,
@@ -695,7 +503,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.6877,
+   "p_home": 0.7003,
    "votes": [
     5,
     0
@@ -713,7 +521,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.4092,
+   "p_home": 0.3777,
    "votes": [
     1,
     4
@@ -731,7 +539,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.7468,
+   "p_home": 0.7504,
    "votes": [
     5,
     0
@@ -749,7 +557,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.2612,
+   "p_home": 0.2336,
    "votes": [
     0,
     5
@@ -767,7 +575,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.7088,
+   "p_home": 0.7227,
    "votes": [
     5,
     0
@@ -785,7 +593,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.831,
+   "p_home": 0.8402,
    "votes": [
     5,
     0
@@ -803,10 +611,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.4535,
+   "p_home": 0.4649,
    "votes": [
-    2,
-    3
+    1,
+    4
    ],
    "verdict": null,
    "market_p": null,
@@ -821,10 +629,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.6115,
+   "p_home": 0.5692,
    "votes": [
-    4,
-    1
+    3,
+    2
    ],
    "verdict": null,
    "market_p": null,
@@ -839,7 +647,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.2408,
+   "p_home": 0.2376,
    "votes": [
     0,
     5
@@ -857,7 +665,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.2541,
+   "p_home": 0.2673,
    "votes": [
     0,
     5
@@ -875,7 +683,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.6115,
+   "p_home": 0.612,
    "votes": [
     5,
     0
@@ -893,7 +701,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.7309,
+   "p_home": 0.7366,
    "votes": [
     5,
     0
@@ -911,10 +719,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.2825,
+   "p_home": 0.2951,
    "votes": [
-    1,
-    4
+    2,
+    3
    ],
    "verdict": null,
    "market_p": null,
@@ -929,7 +737,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.5344,
+   "p_home": 0.4909,
    "votes": [
     3,
     2
@@ -947,7 +755,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.499,
+   "p_home": 0.4536,
    "votes": [
     2,
     3
@@ -965,7 +773,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.7627,
+   "p_home": 0.7372,
    "votes": [
     5,
     0
@@ -983,7 +791,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.7513,
+   "p_home": 0.7123,
    "votes": [
     5,
     0
@@ -1001,10 +809,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.5674,
+   "p_home": 0.6326,
    "votes": [
-    3,
-    2
+    4,
+    1
    ],
    "verdict": null,
    "market_p": null,
@@ -1019,7 +827,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.4854,
+   "p_home": 0.5032,
    "votes": [
     2,
     3
@@ -1037,7 +845,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.3244,
+   "p_home": 0.3536,
    "votes": [
     1,
     4
@@ -1055,10 +863,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.6146,
+   "p_home": 0.7083,
    "votes": [
-    4,
-    1
+    5,
+    0
    ],
    "verdict": null,
    "market_p": null,
@@ -1073,7 +881,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.4953,
+   "p_home": 0.4152,
    "votes": [
     1,
     4
@@ -1091,7 +899,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.6605,
+   "p_home": 0.6871,
    "votes": [
     5,
     0
@@ -1109,7 +917,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.6953,
+   "p_home": 0.6555,
    "votes": [
     5,
     0
@@ -1127,10 +935,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.4609,
+   "p_home": 0.3532,
    "votes": [
-    2,
-    3
+    1,
+    4
    ],
    "verdict": null,
    "market_p": null,
@@ -1145,7 +953,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.6705,
+   "p_home": 0.6388,
    "votes": [
     5,
     0
@@ -1163,10 +971,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.3885,
+   "p_home": 0.4228,
    "votes": [
-    0,
-    5
+    1,
+    4
    ],
    "verdict": null,
    "market_p": null,
@@ -1181,10 +989,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.6272,
+   "p_home": 0.5922,
    "votes": [
-    4,
-    1
+    3,
+    2
    ],
    "verdict": null,
    "market_p": null,
@@ -1199,7 +1007,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.7765,
+   "p_home": 0.7613,
    "votes": [
     5,
     0
@@ -1217,10 +1025,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.6085,
+   "p_home": 0.7082,
    "votes": [
-    4,
-    1
+    5,
+    0
    ],
    "verdict": null,
    "market_p": null,
@@ -1235,7 +1043,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.8149,
+   "p_home": 0.8024,
    "votes": [
     5,
     0
@@ -1253,7 +1061,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.8412,
+   "p_home": 0.8171,
    "votes": [
     5,
     0
@@ -1271,7 +1079,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.4263,
+   "p_home": 0.4854,
    "votes": [
     3,
     2
@@ -1289,10 +1097,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.6462,
+   "p_home": 0.6726,
    "votes": [
-    5,
-    0
+    4,
+    1
    ],
    "verdict": null,
    "market_p": null,
@@ -1307,10 +1115,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.7599,
+   "p_home": 0.7235,
    "votes": [
-    5,
-    0
+    4,
+    1
    ],
    "verdict": null,
    "market_p": null,
@@ -1325,10 +1133,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.6574,
+   "p_home": 0.6423,
    "votes": [
-    5,
-    0
+    4,
+    1
    ],
    "verdict": null,
    "market_p": null,
@@ -1343,7 +1151,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.4505,
+   "p_home": 0.424,
    "votes": [
     1,
     4
@@ -1361,7 +1169,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.4308,
+   "p_home": 0.4296,
    "votes": [
     0,
     5
@@ -1379,7 +1187,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.7125,
+   "p_home": 0.7312,
    "votes": [
     5,
     0
@@ -1397,7 +1205,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.7716,
+   "p_home": 0.7931,
    "votes": [
     5,
     0
@@ -1415,7 +1223,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.8168,
+   "p_home": 0.8164,
    "votes": [
     5,
     0
@@ -1433,7 +1241,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.598,
+   "p_home": 0.5769,
    "votes": [
     4,
     1
@@ -1451,7 +1259,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.5016,
+   "p_home": 0.4568,
    "votes": [
     2,
     3
@@ -1469,7 +1277,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.7177,
+   "p_home": 0.724,
    "votes": [
     5,
     0
@@ -1487,10 +1295,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.5448,
+   "p_home": 0.4269,
    "votes": [
-    3,
-    2
+    2,
+    3
    ],
    "verdict": null,
    "market_p": null,
@@ -1505,10 +1313,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.6693,
+   "p_home": 0.6622,
    "votes": [
-    4,
-    1
+    5,
+    0
    ],
    "verdict": null,
    "market_p": null,
@@ -1523,10 +1331,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.5741,
+   "p_home": 0.5265,
    "votes": [
-    2,
-    3
+    3,
+    2
    ],
    "verdict": null,
    "market_p": null,
@@ -1541,10 +1349,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.4194,
+   "p_home": 0.3325,
    "votes": [
-    2,
-    3
+    1,
+    4
    ],
    "verdict": null,
    "market_p": null,
@@ -1559,7 +1367,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.8697,
+   "p_home": 0.8609,
    "votes": [
     5,
     0
@@ -1577,7 +1385,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.75,
+   "p_home": 0.7316,
    "votes": [
     5,
     0
@@ -1595,7 +1403,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.2683,
+   "p_home": 0.2798,
    "votes": [
     1,
     4
@@ -1613,7 +1421,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.5896,
+   "p_home": 0.5897,
    "votes": [
     4,
     1
@@ -1631,7 +1439,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.8265,
+   "p_home": 0.8505,
    "votes": [
     5,
     0
@@ -1649,7 +1457,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.8019,
+   "p_home": 0.7674,
    "votes": [
     5,
     0
@@ -1667,10 +1475,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.2971,
+   "p_home": 0.2621,
    "votes": [
-    0,
-    5
+    1,
+    4
    ],
    "verdict": null,
    "market_p": null,
@@ -1685,10 +1493,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.5917,
+   "p_home": 0.5579,
    "votes": [
-    5,
-    0
+    4,
+    1
    ],
    "verdict": null,
    "market_p": null,
@@ -1703,7 +1511,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.3252,
+   "p_home": 0.2509,
    "votes": [
     0,
     5
@@ -1721,10 +1529,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.3857,
+   "p_home": 0.3964,
    "votes": [
-    0,
-    5
+    1,
+    4
    ],
    "verdict": null,
    "market_p": null,
@@ -1739,10 +1547,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.4331,
+   "p_home": 0.2932,
    "votes": [
-    2,
-    3
+    1,
+    4
    ],
    "verdict": null,
    "market_p": null,
@@ -1757,7 +1565,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.8577,
+   "p_home": 0.8359,
    "votes": [
     5,
     0
@@ -1775,7 +1583,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.6489,
+   "p_home": 0.6646,
    "votes": [
     5,
     0
@@ -1793,10 +1601,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.5024,
+   "p_home": 0.4582,
    "votes": [
-    2,
-    3
+    1,
+    4
    ],
    "verdict": null,
    "market_p": null,
@@ -1811,10 +1619,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.6556,
+   "p_home": 0.7195,
    "votes": [
-    4,
-    1
+    5,
+    0
    ],
    "verdict": null,
    "market_p": null,
@@ -1829,7 +1637,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.3883,
+   "p_home": 0.428,
    "votes": [
     2,
     3
@@ -1847,7 +1655,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.2131,
+   "p_home": 0.2116,
    "votes": [
     0,
     5
@@ -1865,10 +1673,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.6021,
+   "p_home": 0.577,
    "votes": [
-    3,
-    2
+    4,
+    1
    ],
    "verdict": null,
    "market_p": null,
@@ -1883,7 +1691,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.4175,
+   "p_home": 0.4177,
    "votes": [
     2,
     3
@@ -1901,7 +1709,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.2115,
+   "p_home": 0.2029,
    "votes": [
     0,
     5
@@ -1919,10 +1727,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.5965,
+   "p_home": 0.6081,
    "votes": [
-    5,
-    0
+    4,
+    1
    ],
    "verdict": null,
    "market_p": null,
@@ -1937,7 +1745,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.713,
+   "p_home": 0.6948,
    "votes": [
     5,
     0
@@ -1955,7 +1763,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.2946,
+   "p_home": 0.2869,
    "votes": [
     0,
     5
@@ -1973,10 +1781,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.7012,
+   "p_home": 0.6459,
    "votes": [
-    4,
-    1
+    3,
+    2
    ],
    "verdict": null,
    "market_p": null,
@@ -1991,7 +1799,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.2052,
+   "p_home": 0.1737,
    "votes": [
     0,
     5
@@ -2009,10 +1817,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.688,
+   "p_home": 0.5628,
    "votes": [
-    5,
-    0
+    4,
+    1
    ],
    "verdict": null,
    "market_p": null,
@@ -2027,10 +1835,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.4524,
+   "p_home": 0.4337,
    "votes": [
-    2,
-    3
+    1,
+    4
    ],
    "verdict": null,
    "market_p": null,
@@ -2045,7 +1853,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.4705,
+   "p_home": 0.4191,
    "votes": [
     2,
     3
@@ -2063,7 +1871,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.2845,
+   "p_home": 0.2648,
    "votes": [
     0,
     5
@@ -2081,7 +1889,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.5982,
+   "p_home": 0.5912,
    "votes": [
     3,
     2
@@ -2099,10 +1907,10 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.3827,
+   "p_home": 0.3054,
    "votes": [
-    0,
-    5
+    1,
+    4
    ],
    "verdict": null,
    "market_p": null,
@@ -2117,7 +1925,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.8203,
+   "p_home": 0.8429,
    "votes": [
     5,
     0
@@ -2135,7 +1943,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.7109,
+   "p_home": 0.7216,
    "votes": [
     4,
     1
@@ -2153,7 +1961,7 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.826,
+   "p_home": 0.8182,
    "votes": [
     5,
     0
@@ -2171,10 +1979,154 @@
    "status": 1,
    "home_pts": null,
    "away_pts": null,
-   "p_home": 0.3882,
+   "p_home": 0.326,
    "votes": [
     0,
     5
+   ],
+   "verdict": null,
+   "market_p": null,
+   "provider": null
+  },
+  {
+   "game_id": "401910251",
+   "date": "2027-01-03",
+   "time_utc": "2027-01-03T22:00Z",
+   "home": "DEN",
+   "away": "DET",
+   "status": 1,
+   "home_pts": null,
+   "away_pts": null,
+   "p_home": 0.4302,
+   "votes": [
+    2,
+    3
+   ],
+   "verdict": null,
+   "market_p": null,
+   "provider": null
+  },
+  {
+   "game_id": "401910252",
+   "date": "2027-01-03",
+   "time_utc": "2027-01-03T22:30Z",
+   "home": "MIL",
+   "away": "CHA",
+   "status": 1,
+   "home_pts": null,
+   "away_pts": null,
+   "p_home": 0.3687,
+   "votes": [
+    0,
+    5
+   ],
+   "verdict": null,
+   "market_p": null,
+   "provider": null
+  },
+  {
+   "game_id": "401910253",
+   "date": "2027-01-03",
+   "time_utc": "2027-01-03T23:00Z",
+   "home": "ORL",
+   "away": "MEM",
+   "status": 1,
+   "home_pts": null,
+   "away_pts": null,
+   "p_home": 0.6404,
+   "votes": [
+    5,
+    0
+   ],
+   "verdict": null,
+   "market_p": null,
+   "provider": null
+  },
+  {
+   "game_id": "401910254",
+   "date": "2027-01-03",
+   "time_utc": "2027-01-04T00:00Z",
+   "home": "TOR",
+   "away": "LAL",
+   "status": 1,
+   "home_pts": null,
+   "away_pts": null,
+   "p_home": 0.3739,
+   "votes": [
+    0,
+    5
+   ],
+   "verdict": null,
+   "market_p": null,
+   "provider": null
+  },
+  {
+   "game_id": "401910255",
+   "date": "2027-01-03",
+   "time_utc": "2027-01-04T00:00Z",
+   "home": "WAS",
+   "away": "LAC",
+   "status": 1,
+   "home_pts": null,
+   "away_pts": null,
+   "p_home": 0.4551,
+   "votes": [
+    3,
+    2
+   ],
+   "verdict": null,
+   "market_p": null,
+   "provider": null
+  },
+  {
+   "game_id": "401910256",
+   "date": "2027-01-03",
+   "time_utc": "2027-01-04T00:00Z",
+   "home": "HOU",
+   "away": "CLE",
+   "status": 1,
+   "home_pts": null,
+   "away_pts": null,
+   "p_home": 0.7032,
+   "votes": [
+    4,
+    1
+   ],
+   "verdict": null,
+   "market_p": null,
+   "provider": null
+  },
+  {
+   "game_id": "401910257",
+   "date": "2027-01-03",
+   "time_utc": "2027-01-04T00:00Z",
+   "home": "MIN",
+   "away": "SAS",
+   "status": 1,
+   "home_pts": null,
+   "away_pts": null,
+   "p_home": 0.4665,
+   "votes": [
+    1,
+    4
+   ],
+   "verdict": null,
+   "market_p": null,
+   "provider": null
+  },
+  {
+   "game_id": "401910258",
+   "date": "2027-01-03",
+   "time_utc": "2027-01-04T01:00Z",
+   "home": "OKC",
+   "away": "SAC",
+   "status": 1,
+   "home_pts": null,
+   "away_pts": null,
+   "p_home": 0.8638,
+   "votes": [
+    5,
+    0
    ],
    "verdict": null,
    "market_p": null,
