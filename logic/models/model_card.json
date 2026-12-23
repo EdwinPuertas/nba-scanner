@@ -1,5 +1,5 @@
 {
- "trained_at": "2026-12-22T16:41:53+00:00",
+ "trained_at": "2026-12-23T02:17:54+00:00",
  "n_train_val": 2452,
  "n_val": 614,
  "n_full": 3066,
@@ -10,8 +10,8 @@
    "logloss": 0.6157959146205492,
    "brier": 0.21318094235117555,
    "accuracy": 0.6596091205211726,
-   "val_s": 1.35,
-   "full_s": 1.48
+   "val_s": 1.14,
+   "full_s": 0.95
   },
   "markov": {
    "description": "Cadena de Markov de orden 3 sobre la forma W/L, combinada con log5",
@@ -19,23 +19,23 @@
    "brier": 0.23541452477178193,
    "accuracy": 0.6058631921824105,
    "val_s": 0.01,
-   "full_s": 0.02
+   "full_s": 0.01
   },
   "arboles": {
    "description": "Gradient boosting de árboles (HistGradientBoosting), con la cuota del mercado como feature",
    "logloss": 0.6372441301212382,
    "brier": 0.221828169408218,
    "accuracy": 0.6286644951140065,
-   "val_s": 1.8,
-   "full_s": 1.3
+   "val_s": 1.76,
+   "full_s": 1.35
   },
   "transformer": {
    "description": "Encoder Transformer (2 capas, 4 cabezas) sobre los últimos 10 partidos + Elo y cuota",
-   "logloss": 0.6631733438831048,
-   "brier": 0.23205287109573672,
-   "accuracy": 0.6368078175895765,
-   "val_s": 13.46,
-   "full_s": 15.88
+   "logloss": 0.6553044775429848,
+   "brier": 0.22974474346283152,
+   "accuracy": 0.6286644951140065,
+   "val_s": 12.2,
+   "full_s": 14.88
   },
   "mercado": {
    "description": "Cuota de cierre sin margen (DraftKings / ESPN BET vía ESPN); si falta, el Elo",
@@ -47,16 +47,16 @@
   }
  },
  "ensamble": {
-  "logloss": 0.5911540052310146,
-  "brier": 0.2035459616429121,
+  "logloss": 0.5915152597045615,
+  "brier": 0.20373521890319055,
   "accuracy": 0.6758957654723127,
   "accuracy_voto_duro": 0.6710097719869706,
   "weights": {
-   "bayes": 0.2274,
-   "markov": 0.069,
-   "arboles": 0.133,
-   "transformer": 0.0696,
-   "mercado": 0.5011
+   "bayes": 0.224,
+   "markov": 0.0679,
+   "arboles": 0.131,
+   "transformer": 0.0834,
+   "mercado": 0.4937
   }
  },
  "baselines": {
@@ -97,7 +97,7 @@
   {
    "month": "2026-10",
    "n": 88,
-   "ens_acc": 0.6477272727272727,
+   "ens_acc": 0.6590909090909091,
    "market_acc": 0.6931818181818182
   },
   {
@@ -109,7 +109,7 @@
   {
    "month": "2026-12",
    "n": 132,
-   "ens_acc": 0.6363636363636364,
+   "ens_acc": 0.6287878787878788,
    "market_acc": 0.6212121212121212
   }
  ],
@@ -128,15 +128,15 @@
    "accuracy": 0.6286644951140065
   },
   "transformer": {
-   "logloss": 0.6631733438831048,
-   "accuracy": 0.6368078175895765
+   "logloss": 0.6553044775429848,
+   "accuracy": 0.6286644951140065
   },
   "mercado": {
    "logloss": 0.584182320067101,
    "accuracy": 0.6758957654723127
   },
   "ensamble": {
-   "logloss": 0.5911540052310146,
+   "logloss": 0.5915152597045615,
    "accuracy": 0.6758957654723127
   }
  },
