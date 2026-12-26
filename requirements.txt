@@ -1,4 +1,5 @@
-pandas>=2.0
-numpy>=1.24
-scikit-learn>=1.3
-nba_api>=1.4
+# Versiones fijas: una dependencia nueva solo entra cuando se actualiza este archivo a propósito.
+pandas==3.1.2
+numpy==2.4.6
+scikit-learn==1.9.1
+nba_api==1.12.0

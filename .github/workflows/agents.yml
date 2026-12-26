@@ -44,21 +44,24 @@ jobs:
       NBA_SEASONS: ${{ vars.NBA_SEASONS || '2024-25 2025-26' }}
       PROP_STAT: ${{ vars.PROP_STAT || 'PTS' }}
       ODDS_MAX_EVENTS: ${{ vars.ODDS_MAX_EVENTS || '5' }}
-      ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.11"
           cache: pip
       - run: pip install -r requirements.txt
       - name: PyTorch CPU (para el Transformer)
         continue-on-error: true
-        run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+        run: pip install "torch==2.16.0" --index-url https://download.pytorch.org/whl/cpu
       - name: Ejecutar agentes
+        # La clave solo existe en este paso, no durante la instalación de dependencias.
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          SKIP_BACKTEST: ${{ inputs.skip_backtest }}
         run: |
           ARGS=""
-          if [ "${{ inputs.skip_backtest }}" = "true" ]; then ARGS="--skip-backtest"; fi
+          if [ "$SKIP_BACKTEST" = "true" ]; then ARGS="--skip-backtest"; fi
           # Si un agente obligatorio falla, igual se publica el estado con el error
           python -m agents.runner $ARGS || echo "::warning::La corrida terminó con errores; se publica el estado"
       - name: Resumen

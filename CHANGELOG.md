@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.7.1 — 2026-12-25
+Correcciones de la auditoría de accesibilidad y seguridad.
+- Contraste AA en encabezados de tabla, pies de tarjeta y etiquetas (gris #5d5d60, 5,9:1).
+- Fechas del calendario como grupo de botones (`aria-pressed`), sin roles de pestaña incompletos.
+- Selección de partido y desglose de props con `<button>` dentro de la fila; tablas desplazables accesibles con teclado.
+- La recarga automática solo redibuja con datos nuevos y conserva el foco; sin anuncios repetidos de la caja en vivo.
+- Leyenda visible de los votos, enlace «Saltar al contenido» y subtítulos como `h3`.
+- Cabeceras de seguridad en Vercel (CSP estricta, nosniff, X-Frame-Options, Referrer-Policy, Permissions-Policy, HSTS); el JS pasa a `app.js`.
+- `ODDS_API_KEY` solo en el paso que la usa; dependencias de Python con versión fija; acciones de GitHub fijadas por hash; `contents: read` en CI.
+
 ## 0.7.0 — 2026-11-30
 - Rediseño del panel con el sistema visual del CIIAA (Industry, acento #093ad8, Barlow / Barlow Condensed, marcos blueprint).
 - Sidebar con estado en vivo y navegación numerada; resumen con radar de props y conteo por veredicto; pipeline de 6 etapas.
