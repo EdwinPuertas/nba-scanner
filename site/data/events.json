@@ -1,282 +1,282 @@
 [
  {
-  "t": "2026-12-26T02:19:34+00:00",
+  "t": "2026-12-26T04:38:52+00:00",
   "agent": "runner",
   "level": "info",
   "msg": "inicio · fuente espn · stat PTS"
  },
  {
-  "t": "2026-12-26T02:19:37+00:00",
+  "t": "2026-12-26T04:38:55+00:00",
   "agent": "ingesta",
   "level": "info",
-  "msg": "espn: 3 partidos nuevos, 453 en caché"
+  "msg": "espn: 1 partidos nuevos, 456 en caché"
  },
  {
-  "t": "2026-12-26T02:19:37+00:00",
+  "t": "2026-12-26T04:38:55+00:00",
   "agent": "ingesta",
   "level": "info",
   "msg": "calendario: próximo partido de 30 equipos"
  },
  {
-  "t": "2026-12-26T02:19:37+00:00",
+  "t": "2026-12-26T04:38:55+00:00",
   "agent": "ingesta",
   "level": "info",
-  "msg": "10017 filas de 504 jugadores (espn)"
+  "msg": "10036 filas de 505 jugadores (espn)"
  },
  {
-  "t": "2026-12-26T02:19:37+00:00",
+  "t": "2026-12-26T04:38:55+00:00",
   "agent": "lesiones",
   "level": "warn",
   "msg": "sin reporte de lesiones (conector injuries_file vacío)"
  },
  {
-  "t": "2026-12-26T02:19:38+00:00",
+  "t": "2026-12-26T04:38:56+00:00",
   "agent": "features",
   "level": "info",
-  "msg": "10017 filas históricas, 504 próximos partidos"
+  "msg": "10036 filas históricas, 505 próximos partidos"
  },
  {
-  "t": "2026-12-26T02:19:38+00:00",
+  "t": "2026-12-26T04:38:56+00:00",
   "agent": "proyeccion",
   "level": "info",
-  "msg": "σ = 1.55 + 1.36·√μ"
+  "msg": "σ = 1.56 + 1.35·√μ"
  },
  {
-  "t": "2026-12-26T02:19:38+00:00",
+  "t": "2026-12-26T04:38:56+00:00",
   "agent": "mercado",
   "level": "warn",
   "msg": "sin líneas reales: uso línea proxy (prom. 10 + 0.5) — solo demostración"
  },
  {
-  "t": "2026-12-26T02:19:38+00:00",
+  "t": "2026-12-26T04:38:56+00:00",
   "agent": "reglas",
   "level": "info",
-  "msg": "jornada 2026-12-25: 4 equipos, 50 jugadores con ≥15 min"
+  "msg": "jornada 2026-12-25: 2 equipos, 24 jugadores con ≥15 min"
  },
  {
-  "t": "2026-12-26T02:19:38+00:00",
+  "t": "2026-12-26T04:38:56+00:00",
   "agent": "reglas",
   "level": "good",
-  "msg": "VALOR Jaden McDaniels PTS OVER 13.5 · score 71",
+  "msg": "VALOR Jamal Murray PTS OVER 25.5 · score 69",
   "verdict": "VALOR"
  },
  {
-  "t": "2026-12-26T02:19:38+00:00",
-  "agent": "reglas",
-  "level": "good",
-  "msg": "VALOR Isaiah Hartenstein PTS OVER 8.5 · score 69",
-  "verdict": "VALOR"
- },
- {
-  "t": "2026-12-26T02:19:38+00:00",
-  "agent": "reglas",
-  "level": "good",
-  "msg": "VALOR Jamal Murray PTS OVER 25.5 · score 68",
-  "verdict": "VALOR"
- },
- {
-  "t": "2026-12-26T02:19:38+00:00",
+  "t": "2026-12-26T04:38:56+00:00",
   "agent": "reglas",
   "level": "good",
   "msg": "VALOR Will Richard PTS OVER 4.5 · score 62",
   "verdict": "VALOR"
  },
  {
-  "t": "2026-12-26T02:19:38+00:00",
-  "agent": "reglas",
-  "level": "info",
-  "msg": "NEUTRO Bones Hyland PTS UNDER 18.5 · score 59",
-  "verdict": "NEUTRO"
- },
- {
-  "t": "2026-12-26T02:19:38+00:00",
+  "t": "2026-12-26T04:38:56+00:00",
   "agent": "reglas",
   "level": "info",
   "msg": "NEUTRO Gary Payton II PTS OVER 5.5 · score 59",
   "verdict": "NEUTRO"
  },
  {
-  "t": "2026-12-26T02:19:38+00:00",
+  "t": "2026-12-26T04:38:56+00:00",
   "agent": "reglas",
   "level": "info",
   "msg": "NEUTRO Nikola Jokic PTS OVER 21.5 · score 57",
   "verdict": "NEUTRO"
  },
  {
-  "t": "2026-12-26T02:19:38+00:00",
-  "agent": "reglas",
-  "level": "info",
-  "msg": "NEUTRO Jonathan Kuminga PTS UNDER 16.5 · score 57",
-  "verdict": "NEUTRO"
- },
- {
-  "t": "2026-12-26T02:19:38+00:00",
-  "agent": "reglas",
-  "level": "info",
-  "msg": "NEUTRO Jared McCain PTS UNDER 19.5 · score 56",
-  "verdict": "NEUTRO"
- },
- {
-  "t": "2026-12-26T02:19:38+00:00",
+  "t": "2026-12-26T04:38:56+00:00",
   "agent": "reglas",
   "level": "info",
   "msg": "NEUTRO Trevon Brazile PTS OVER 5.5 · score 56",
   "verdict": "NEUTRO"
  },
  {
-  "t": "2026-12-26T02:19:38+00:00",
-  "agent": "reglas",
-  "level": "info",
-  "msg": "NEUTRO Kenrich Williams PTS OVER 9.5 · score 53",
-  "verdict": "NEUTRO"
- },
- {
-  "t": "2026-12-26T02:19:38+00:00",
+  "t": "2026-12-26T04:38:56+00:00",
   "agent": "reglas",
   "level": "info",
   "msg": "NEUTRO Brandin Podziemski PTS OVER 19.5 · score 46",
   "verdict": "NEUTRO"
  },
  {
-  "t": "2026-12-26T02:19:39+00:00",
+  "t": "2026-12-26T04:38:56+00:00",
+  "agent": "reglas",
+  "level": "info",
+  "msg": "NEUTRO Kris Dunn PTS OVER 4.5 · score 46",
+  "verdict": "NEUTRO"
+ },
+ {
+  "t": "2026-12-26T04:38:56+00:00",
+  "agent": "reglas",
+  "level": "info",
+  "msg": "NEUTRO Spencer Jones PTS OVER 2.5 · score 46",
+  "verdict": "NEUTRO"
+ },
+ {
+  "t": "2026-12-26T04:38:56+00:00",
+  "agent": "reglas",
+  "level": "danger",
+  "msg": "EVITAR Al Horford PTS UNDER 4.5 · score 38",
+  "verdict": "EVITAR"
+ },
+ {
+  "t": "2026-12-26T04:38:56+00:00",
+  "agent": "reglas",
+  "level": "danger",
+  "msg": "EVITAR Stephen Curry PTS OVER 28.5 · score 37",
+  "verdict": "EVITAR"
+ },
+ {
+  "t": "2026-12-26T04:38:56+00:00",
+  "agent": "reglas",
+  "level": "danger",
+  "msg": "EVITAR Marvin Bagley III PTS OVER 6.5 · score 37",
+  "verdict": "EVITAR"
+ },
+ {
+  "t": "2026-12-26T04:38:56+00:00",
+  "agent": "reglas",
+  "level": "danger",
+  "msg": "EVITAR Brandon Williams PTS OVER 11.5 · score 36 · SIN_VENTAJA",
+  "verdict": "EVITAR"
+ },
+ {
+  "t": "2026-12-26T04:38:56+00:00",
   "agent": "historial",
   "level": "info",
   "msg": "3210 partidos, temporadas [2025, 2026, 2027], 16 días consultados en paralelo"
  },
  {
-  "t": "2026-12-26T02:19:39+00:00",
-  "agent": "evaluacion",
-  "level": "good",
-  "msg": "2026-12-25: el sistema acertó 2 de 3 (67%) · log-loss 0.581 · mercado 100%"
- },
- {
-  "t": "2026-12-26T02:19:39+00:00",
+  "t": "2026-12-26T04:38:56+00:00",
   "agent": "evaluacion",
   "level": "info",
-  "msg": "acumulado desde 2026-11-30: 62.5% en 160 partidos"
+  "msg": "2026-12-25: el sistema acertó 2 de 4 (50%) · log-loss 0.637 · mercado 75%"
  },
  {
-  "t": "2026-12-26T02:19:40+00:00",
+  "t": "2026-12-26T04:38:56+00:00",
+  "agent": "evaluacion",
+  "level": "info",
+  "msg": "acumulado desde 2026-11-30: 62.1% en 161 partidos"
+ },
+ {
+  "t": "2026-12-26T04:38:58+00:00",
   "agent": "cuotas",
   "level": "info",
-  "msg": "ESPN: 126 partidos consultados en paralelo, 3102 con cuota en caché · ESPN BET 1573, DraftKings 1457, Draft Kings 69, DraftKings - Live Odds 3"
+  "msg": "ESPN: 123 partidos consultados en paralelo, 3105 con cuota en caché · ESPN BET 1573, DraftKings 1460, Draft Kings 69, DraftKings - Live Odds 3"
  },
  {
-  "t": "2026-12-26T02:19:40+00:00",
+  "t": "2026-12-26T04:38:58+00:00",
   "agent": "cuotas",
   "level": "info",
-  "msg": "kalshi: 76 precios en vivo"
+  "msg": "kalshi: 74 precios en vivo"
  },
  {
-  "t": "2026-12-26T02:20:10+00:00",
+  "t": "2026-12-26T04:39:28+00:00",
   "agent": "modelos",
   "level": "info",
-  "msg": "bayes: log-loss 0.625 · acierto 65.0% · 1.15 s"
+  "msg": "bayes: log-loss 0.626 · acierto 64.9% · 1.71 s"
  },
  {
-  "t": "2026-12-26T02:20:10+00:00",
+  "t": "2026-12-26T04:39:28+00:00",
   "agent": "modelos",
   "level": "info",
-  "msg": "markov: log-loss 0.671 · acierto 59.2% · 0.0 s"
+  "msg": "markov: log-loss 0.671 · acierto 59.1% · 0.01 s"
  },
  {
-  "t": "2026-12-26T02:20:10+00:00",
+  "t": "2026-12-26T04:39:28+00:00",
   "agent": "modelos",
   "level": "info",
-  "msg": "arboles: log-loss 0.637 · acierto 64.6% · 1.52 s"
+  "msg": "arboles: log-loss 0.635 · acierto 64.7% · 1.92 s"
  },
  {
-  "t": "2026-12-26T02:20:10+00:00",
+  "t": "2026-12-26T04:39:28+00:00",
   "agent": "modelos",
   "level": "info",
-  "msg": "transformer: log-loss 0.720 · acierto 62.3% · 12.57 s"
+  "msg": "transformer: log-loss 0.700 · acierto 61.3% · 13.32 s"
  },
  {
-  "t": "2026-12-26T02:20:10+00:00",
+  "t": "2026-12-26T04:39:28+00:00",
   "agent": "modelos",
   "level": "info",
-  "msg": "mercado: log-loss 0.590 · acierto 67.0% · 0.0 s"
+  "msg": "mercado: log-loss 0.591 · acierto 66.8% · 0.0 s"
  },
  {
-  "t": "2026-12-26T02:20:10+00:00",
+  "t": "2026-12-26T04:39:28+00:00",
   "agent": "modelos",
   "level": "warn",
-  "msg": "ensamble: log-loss 0.596 · acierto 66.8% · Elo 0.631 · mercado 0.590 · cobertura de cuotas 100%"
+  "msg": "ensamble: log-loss 0.598 · acierto 66.2% · Elo 0.633 · mercado 0.591 · cobertura de cuotas 100%"
  },
  {
-  "t": "2026-12-26T02:20:10+00:00",
+  "t": "2026-12-26T04:39:28+00:00",
   "agent": "logica",
   "level": "info",
-  "msg": "OKC @ MIN: MIN 59% · votos 5-0 · FAVORITO"
+  "msg": "DEN @ GSW: DEN 61% · votos 0-5 · FAVORITO"
  },
  {
-  "t": "2026-12-26T02:20:10+00:00",
+  "t": "2026-12-26T04:39:28+00:00",
+  "agent": "logica",
+  "level": "good",
+  "msg": "POR @ WAS: POR 66% · votos 1-4 · FAVORITO"
+ },
+ {
+  "t": "2026-12-26T04:39:28+00:00",
   "agent": "logica",
   "level": "info",
-  "msg": "DEN @ GSW: DEN 60% · votos 0-5 · FAVORITO"
+  "msg": "CHA @ ATL: ATL 62% · votos 5-0 · FAVORITO"
  },
  {
-  "t": "2026-12-26T02:20:10+00:00",
+  "t": "2026-12-26T04:39:28+00:00",
   "agent": "logica",
   "level": "info",
-  "msg": "POR @ WAS: POR 64% · votos 1-4 · FAVORITO"
+  "msg": "IND @ UTA: IND 59% · votos 2-3 · FAVORITO"
  },
  {
-  "t": "2026-12-26T02:20:10+00:00",
-  "agent": "logica",
-  "level": "info",
-  "msg": "CHA @ ATL: ATL 59% · votos 4-1 · FAVORITO"
- },
- {
-  "t": "2026-12-26T02:20:10+00:00",
-  "agent": "logica",
-  "level": "info",
-  "msg": "IND @ UTA: IND 57% · votos 3-2"
- },
- {
-  "t": "2026-12-26T02:20:10+00:00",
+  "t": "2026-12-26T04:39:28+00:00",
   "agent": "logica",
   "level": "info",
   "msg": "NOP @ BKN: BKN 64% · votos 5-0 · FAVORITO"
  },
  {
-  "t": "2026-12-26T02:20:10+00:00",
+  "t": "2026-12-26T04:39:28+00:00",
   "agent": "logica",
   "level": "info",
   "msg": "TOR @ ORL: ORL 63% · votos 5-0 · FAVORITO"
  },
  {
-  "t": "2026-12-26T02:20:10+00:00",
+  "t": "2026-12-26T04:39:28+00:00",
   "agent": "logica",
   "level": "info",
-  "msg": "DET @ CHI: DET 52% · votos 3-2 · PAREJO"
+  "msg": "DET @ CHI: DET 55% · votos 2-3 · PAREJO"
  },
  {
-  "t": "2026-12-26T02:20:10+00:00",
+  "t": "2026-12-26T04:39:28+00:00",
   "agent": "logica",
   "level": "info",
-  "msg": "PHX @ DAL: DAL 65% · votos 5-0 · FAVORITO"
+  "msg": "PHX @ DAL: DAL 61% · votos 5-0 · FAVORITO"
  },
  {
-  "t": "2026-12-26T02:20:10+00:00",
+  "t": "2026-12-26T04:39:28+00:00",
+  "agent": "logica",
+  "level": "good",
+  "msg": "MEM @ LAC: MEM 71% · votos 0-5 · FAVORITO"
+ },
+ {
+  "t": "2026-12-26T04:39:28+00:00",
+  "agent": "logica",
+  "level": "good",
+  "msg": "OKC @ HOU: HOU 69% · votos 5-0 · FAVORITO CLARO"
+ },
+ {
+  "t": "2026-12-26T04:39:28+00:00",
   "agent": "logica",
   "level": "info",
-  "msg": "MEM @ LAC: MEM 63% · votos 0-5 · FAVORITO"
+  "msg": "20 predicciones previas guardadas para evaluarlas cuando terminen los partidos"
  },
  {
-  "t": "2026-12-26T02:20:10+00:00",
-  "agent": "logica",
-  "level": "info",
-  "msg": "21 predicciones previas guardadas para evaluarlas cuando terminen los partidos"
- },
- {
-  "t": "2026-12-26T02:20:11+00:00",
+  "t": "2026-12-26T04:39:29+00:00",
   "agent": "backtest",
   "level": "info",
-  "msg": "MAE 4.52 vs prom.10 4.52 · Brier 0.2492"
+  "msg": "MAE 4.52 vs prom.10 4.52 · Brier 0.2493"
  },
  {
-  "t": "2026-12-26T02:20:11+00:00",
+  "t": "2026-12-26T04:39:29+00:00",
   "agent": "runner",
   "level": "info",
   "msg": "fin"
