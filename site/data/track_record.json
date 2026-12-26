@@ -1,93 +1,113 @@
 {
  "day": "2026-12-25",
  "dia": {
-  "n": 4,
+  "n": 5,
   "sistema": {
-   "accuracy": 0.5,
-   "logloss": 0.6372615835083573,
-   "brier": 0.224224939625
+   "accuracy": 0.6,
+   "logloss": 0.6124817010902833,
+   "brier": 0.21162361378
   },
   "ensamble": {
-   "accuracy": 0.5,
-   "logloss": 0.6372615835083573,
-   "brier": 0.224224939625
+   "accuracy": 0.6,
+   "logloss": 0.6124817010902833,
+   "brier": 0.21162361378
   },
   "mercado": {
-   "n": 4,
-   "accuracy": 0.75,
-   "logloss": 0.6346814291347375
+   "n": 5,
+   "accuracy": 0.8,
+   "logloss": 0.6152988799838763
   },
   "sistema_en_partidos_con_cuota": {
-   "logloss": 0.6372615835083573
+   "logloss": 0.6124817010902833
   },
   "modelos": {
    "bayes": {
-    "accuracy": 0.5,
-    "n": 4
+    "accuracy": 0.6,
+    "n": 5
    },
    "markov": {
-    "accuracy": 0.5,
-    "n": 4
+    "accuracy": 0.6,
+    "n": 5
    },
    "arboles": {
-    "accuracy": 0.75,
-    "n": 4
+    "accuracy": 0.8,
+    "n": 5
    },
    "transformer": {
-    "accuracy": 0.75,
-    "n": 4
+    "accuracy": 0.8,
+    "n": 5
    },
    "mercado": {
-    "accuracy": 0.75,
-    "n": 4
+    "accuracy": 0.8,
+    "n": 5
    }
   }
  },
  "acumulado": {
-  "n": 161,
+  "n": 162,
   "sistema": {
-   "accuracy": 0.6211180124223602,
-   "logloss": 0.6400618066040619,
-   "brier": 0.22509342183540373
+   "accuracy": 0.6234567901234568,
+   "logloss": 0.6392797100905677,
+   "brier": 0.2246991310240741
   },
   "ensamble": {
-   "accuracy": 0.6211180124223602,
-   "logloss": 0.6414071344994374,
-   "brier": 0.2256233994751553
+   "accuracy": 0.6234567901234568,
+   "logloss": 0.6406167334927618,
+   "brier": 0.2252258371969136
   },
   "mercado": {
-   "n": 161,
-   "accuracy": 0.6335403726708074,
-   "logloss": 0.6426532981903691
+   "n": 162,
+   "accuracy": 0.6358024691358025,
+   "logloss": 0.6420058622964806
   },
   "sistema_en_partidos_con_cuota": {
-   "logloss": 0.6400618066040619
+   "logloss": 0.6392797100905677
   },
   "modelos": {
    "bayes": {
-    "accuracy": 0.6024844720496895,
-    "n": 161
+    "accuracy": 0.6049382716049383,
+    "n": 162
    },
    "markov": {
-    "accuracy": 0.4906832298136646,
-    "n": 161
+    "accuracy": 0.49382716049382713,
+    "n": 162
    },
    "arboles": {
-    "accuracy": 0.6273291925465838,
-    "n": 161
+    "accuracy": 0.6296296296296297,
+    "n": 162
    },
    "transformer": {
-    "accuracy": 0.5900621118012422,
-    "n": 161
+    "accuracy": 0.5925925925925926,
+    "n": 162
    },
    "mercado": {
-    "accuracy": 0.6335403726708074,
-    "n": 161
+    "accuracy": 0.6358024691358025,
+    "n": 162
    }
   }
  },
  "desde": "2026-11-30",
  "partidos": [
+  {
+   "game_id": "401909101",
+   "date": "2026-12-25",
+   "home": "GSW",
+   "away": "DEN",
+   "home_pts": 108,
+   "away_pts": 116,
+   "home_win": 0,
+   "p_home": 0.40152,
+   "p_home_models": 0.40152,
+   "market_p": 0.41595,
+   "has_market": true,
+   "models": {
+    "bayes": 0.37587,
+    "markov": 0.4305,
+    "arboles": 0.38715,
+    "transformer": 0.31699,
+    "mercado": 0.41595
+   }
+  },
   {
    "game_id": "401909100",
    "date": "2026-12-25",
@@ -1266,26 +1286,6 @@
     "arboles": 0.4534,
     "transformer": 0.67068,
     "mercado": 0.61454
-   }
-  },
-  {
-   "game_id": "401910131",
-   "date": "2026-12-17",
-   "home": "PHI",
-   "away": "DAL",
-   "home_pts": 111,
-   "away_pts": 108,
-   "home_win": 1,
-   "p_home": 0.6717,
-   "p_home_models": 0.6517,
-   "market_p": 0.71992,
-   "has_market": true,
-   "models": {
-    "bayes": 0.50493,
-    "markov": 0.33355,
-    "arboles": 0.74599,
-    "transformer": 0.59626,
-    "mercado": 0.71992
    }
   }
  ]
