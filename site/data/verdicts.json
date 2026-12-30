@@ -4,10 +4,10 @@
   "stat": "PTS",
   "line": 28.5,
   "side": "OVER",
-  "p_model": 0.6334,
+  "p_model": 0.6351,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 10.96,
+  "edge_pp": 11.13,
   "market_margin": 0.0476,
   "score": 95,
   "verdict": "FUERTE",
@@ -17,7 +17,7 @@
     "check": "ventaja",
     "points": 40.0,
     "max": 40.0,
-    "detail": "modelo 63.3% vs equilibrio 52.4% (+11.0 pp)"
+    "detail": "modelo 63.5% vs equilibrio 52.4% (+11.1 pp)"
    },
    {
     "check": "estabilidad",
@@ -49,8 +49,67 @@
   "team": "OKC",
   "opp": "MIL",
   "projection": {
-   "mean": 31.63,
-   "sd": 9.18
+   "mean": 31.64,
+   "sd": 9.09
+  },
+  "line_source": "proxy",
+  "odds": {
+   "over": -110,
+   "under": -110
+  }
+ },
+ {
+  "player": "Jared McCain",
+  "stat": "PTS",
+  "line": 21.5,
+  "side": "OVER",
+  "p_model": 0.5961,
+  "p_market_novig": 0.5,
+  "p_breakeven": 0.5238,
+  "edge_pp": 7.23,
+  "market_margin": 0.0476,
+  "score": 90,
+  "verdict": "FUERTE",
+  "flags": [],
+  "checks": [
+   {
+    "check": "ventaja",
+    "points": 36.1,
+    "max": 40.0,
+    "detail": "modelo 59.6% vs equilibrio 52.4% (+7.2 pp)"
+   },
+   {
+    "check": "estabilidad",
+    "points": 17.8,
+    "max": 20.0,
+    "detail": "CV últimos 10 = 0.24"
+   },
+   {
+    "check": "minutos",
+    "points": 15.0,
+    "max": 15.0,
+    "detail": "desv. minutos últimos 10 = 1.9"
+   },
+   {
+    "check": "rival",
+    "points": 14.9,
+    "max": 15.0,
+    "detail": "factor rival = 1.08"
+   },
+   {
+    "check": "contexto",
+    "points": 6.0,
+    "max": 10.0,
+    "detail": "descanso 2 d, local"
+   }
+  ],
+  "kelly_quarter_pct": 3.79,
+  "version": "0.2.0",
+  "team": "OKC",
+  "opp": "MIL",
+  "projection": {
+   "mean": 23.46,
+   "sd": 8.06
   },
   "line_source": "proxy",
   "odds": {
@@ -63,10 +122,10 @@
   "stat": "PTS",
   "line": 17.5,
   "side": "UNDER",
-  "p_model": 0.6087,
+  "p_model": 0.6093,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 8.49,
+  "edge_pp": 8.55,
   "market_margin": 0.0476,
   "score": 90,
   "verdict": "FUERTE",
@@ -76,7 +135,7 @@
     "check": "ventaja",
     "points": 40.0,
     "max": 40.0,
-    "detail": "modelo 60.9% vs equilibrio 52.4% (+8.5 pp)"
+    "detail": "modelo 60.9% vs equilibrio 52.4% (+8.6 pp)"
    },
    {
     "check": "estabilidad",
@@ -103,13 +162,13 @@
     "detail": "descanso 2 d, local"
    }
   ],
-  "kelly_quarter_pct": 4.46,
+  "kelly_quarter_pct": 4.49,
   "version": "0.2.0",
   "team": "MEM",
   "opp": "SAS",
   "projection": {
    "mean": 15.59,
-   "sd": 6.92
+   "sd": 6.88
   },
   "line_source": "proxy",
   "odds": {
@@ -122,10 +181,10 @@
   "stat": "PTS",
   "line": 33.5,
   "side": "UNDER",
-  "p_model": 0.6443,
+  "p_model": 0.6451,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 12.05,
+  "edge_pp": 12.13,
   "market_margin": 0.0476,
   "score": 89,
   "verdict": "FUERTE",
@@ -135,7 +194,7 @@
     "check": "ventaja",
     "points": 40.0,
     "max": 40.0,
-    "detail": "modelo 64.4% vs equilibrio 52.4% (+12.0 pp)"
+    "detail": "modelo 64.5% vs equilibrio 52.4% (+12.1 pp)"
    },
    {
     "check": "estabilidad",
@@ -167,67 +226,8 @@
   "team": "SAS",
   "opp": "MEM",
   "projection": {
-   "mean": 30.17,
-   "sd": 9.0
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Jared McCain",
-  "stat": "PTS",
-  "line": 21.5,
-  "side": "OVER",
-  "p_model": 0.5953,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 7.14,
-  "market_margin": 0.0476,
-  "score": 89,
-  "verdict": "FUERTE",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 35.7,
-    "max": 40.0,
-    "detail": "modelo 59.5% vs equilibrio 52.4% (+7.1 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 17.8,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.24"
-   },
-   {
-    "check": "minutos",
-    "points": 15.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 1.9"
-   },
-   {
-    "check": "rival",
-    "points": 14.9,
-    "max": 15.0,
-    "detail": "factor rival = 1.08"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 3.75,
-  "version": "0.2.0",
-  "team": "OKC",
-  "opp": "MIL",
-  "projection": {
-   "mean": 23.46,
-   "sd": 8.13
+   "mean": 30.18,
+   "sd": 8.92
   },
   "line_source": "proxy",
   "odds": {
@@ -240,10 +240,10 @@
   "stat": "PTS",
   "line": 17.5,
   "side": "UNDER",
-  "p_model": 0.6716,
+  "p_model": 0.672,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 14.78,
+  "edge_pp": 14.82,
   "market_margin": 0.0476,
   "score": 89,
   "verdict": "FUERTE",
@@ -285,8 +285,8 @@
   "team": "MEM",
   "opp": "SAS",
   "projection": {
-   "mean": 14.51,
-   "sd": 6.73
+   "mean": 14.52,
+   "sd": 6.69
   },
   "line_source": "proxy",
   "odds": {
@@ -299,10 +299,10 @@
   "stat": "PTS",
   "line": 23.5,
   "side": "OVER",
-  "p_model": 0.623,
+  "p_model": 0.6244,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 9.92,
+  "edge_pp": 10.06,
   "market_margin": 0.0476,
   "score": 83,
   "verdict": "FUERTE",
@@ -312,7 +312,7 @@
     "check": "ventaja",
     "points": 40.0,
     "max": 40.0,
-    "detail": "modelo 62.3% vs equilibrio 52.4% (+9.9 pp)"
+    "detail": "modelo 62.4% vs equilibrio 52.4% (+10.1 pp)"
    },
    {
     "check": "estabilidad",
@@ -344,8 +344,8 @@
   "team": "PHI",
   "opp": "SAC",
   "projection": {
-   "mean": 26.16,
-   "sd": 8.49
+   "mean": 26.17,
+   "sd": 8.42
   },
   "line_source": "proxy",
   "odds": {
@@ -358,10 +358,10 @@
   "stat": "PTS",
   "line": 28.5,
   "side": "UNDER",
-  "p_model": 0.6005,
+  "p_model": 0.601,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 7.67,
+  "edge_pp": 7.72,
   "market_margin": 0.0476,
   "score": 82,
   "verdict": "FUERTE",
@@ -369,7 +369,7 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 38.4,
+    "points": 38.6,
     "max": 40.0,
     "detail": "modelo 60.1% vs equilibrio 52.4% (+7.7 pp)"
    },
@@ -398,13 +398,13 @@
     "detail": "descanso 2 d, local"
    }
   ],
-  "kelly_quarter_pct": 4.03,
+  "kelly_quarter_pct": 4.05,
   "version": "0.2.0",
   "team": "LAL",
   "opp": "HOU",
   "projection": {
-   "mean": 26.33,
-   "sd": 8.52
+   "mean": 26.34,
+   "sd": 8.44
   },
   "line_source": "proxy",
   "odds": {
@@ -417,10 +417,10 @@
   "stat": "PTS",
   "line": 13.5,
   "side": "UNDER",
-  "p_model": 0.6049,
+  "p_model": 0.6048,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 8.11,
+  "edge_pp": 8.1,
   "market_margin": 0.0476,
   "score": 82,
   "verdict": "FUERTE",
@@ -457,13 +457,13 @@
     "detail": "descanso 2 d, visitante"
    }
   ],
-  "kelly_quarter_pct": 4.26,
+  "kelly_quarter_pct": 4.25,
   "version": "0.2.0",
   "team": "SAS",
   "opp": "MEM",
   "projection": {
-   "mean": 11.84,
-   "sd": 6.24
+   "mean": 11.85,
+   "sd": 6.21
   },
   "line_source": "proxy",
   "odds": {
@@ -476,10 +476,10 @@
   "stat": "PTS",
   "line": 14.5,
   "side": "UNDER",
-  "p_model": 0.6278,
+  "p_model": 0.6284,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 10.4,
+  "edge_pp": 10.46,
   "market_margin": 0.0476,
   "score": 81,
   "verdict": "FUERTE",
@@ -489,7 +489,7 @@
     "check": "ventaja",
     "points": 40.0,
     "max": 40.0,
-    "detail": "modelo 62.8% vs equilibrio 52.4% (+10.4 pp)"
+    "detail": "modelo 62.8% vs equilibrio 52.4% (+10.5 pp)"
    },
    {
     "check": "estabilidad",
@@ -522,66 +522,7 @@
   "opp": "SAS",
   "projection": {
    "mean": 12.43,
-   "sd": 6.35
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Coby White",
-  "stat": "PTS",
-  "line": 21.5,
-  "side": "UNDER",
-  "p_model": 0.6633,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 13.95,
-  "market_margin": 0.0476,
-  "score": 77,
-  "verdict": "FUERTE",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 40.0,
-    "max": 40.0,
-    "detail": "modelo 66.3% vs equilibrio 52.4% (+13.9 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 13.3,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.33"
-   },
-   {
-    "check": "minutos",
-    "points": 4.9,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 6.4"
-   },
-   {
-    "check": "rival",
-    "points": 14.4,
-    "max": 15.0,
-    "detail": "factor rival = 0.93"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 5.0,
-  "version": "0.2.0",
-  "team": "CHA",
-  "opp": "ORL",
-  "projection": {
-   "mean": 18.39,
-   "sd": 7.38
+   "sd": 6.32
   },
   "line_source": "proxy",
   "odds": {
@@ -594,10 +535,10 @@
   "stat": "PTS",
   "line": 8.5,
   "side": "OVER",
-  "p_model": 0.6619,
+  "p_model": 0.6627,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 13.81,
+  "edge_pp": 13.89,
   "market_margin": 0.0476,
   "score": 77,
   "verdict": "FUERTE",
@@ -607,7 +548,7 @@
     "check": "ventaja",
     "points": 40.0,
     "max": 40.0,
-    "detail": "modelo 66.2% vs equilibrio 52.4% (+13.8 pp)"
+    "detail": "modelo 66.3% vs equilibrio 52.4% (+13.9 pp)"
    },
    {
     "check": "estabilidad",
@@ -640,66 +581,7 @@
   "opp": "MIL",
   "projection": {
    "mean": 11.04,
-   "sd": 6.08
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Pascal Siakam",
-  "stat": "PTS",
-  "line": 20.5,
-  "side": "OVER",
-  "p_model": 0.5795,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 5.56,
-  "market_margin": 0.0476,
-  "score": 74,
-  "verdict": "VALOR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 27.8,
-    "max": 40.0,
-    "detail": "modelo 57.9% vs equilibrio 52.4% (+5.6 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 20.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.15"
-   },
-   {
-    "check": "minutos",
-    "points": 8.8,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 5.1"
-   },
-   {
-    "check": "rival",
-    "points": 11.9,
-    "max": 15.0,
-    "detail": "factor rival = 1.05"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 2.92,
-  "version": "0.2.0",
-  "team": "IND",
-  "opp": "LAC",
-  "projection": {
-   "mean": 22.09,
-   "sd": 7.93
+   "sd": 6.05
   },
   "line_source": "proxy",
   "odds": {
@@ -712,10 +594,10 @@
   "stat": "PTS",
   "line": 18.5,
   "side": "UNDER",
-  "p_model": 0.5858,
+  "p_model": 0.5864,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 6.2,
+  "edge_pp": 6.26,
   "market_margin": 0.0476,
   "score": 74,
   "verdict": "VALOR",
@@ -723,9 +605,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 31.0,
+    "points": 31.3,
     "max": 40.0,
-    "detail": "modelo 58.6% vs equilibrio 52.4% (+6.2 pp)"
+    "detail": "modelo 58.6% vs equilibrio 52.4% (+6.3 pp)"
    },
    {
     "check": "estabilidad",
@@ -741,7 +623,7 @@
    },
    {
     "check": "rival",
-    "points": 7.4,
+    "points": 7.3,
     "max": 15.0,
     "detail": "factor rival = 1.00"
    },
@@ -752,13 +634,13 @@
     "detail": "descanso 2 d, visitante"
    }
   ],
-  "kelly_quarter_pct": 3.26,
+  "kelly_quarter_pct": 3.29,
   "version": "0.2.0",
   "team": "BKN",
   "opp": "POR",
   "projection": {
    "mean": 16.95,
-   "sd": 7.15
+   "sd": 7.1
   },
   "line_source": "proxy",
   "odds": {
@@ -830,10 +712,10 @@
   "stat": "PTS",
   "line": 14.5,
   "side": "UNDER",
-  "p_model": 0.6076,
+  "p_model": 0.6075,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 8.38,
+  "edge_pp": 8.37,
   "market_margin": 0.0476,
   "score": 72,
   "verdict": "VALOR",
@@ -843,7 +725,7 @@
     "check": "ventaja",
     "points": 40.0,
     "max": 40.0,
-    "detail": "modelo 60.8% vs equilibrio 52.4% (+8.4 pp)"
+    "detail": "modelo 60.7% vs equilibrio 52.4% (+8.4 pp)"
    },
    {
     "check": "estabilidad",
@@ -870,72 +752,13 @@
     "detail": "descanso 2 d, visitante"
    }
   ],
-  "kelly_quarter_pct": 4.4,
+  "kelly_quarter_pct": 4.39,
   "version": "0.2.0",
   "team": "MIL",
   "opp": "OKC",
   "projection": {
-   "mean": 12.75,
-   "sd": 6.41
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Obi Toppin",
-  "stat": "PTS",
-  "line": 12.5,
-  "side": "OVER",
-  "p_model": 0.582,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 5.82,
-  "market_margin": 0.0476,
-  "score": 71,
-  "verdict": "VALOR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 29.1,
-    "max": 40.0,
-    "detail": "modelo 58.2% vs equilibrio 52.4% (+5.8 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 9.1,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.42"
-   },
-   {
-    "check": "minutos",
-    "points": 15.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 2.8"
-   },
-   {
-    "check": "rival",
-    "points": 11.9,
-    "max": 15.0,
-    "detail": "factor rival = 1.05"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 3.05,
-  "version": "0.2.0",
-  "team": "IND",
-  "opp": "LAC",
-  "projection": {
-   "mean": 13.87,
-   "sd": 6.62
+   "mean": 12.76,
+   "sd": 6.38
   },
   "line_source": "proxy",
   "odds": {
@@ -948,20 +771,20 @@
   "stat": "PTS",
   "line": 14.5,
   "side": "OVER",
-  "p_model": 0.5692,
+  "p_model": 0.5702,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 4.54,
+  "edge_pp": 4.64,
   "market_margin": 0.0476,
-  "score": 70,
+  "score": 71,
   "verdict": "VALOR",
   "flags": [],
   "checks": [
    {
     "check": "ventaja",
-    "points": 22.7,
+    "points": 23.2,
     "max": 40.0,
-    "detail": "modelo 56.9% vs equilibrio 52.4% (+4.5 pp)"
+    "detail": "modelo 57.0% vs equilibrio 52.4% (+4.6 pp)"
    },
    {
     "check": "estabilidad",
@@ -988,13 +811,13 @@
     "detail": "descanso 2 d, local"
    }
   ],
-  "kelly_quarter_pct": 2.38,
+  "kelly_quarter_pct": 2.43,
   "version": "0.2.0",
   "team": "OKC",
   "opp": "MIL",
   "projection": {
-   "mean": 15.71,
-   "sd": 6.94
+   "mean": 15.72,
+   "sd": 6.9
   },
   "line_source": "proxy",
   "odds": {
@@ -1007,10 +830,10 @@
   "stat": "PTS",
   "line": 9.5,
   "side": "UNDER",
-  "p_model": 0.583,
+  "p_model": 0.5831,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 5.92,
+  "edge_pp": 5.93,
   "market_margin": 0.0476,
   "score": 70,
   "verdict": "VALOR",
@@ -1053,7 +876,7 @@
   "opp": "SAS",
   "projection": {
    "mean": 8.35,
-   "sd": 5.49
+   "sd": 5.48
   },
   "line_source": "proxy",
   "odds": {
@@ -1066,10 +889,10 @@
   "stat": "PTS",
   "line": 23.5,
   "side": "UNDER",
-  "p_model": 0.5924,
+  "p_model": 0.5931,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 6.86,
+  "edge_pp": 6.93,
   "market_margin": 0.0476,
   "score": 69,
   "verdict": "VALOR",
@@ -1077,9 +900,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 34.3,
+    "points": 34.7,
     "max": 40.0,
-    "detail": "modelo 59.2% vs equilibrio 52.4% (+6.9 pp)"
+    "detail": "modelo 59.3% vs equilibrio 52.4% (+6.9 pp)"
    },
    {
     "check": "estabilidad",
@@ -1095,7 +918,7 @@
    },
    {
     "check": "rival",
-    "points": 7.4,
+    "points": 7.3,
     "max": 15.0,
     "detail": "factor rival = 1.00"
    },
@@ -1106,72 +929,13 @@
     "detail": "descanso 2 d, visitante"
    }
   ],
-  "kelly_quarter_pct": 3.6,
+  "kelly_quarter_pct": 3.64,
   "version": "0.2.0",
   "team": "BKN",
   "opp": "POR",
   "projection": {
    "mean": 21.66,
-   "sd": 7.87
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Moussa Diabate",
-  "stat": "PTS",
-  "line": 9.5,
-  "side": "UNDER",
-  "p_model": 0.6024,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 7.86,
-  "market_margin": 0.0476,
-  "score": 69,
-  "verdict": "VALOR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 39.3,
-    "max": 40.0,
-    "detail": "modelo 60.2% vs equilibrio 52.4% (+7.9 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 5.8,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.48"
-   },
-   {
-    "check": "minutos",
-    "points": 5.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 6.3"
-   },
-   {
-    "check": "rival",
-    "points": 14.4,
-    "max": 15.0,
-    "detail": "factor rival = 0.93"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 4.13,
-  "version": "0.2.0",
-  "team": "CHA",
-  "opp": "ORL",
-  "projection": {
-   "mean": 8.09,
-   "sd": 5.43
+   "sd": 7.81
   },
   "line_source": "proxy",
   "odds": {
@@ -1184,20 +948,20 @@
   "stat": "PTS",
   "line": 5.5,
   "side": "UNDER",
-  "p_model": 0.5803,
+  "p_model": 0.5793,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 5.65,
+  "edge_pp": 5.55,
   "market_margin": 0.0476,
-  "score": 69,
+  "score": 68,
   "verdict": "VALOR",
   "flags": [],
   "checks": [
    {
     "check": "ventaja",
-    "points": 28.2,
+    "points": 27.7,
     "max": 40.0,
-    "detail": "modelo 58.0% vs equilibrio 52.4% (+5.6 pp)"
+    "detail": "modelo 57.9% vs equilibrio 52.4% (+5.5 pp)"
    },
    {
     "check": "estabilidad",
@@ -1224,13 +988,13 @@
     "detail": "descanso 2 d, local"
    }
   ],
-  "kelly_quarter_pct": 2.97,
+  "kelly_quarter_pct": 2.91,
   "version": "0.2.0",
   "team": "MEM",
   "opp": "SAS",
   "projection": {
-   "mean": 4.59,
-   "sd": 4.49
+   "mean": 4.6,
+   "sd": 4.5
   },
   "line_source": "proxy",
   "odds": {
@@ -1239,191 +1003,14 @@
   }
  },
  {
-  "player": "Kevin Porter Jr.",
+  "player": "Tyler Herro",
   "stat": "PTS",
-  "line": 13.5,
+  "line": 18.5,
   "side": "UNDER",
-  "p_model": 0.6075,
+  "p_model": 0.5694,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 8.37,
-  "market_margin": 0.0476,
-  "score": 68,
-  "verdict": "VALOR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 40.0,
-    "max": 40.0,
-    "detail": "modelo 60.8% vs equilibrio 52.4% (+8.4 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 1.2,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.58"
-   },
-   {
-    "check": "minutos",
-    "points": 7.5,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 5.5"
-   },
-   {
-    "check": "rival",
-    "points": 13.1,
-    "max": 15.0,
-    "detail": "factor rival = 0.94"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 4.4,
-  "version": "0.2.0",
-  "team": "ORL",
-  "opp": "CHA",
-  "projection": {
-   "mean": 11.8,
-   "sd": 6.23
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Andrew Nembhard",
-  "stat": "PTS",
-  "line": 8.5,
-  "side": "OVER",
-  "p_model": 0.6418,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 11.8,
-  "market_margin": 0.0476,
-  "score": 68,
-  "verdict": "VALOR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 40.0,
-    "max": 40.0,
-    "detail": "modelo 64.2% vs equilibrio 52.4% (+11.8 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.63"
-   },
-   {
-    "check": "minutos",
-    "points": 10.1,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 4.6"
-   },
-   {
-    "check": "rival",
-    "points": 11.9,
-    "max": 15.0,
-    "detail": "factor rival = 1.05"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 5.0,
-  "version": "0.2.0",
-  "team": "IND",
-  "opp": "LAC",
-  "projection": {
-   "mean": 10.68,
-   "sd": 6.0
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Franz Wagner",
-  "stat": "PTS",
-  "line": 25.5,
-  "side": "UNDER",
-  "p_model": 0.5765,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 5.27,
-  "market_margin": 0.0476,
-  "score": 67,
-  "verdict": "VALOR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 26.3,
-    "max": 40.0,
-    "detail": "modelo 57.6% vs equilibrio 52.4% (+5.3 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 16.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.28"
-   },
-   {
-    "check": "minutos",
-    "points": 5.5,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 6.2"
-   },
-   {
-    "check": "rival",
-    "points": 13.1,
-    "max": 15.0,
-    "detail": "factor rival = 0.94"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 2.77,
-  "version": "0.2.0",
-  "team": "ORL",
-  "opp": "CHA",
-  "projection": {
-   "mean": 23.92,
-   "sd": 8.19
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Christian Anderson",
-  "stat": "PTS",
-  "line": 7.5,
-  "side": "UNDER",
-  "p_model": 0.622,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 9.82,
+  "edge_pp": 4.56,
   "market_margin": 0.0476,
   "score": 66,
   "verdict": "VALOR",
@@ -1431,42 +1018,101 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 40.0,
+    "points": 22.8,
     "max": 40.0,
-    "detail": "modelo 62.2% vs equilibrio 52.4% (+9.8 pp)"
+    "detail": "modelo 56.9% vs equilibrio 52.4% (+4.6 pp)"
    },
    {
     "check": "estabilidad",
-    "points": 0.0,
+    "points": 14.5,
     "max": 20.0,
-    "detail": "CV últimos 10 = 0.65"
+    "detail": "CV últimos 10 = 0.31"
    },
    {
     "check": "minutos",
-    "points": 7.1,
+    "points": 12.8,
     "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 5.6"
+    "detail": "desv. minutos últimos 10 = 3.7"
    },
    {
     "check": "rival",
-    "points": 14.4,
+    "points": 9.7,
     "max": 15.0,
-    "detail": "factor rival = 0.93"
+    "detail": "factor rival = 0.98"
    },
    {
     "check": "contexto",
-    "points": 4.0,
+    "points": 6.0,
     "max": 10.0,
-    "detail": "descanso 2 d, local"
+    "detail": "descanso 2 d, visitante"
    }
   ],
-  "kelly_quarter_pct": 5.0,
+  "kelly_quarter_pct": 2.39,
   "version": "0.2.0",
-  "team": "CHA",
-  "opp": "ORL",
+  "team": "MIL",
+  "opp": "OKC",
   "projection": {
-   "mean": 5.98,
-   "sd": 4.89
+   "mean": 17.25,
+   "sd": 7.15
+  },
+  "line_source": "proxy",
+  "odds": {
+   "over": -110,
+   "under": -110
+  }
+ },
+ {
+  "player": "P.J. Washington",
+  "stat": "PTS",
+  "line": 13.5,
+  "side": "OVER",
+  "p_model": 0.5898,
+  "p_market_novig": 0.5,
+  "p_breakeven": 0.5238,
+  "edge_pp": 6.6,
+  "market_margin": 0.0476,
+  "score": 66,
+  "verdict": "VALOR",
+  "flags": [],
+  "checks": [
+   {
+    "check": "ventaja",
+    "points": 33.0,
+    "max": 40.0,
+    "detail": "modelo 59.0% vs equilibrio 52.4% (+6.6 pp)"
+   },
+   {
+    "check": "estabilidad",
+    "points": 12.8,
+    "max": 20.0,
+    "detail": "CV últimos 10 = 0.34"
+   },
+   {
+    "check": "minutos",
+    "points": 2.4,
+    "max": 15.0,
+    "detail": "desv. minutos últimos 10 = 7.2"
+   },
+   {
+    "check": "rival",
+    "points": 10.3,
+    "max": 15.0,
+    "detail": "factor rival = 1.03"
+   },
+   {
+    "check": "contexto",
+    "points": 7.0,
+    "max": 10.0,
+    "detail": "descanso 3 d, local"
+   }
+  ],
+  "kelly_quarter_pct": 3.47,
+  "version": "0.2.0",
+  "team": "DAL",
+  "opp": "MIA",
+  "projection": {
+   "mean": 15.04,
+   "sd": 6.78
   },
   "line_source": "proxy",
   "odds": {
@@ -1524,8 +1170,8 @@
   "team": "POR",
   "opp": "BKN",
   "projection": {
-   "mean": 18.17,
-   "sd": 7.35
+   "mean": 18.18,
+   "sd": 7.29
   },
   "line_source": "proxy",
   "odds": {
@@ -1534,132 +1180,14 @@
   }
  },
  {
-  "player": "Tyler Herro",
+  "player": "Zach LaVine",
   "stat": "PTS",
-  "line": 18.5,
-  "side": "UNDER",
-  "p_model": 0.5689,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 4.51,
-  "market_margin": 0.0476,
-  "score": 65,
-  "verdict": "VALOR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 22.6,
-    "max": 40.0,
-    "detail": "modelo 56.9% vs equilibrio 52.4% (+4.5 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 14.5,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.31"
-   },
-   {
-    "check": "minutos",
-    "points": 12.8,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 3.7"
-   },
-   {
-    "check": "rival",
-    "points": 9.7,
-    "max": 15.0,
-    "detail": "factor rival = 0.98"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 2.37,
-  "version": "0.2.0",
-  "team": "MIL",
-  "opp": "OKC",
-  "projection": {
-   "mean": 17.25,
-   "sd": 7.2
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "P.J. Washington",
-  "stat": "PTS",
-  "line": 13.5,
+  "line": 17.5,
   "side": "OVER",
-  "p_model": 0.5892,
+  "p_model": 0.579,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 6.54,
-  "market_margin": 0.0476,
-  "score": 65,
-  "verdict": "VALOR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 32.7,
-    "max": 40.0,
-    "detail": "modelo 58.9% vs equilibrio 52.4% (+6.5 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 12.8,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.34"
-   },
-   {
-    "check": "minutos",
-    "points": 2.4,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 7.2"
-   },
-   {
-    "check": "rival",
-    "points": 10.3,
-    "max": 15.0,
-    "detail": "factor rival = 1.03"
-   },
-   {
-    "check": "contexto",
-    "points": 7.0,
-    "max": 10.0,
-    "detail": "descanso 3 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 3.43,
-  "version": "0.2.0",
-  "team": "DAL",
-  "opp": "MIA",
-  "projection": {
-   "mean": 15.04,
-   "sd": 6.83
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Caleb Wilson",
-  "stat": "PTS",
-  "line": 18.5,
-  "side": "UNDER",
-  "p_model": 0.6306,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 10.67,
+  "edge_pp": 5.52,
   "market_margin": 0.0476,
   "score": 64,
   "verdict": "VALOR",
@@ -1667,42 +1195,42 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 40.0,
+    "points": 27.6,
     "max": 40.0,
-    "detail": "modelo 63.1% vs equilibrio 52.4% (+10.7 pp)"
+    "detail": "modelo 57.9% vs equilibrio 52.4% (+5.5 pp)"
    },
    {
     "check": "estabilidad",
-    "points": 9.5,
+    "points": 15.1,
     "max": 20.0,
-    "detail": "CV últimos 10 = 0.41"
+    "detail": "CV últimos 10 = 0.30"
    },
    {
     "check": "minutos",
-    "points": 1.3,
+    "points": 6.9,
     "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 7.6"
+    "detail": "desv. minutos últimos 10 = 5.7"
    },
    {
     "check": "rival",
     "points": 8.1,
     "max": 15.0,
-    "detail": "factor rival = 0.99"
+    "detail": "factor rival = 1.01"
    },
    {
     "check": "contexto",
-    "points": 5.0,
+    "points": 6.0,
     "max": 10.0,
-    "detail": "descanso 3 d, visitante"
+    "detail": "descanso 2 d, local"
    }
   ],
-  "kelly_quarter_pct": 5.0,
+  "kelly_quarter_pct": 2.9,
   "version": "0.2.0",
-  "team": "CHI",
-  "opp": "ATL",
+  "team": "SAC",
+  "opp": "PHI",
   "projection": {
-   "mean": 16.16,
-   "sd": 7.02
+   "mean": 18.98,
+   "sd": 7.42
   },
   "line_source": "proxy",
   "odds": {
@@ -1715,10 +1243,10 @@
   "stat": "PTS",
   "line": 14.5,
   "side": "UNDER",
-  "p_model": 0.5824,
+  "p_model": 0.5823,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 5.86,
+  "edge_pp": 5.85,
   "market_margin": 0.0476,
   "score": 64,
   "verdict": "VALOR",
@@ -1726,9 +1254,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 29.3,
+    "points": 29.2,
     "max": 40.0,
-    "detail": "modelo 58.2% vs equilibrio 52.4% (+5.9 pp)"
+    "detail": "modelo 58.2% vs equilibrio 52.4% (+5.8 pp)"
    },
    {
     "check": "estabilidad",
@@ -1755,72 +1283,13 @@
     "detail": "descanso 2 d, visitante"
    }
   ],
-  "kelly_quarter_pct": 3.08,
+  "kelly_quarter_pct": 3.07,
   "version": "0.2.0",
   "team": "MIL",
   "opp": "OKC",
   "projection": {
-   "mean": 13.15,
-   "sd": 6.49
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Keaton Wagler",
-  "stat": "PTS",
-  "line": 13.5,
-  "side": "UNDER",
-  "p_model": 0.601,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 7.72,
-  "market_margin": 0.0476,
-  "score": 64,
-  "verdict": "VALOR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 38.6,
-    "max": 40.0,
-    "detail": "modelo 60.1% vs equilibrio 52.4% (+7.7 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 1.8,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.56"
-   },
-   {
-    "check": "minutos",
-    "points": 6.9,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 5.7"
-   },
-   {
-    "check": "rival",
-    "points": 10.2,
-    "max": 15.0,
-    "detail": "factor rival = 0.97"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 4.05,
-  "version": "0.2.0",
-  "team": "LAC",
-  "opp": "IND",
-  "projection": {
-   "mean": 11.9,
-   "sd": 6.25
+   "mean": 13.16,
+   "sd": 6.45
   },
   "line_source": "proxy",
   "odds": {
@@ -1833,10 +1302,10 @@
   "stat": "PTS",
   "line": 9.5,
   "side": "UNDER",
-  "p_model": 0.6696,
+  "p_model": 0.6699,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 14.58,
+  "edge_pp": 14.61,
   "market_margin": 0.0476,
   "score": 64,
   "verdict": "VALOR",
@@ -1879,66 +1348,7 @@
   "opp": "DAL",
   "projection": {
    "mean": 7.21,
-   "sd": 5.22
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Zach LaVine",
-  "stat": "PTS",
-  "line": 17.5,
-  "side": "OVER",
-  "p_model": 0.578,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 5.42,
-  "market_margin": 0.0476,
-  "score": 63,
-  "verdict": "VALOR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 27.1,
-    "max": 40.0,
-    "detail": "modelo 57.8% vs equilibrio 52.4% (+5.4 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 15.1,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.30"
-   },
-   {
-    "check": "minutos",
-    "points": 6.9,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 5.7"
-   },
-   {
-    "check": "rival",
-    "points": 8.1,
-    "max": 15.0,
-    "detail": "factor rival = 1.01"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 2.85,
-  "version": "0.2.0",
-  "team": "SAC",
-  "opp": "PHI",
-  "projection": {
-   "mean": 18.97,
-   "sd": 7.47
+   "sd": 5.21
   },
   "line_source": "proxy",
   "odds": {
@@ -1951,10 +1361,10 @@
   "stat": "PTS",
   "line": 14.5,
   "side": "UNDER",
-  "p_model": 0.5749,
+  "p_model": 0.5754,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 5.11,
+  "edge_pp": 5.16,
   "market_margin": 0.0476,
   "score": 62,
   "verdict": "VALOR",
@@ -1962,9 +1372,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 25.6,
+    "points": 25.8,
     "max": 40.0,
-    "detail": "modelo 57.5% vs equilibrio 52.4% (+5.1 pp)"
+    "detail": "modelo 57.5% vs equilibrio 52.4% (+5.2 pp)"
    },
    {
     "check": "estabilidad",
@@ -1980,7 +1390,7 @@
    },
    {
     "check": "rival",
-    "points": 7.4,
+    "points": 7.3,
     "max": 15.0,
     "detail": "factor rival = 1.00"
    },
@@ -1991,72 +1401,13 @@
     "detail": "descanso 2 d, visitante"
    }
   ],
-  "kelly_quarter_pct": 2.68,
+  "kelly_quarter_pct": 2.71,
   "version": "0.2.0",
   "team": "BKN",
   "opp": "POR",
   "projection": {
    "mean": 13.27,
-   "sd": 6.51
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Noa Essengue",
-  "stat": "PTS",
-  "line": 7.5,
-  "side": "UNDER",
-  "p_model": 0.5779,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 5.41,
-  "market_margin": 0.0476,
-  "score": 62,
-  "verdict": "VALOR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 27.0,
-    "max": 40.0,
-    "detail": "modelo 57.8% vs equilibrio 52.4% (+5.4 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 12.6,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.35"
-   },
-   {
-    "check": "minutos",
-    "points": 9.6,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 4.8"
-   },
-   {
-    "check": "rival",
-    "points": 8.1,
-    "max": 15.0,
-    "detail": "factor rival = 0.99"
-   },
-   {
-    "check": "contexto",
-    "points": 5.0,
-    "max": 10.0,
-    "detail": "descanso 3 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 2.84,
-  "version": "0.2.0",
-  "team": "CHI",
-  "opp": "ATL",
-  "projection": {
-   "mean": 6.51,
-   "sd": 5.04
+   "sd": 6.47
   },
   "line_source": "proxy",
   "odds": {
@@ -2069,10 +1420,10 @@
   "stat": "PTS",
   "line": 17.5,
   "side": "UNDER",
-  "p_model": 0.5631,
+  "p_model": 0.5635,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 3.93,
+  "edge_pp": 3.97,
   "market_margin": 0.0476,
   "score": 61,
   "verdict": "VALOR",
@@ -2080,9 +1431,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 19.7,
+    "points": 19.8,
     "max": 40.0,
-    "detail": "modelo 56.3% vs equilibrio 52.4% (+3.9 pp)"
+    "detail": "modelo 56.3% vs equilibrio 52.4% (+4.0 pp)"
    },
    {
     "check": "estabilidad",
@@ -2109,13 +1460,13 @@
     "detail": "descanso 2 d, visitante"
    }
   ],
-  "kelly_quarter_pct": 2.06,
+  "kelly_quarter_pct": 2.08,
   "version": "0.2.0",
   "team": "SAS",
   "opp": "MEM",
   "projection": {
    "mean": 16.38,
-   "sd": 7.05
+   "sd": 7.01
   },
   "line_source": "proxy",
   "odds": {
@@ -2128,10 +1479,10 @@
   "stat": "PTS",
   "line": 8.5,
   "side": "OVER",
-  "p_model": 0.6582,
+  "p_model": 0.6587,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 13.44,
+  "edge_pp": 13.49,
   "market_margin": 0.0476,
   "score": 61,
   "verdict": "VALOR",
@@ -2141,7 +1492,7 @@
     "check": "ventaja",
     "points": 40.0,
     "max": 40.0,
-    "detail": "modelo 65.8% vs equilibrio 52.4% (+13.4 pp)"
+    "detail": "modelo 65.9% vs equilibrio 52.4% (+13.5 pp)"
    },
    {
     "check": "estabilidad",
@@ -2174,7 +1525,7 @@
   "opp": "MIA",
   "projection": {
    "mean": 10.97,
-   "sd": 6.06
+   "sd": 6.04
   },
   "line_source": "proxy",
   "odds": {
@@ -2183,14 +1534,14 @@
   }
  },
  {
-  "player": "Brandon Ingram",
+  "player": "Ajay Mitchell",
   "stat": "PTS",
-  "line": 16.5,
-  "side": "UNDER",
-  "p_model": 0.6251,
+  "line": 17.5,
+  "side": "OVER",
+  "p_model": 0.5615,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 10.13,
+  "edge_pp": 3.77,
   "market_margin": 0.0476,
   "score": 60,
   "verdict": "VALOR",
@@ -2198,42 +1549,42 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 40.0,
+    "points": 18.9,
     "max": 40.0,
-    "detail": "modelo 62.5% vs equilibrio 52.4% (+10.1 pp)"
+    "detail": "modelo 56.2% vs equilibrio 52.4% (+3.8 pp)"
    },
    {
     "check": "estabilidad",
-    "points": 3.6,
+    "points": 14.8,
     "max": 20.0,
-    "detail": "CV últimos 10 = 0.53"
+    "detail": "CV últimos 10 = 0.30"
    },
    {
     "check": "minutos",
-    "points": 0.0,
+    "points": 5.1,
     "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 9.1"
+    "detail": "desv. minutos últimos 10 = 6.3"
    },
    {
     "check": "rival",
-    "points": 10.2,
+    "points": 14.9,
     "max": 15.0,
-    "detail": "factor rival = 0.97"
+    "detail": "factor rival = 1.08"
    },
    {
     "check": "contexto",
     "points": 6.0,
     "max": 10.0,
-    "detail": "descanso 2 d, visitante"
+    "detail": "descanso 2 d, local"
    }
   ],
-  "kelly_quarter_pct": 5.0,
+  "kelly_quarter_pct": 1.98,
   "version": "0.2.0",
-  "team": "LAC",
-  "opp": "IND",
+  "team": "OKC",
+  "opp": "MIL",
   "projection": {
-   "mean": 14.36,
-   "sd": 6.71
+   "mean": 18.64,
+   "sd": 7.36
   },
   "line_source": "proxy",
   "odds": {
@@ -2246,10 +1597,10 @@
   "stat": "PTS",
   "line": 15.5,
   "side": "UNDER",
-  "p_model": 0.5863,
+  "p_model": 0.5868,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 6.25,
+  "edge_pp": 6.3,
   "market_margin": 0.0476,
   "score": 60,
   "verdict": "VALOR",
@@ -2257,9 +1608,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 31.2,
+    "points": 31.5,
     "max": 40.0,
-    "detail": "modelo 58.6% vs equilibrio 52.4% (+6.2 pp)"
+    "detail": "modelo 58.7% vs equilibrio 52.4% (+6.3 pp)"
    },
    {
     "check": "estabilidad",
@@ -2286,13 +1637,13 @@
     "detail": "descanso 2 d, local"
    }
   ],
-  "kelly_quarter_pct": 3.28,
+  "kelly_quarter_pct": 3.31,
   "version": "0.2.0",
   "team": "SAC",
   "opp": "PHI",
   "projection": {
    "mean": 14.05,
-   "sd": 6.65
+   "sd": 6.61
   },
   "line_source": "proxy",
   "odds": {
@@ -2305,10 +1656,10 @@
   "stat": "PTS",
   "line": 22.5,
   "side": "UNDER",
-  "p_model": 0.7056,
+  "p_model": 0.7066,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 18.18,
+  "edge_pp": 18.28,
   "market_margin": 0.0476,
   "score": 79,
   "verdict": "NEUTRO",
@@ -2320,7 +1671,7 @@
     "check": "ventaja",
     "points": 40.0,
     "max": 40.0,
-    "detail": "modelo 70.6% vs equilibrio 52.4% (+18.2 pp)"
+    "detail": "modelo 70.7% vs equilibrio 52.4% (+18.3 pp)"
    },
    {
     "check": "estabilidad",
@@ -2352,128 +1703,8 @@
   "team": "MEM",
   "opp": "SAS",
   "projection": {
-   "mean": 18.5,
-   "sd": 7.4
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Jalen Suggs",
-  "stat": "PTS",
-  "line": 18.5,
-  "side": "UNDER",
-  "p_model": 0.7216,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 19.78,
-  "market_margin": 0.0476,
-  "score": 69,
-  "verdict": "NEUTRO",
-  "flags": [
-   "EDGE_SOSPECHOSO"
-  ],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 40.0,
-    "max": 40.0,
-    "detail": "modelo 72.2% vs equilibrio 52.4% (+19.8 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.66"
-   },
-   {
-    "check": "minutos",
-    "points": 9.6,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 4.8"
-   },
-   {
-    "check": "rival",
-    "points": 13.1,
-    "max": 15.0,
-    "detail": "factor rival = 0.94"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "ORL",
-  "opp": "CHA",
-  "projection": {
-   "mean": 14.54,
-   "sd": 6.74
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Ajay Mitchell",
-  "stat": "PTS",
-  "line": 17.5,
-  "side": "OVER",
-  "p_model": 0.5605,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 3.67,
-  "market_margin": 0.0476,
-  "score": 59,
-  "verdict": "NEUTRO",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 18.4,
-    "max": 40.0,
-    "detail": "modelo 56.1% vs equilibrio 52.4% (+3.7 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 14.8,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.30"
-   },
-   {
-    "check": "minutos",
-    "points": 5.1,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 6.3"
-   },
-   {
-    "check": "rival",
-    "points": 14.9,
-    "max": 15.0,
-    "detail": "factor rival = 1.08"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "OKC",
-  "opp": "MIL",
-  "projection": {
-   "mean": 18.63,
-   "sd": 7.42
+   "mean": 18.51,
+   "sd": 7.34
   },
   "line_source": "proxy",
   "odds": {
@@ -2486,10 +1717,10 @@
   "stat": "PTS",
   "line": 6.5,
   "side": "OVER",
-  "p_model": 0.6211,
+  "p_model": 0.6213,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 9.72,
+  "edge_pp": 9.75,
   "market_margin": 0.0476,
   "score": 59,
   "verdict": "NEUTRO",
@@ -2532,66 +1763,7 @@
   "opp": "MIA",
   "projection": {
    "mean": 8.18,
-   "sd": 5.45
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Brook Lopez",
-  "stat": "PTS",
-  "line": 11.5,
-  "side": "OVER",
-  "p_model": 0.6232,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 9.94,
-  "market_margin": 0.0476,
-  "score": 58,
-  "verdict": "NEUTRO",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 40.0,
-    "max": 40.0,
-    "detail": "modelo 62.3% vs equilibrio 52.4% (+9.9 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.69"
-   },
-   {
-    "check": "minutos",
-    "points": 9.4,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 4.9"
-   },
-   {
-    "check": "rival",
-    "points": 4.8,
-    "max": 15.0,
-    "detail": "factor rival = 0.97"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "LAC",
-  "opp": "IND",
-  "projection": {
-   "mean": 13.56,
-   "sd": 6.56
+   "sd": 5.44
   },
   "line_source": "proxy",
   "odds": {
@@ -2604,10 +1776,10 @@
   "stat": "PTS",
   "line": 20.5,
   "side": "UNDER",
-  "p_model": 0.5806,
+  "p_model": 0.5812,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 5.68,
+  "edge_pp": 5.73,
   "market_margin": 0.0476,
   "score": 57,
   "verdict": "NEUTRO",
@@ -2615,7 +1787,7 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 28.4,
+    "points": 28.7,
     "max": 40.0,
     "detail": "modelo 58.1% vs equilibrio 52.4% (+5.7 pp)"
    },
@@ -2650,7 +1822,7 @@
   "opp": "DAL",
   "projection": {
    "mean": 18.98,
-   "sd": 7.47
+   "sd": 7.42
   },
   "line_source": "proxy",
   "odds": {
@@ -2663,10 +1835,10 @@
   "stat": "PTS",
   "line": 9.5,
   "side": "OVER",
-  "p_model": 0.5472,
+  "p_model": 0.5481,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 2.34,
+  "edge_pp": 2.42,
   "market_margin": 0.0476,
   "score": 57,
   "verdict": "NEUTRO",
@@ -2674,9 +1846,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 11.7,
+    "points": 12.1,
     "max": 40.0,
-    "detail": "modelo 54.7% vs equilibrio 52.4% (+2.3 pp)"
+    "detail": "modelo 54.8% vs equilibrio 52.4% (+2.4 pp)"
    },
    {
     "check": "estabilidad",
@@ -2708,67 +1880,8 @@
   "team": "OKC",
   "opp": "MIL",
   "projection": {
-   "mean": 10.2,
-   "sd": 5.9
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Kevin Durant",
-  "stat": "PTS",
-  "line": 22.5,
-  "side": "UNDER",
-  "p_model": 0.5497,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 2.59,
-  "market_margin": 0.0476,
-  "score": 56,
-  "verdict": "NEUTRO",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 12.9,
-    "max": 40.0,
-    "detail": "modelo 55.0% vs equilibrio 52.4% (+2.6 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 17.7,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.25"
-   },
-   {
-    "check": "minutos",
-    "points": 12.7,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 3.8"
-   },
-   {
-    "check": "rival",
-    "points": 6.2,
-    "max": 15.0,
-    "detail": "factor rival = 1.01"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "HOU",
-  "opp": "LAL",
-  "projection": {
-   "mean": 21.52,
-   "sd": 7.85
+   "mean": 10.21,
+   "sd": 5.88
   },
   "line_source": "proxy",
   "odds": {
@@ -2781,10 +1894,10 @@
   "stat": "PTS",
   "line": 13.5,
   "side": "UNDER",
-  "p_model": 0.539,
+  "p_model": 0.5392,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 1.52,
+  "edge_pp": 1.54,
   "market_margin": 0.0476,
   "score": 56,
   "verdict": "NEUTRO",
@@ -2792,7 +1905,7 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 7.6,
+    "points": 7.7,
     "max": 40.0,
     "detail": "modelo 53.9% vs equilibrio 52.4% (+1.5 pp)"
    },
@@ -2827,7 +1940,7 @@
   "opp": "BKN",
   "projection": {
    "mean": 12.87,
-   "sd": 6.43
+   "sd": 6.4
   },
   "line_source": "proxy",
   "odds": {
@@ -2840,10 +1953,10 @@
   "stat": "PTS",
   "line": 10.5,
   "side": "UNDER",
-  "p_model": 0.6471,
+  "p_model": 0.6467,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 12.33,
+  "edge_pp": 12.29,
   "market_margin": 0.0476,
   "score": 56,
   "verdict": "NEUTRO",
@@ -2885,8 +1998,8 @@
   "team": "MIL",
   "opp": "OKC",
   "projection": {
-   "mean": 8.42,
-   "sd": 5.51
+   "mean": 8.43,
+   "sd": 5.5
   },
   "line_source": "proxy",
   "odds": {
@@ -2895,14 +2008,14 @@
   }
  },
  {
-  "player": "Ryan Kalkbrenner",
+  "player": "Kevin Durant",
   "stat": "PTS",
-  "line": 6.5,
+  "line": 22.5,
   "side": "UNDER",
-  "p_model": 0.5867,
+  "p_model": 0.5495,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 6.28,
+  "edge_pp": 2.57,
   "market_margin": 0.0476,
   "score": 55,
   "verdict": "NEUTRO",
@@ -2910,42 +2023,101 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 31.4,
+    "points": 12.9,
     "max": 40.0,
-    "detail": "modelo 58.7% vs equilibrio 52.4% (+6.3 pp)"
+    "detail": "modelo 55.0% vs equilibrio 52.4% (+2.6 pp)"
    },
    {
     "check": "estabilidad",
-    "points": 0.0,
+    "points": 17.7,
     "max": 20.0,
-    "detail": "CV últimos 10 = 0.69"
+    "detail": "CV últimos 10 = 0.25"
    },
    {
     "check": "minutos",
-    "points": 4.8,
+    "points": 12.7,
     "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 6.4"
+    "detail": "desv. minutos últimos 10 = 3.8"
    },
    {
     "check": "rival",
-    "points": 14.4,
+    "points": 6.2,
     "max": 15.0,
-    "detail": "factor rival = 0.93"
+    "detail": "factor rival = 1.01"
    },
    {
     "check": "contexto",
-    "points": 4.0,
+    "points": 6.0,
+    "max": 10.0,
+    "detail": "descanso 2 d, visitante"
+   }
+  ],
+  "kelly_quarter_pct": 0.0,
+  "version": "0.2.0",
+  "team": "HOU",
+  "opp": "LAL",
+  "projection": {
+   "mean": 21.53,
+   "sd": 7.79
+  },
+  "line_source": "proxy",
+  "odds": {
+   "over": -110,
+   "under": -110
+  }
+ },
+ {
+  "player": "Domantas Sabonis",
+  "stat": "PTS",
+  "line": 14.5,
+  "side": "OVER",
+  "p_model": 0.5888,
+  "p_market_novig": 0.5,
+  "p_breakeven": 0.5238,
+  "edge_pp": 6.5,
+  "market_margin": 0.0476,
+  "score": 55,
+  "verdict": "NEUTRO",
+  "flags": [],
+  "checks": [
+   {
+    "check": "ventaja",
+    "points": 32.5,
+    "max": 40.0,
+    "detail": "modelo 58.9% vs equilibrio 52.4% (+6.5 pp)"
+   },
+   {
+    "check": "estabilidad",
+    "points": 4.3,
+    "max": 20.0,
+    "detail": "CV últimos 10 = 0.51"
+   },
+   {
+    "check": "minutos",
+    "points": 4.2,
+    "max": 15.0,
+    "detail": "desv. minutos últimos 10 = 6.6"
+   },
+   {
+    "check": "rival",
+    "points": 8.1,
+    "max": 15.0,
+    "detail": "factor rival = 1.01"
+   },
+   {
+    "check": "contexto",
+    "points": 6.0,
     "max": 10.0,
     "detail": "descanso 2 d, local"
    }
   ],
   "kelly_quarter_pct": 0.0,
   "version": "0.2.0",
-  "team": "CHA",
-  "opp": "ORL",
+  "team": "SAC",
+  "opp": "PHI",
   "projection": {
-   "mean": 5.46,
-   "sd": 4.75
+   "mean": 16.06,
+   "sd": 6.95
   },
   "line_source": "proxy",
   "odds": {
@@ -2958,10 +2130,10 @@
   "stat": "PTS",
   "line": 5.5,
   "side": "UNDER",
-  "p_model": 0.6443,
+  "p_model": 0.644,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 12.05,
+  "edge_pp": 12.02,
   "market_margin": 0.0476,
   "score": 55,
   "verdict": "NEUTRO",
@@ -2971,7 +2143,7 @@
     "check": "ventaja",
     "points": 40.0,
     "max": 40.0,
-    "detail": "modelo 64.4% vs equilibrio 52.4% (+12.1 pp)"
+    "detail": "modelo 64.4% vs equilibrio 52.4% (+12.0 pp)"
    },
    {
     "check": "estabilidad",
@@ -3004,7 +2176,7 @@
   "opp": "BKN",
   "projection": {
    "mean": 3.92,
-   "sd": 4.27
+   "sd": 4.28
   },
   "line_source": "proxy",
   "odds": {
@@ -3072,14 +2244,14 @@
   }
  },
  {
-  "player": "Domantas Sabonis",
+  "player": "Day'Ron Sharpe",
   "stat": "PTS",
-  "line": 14.5,
+  "line": 7.5,
   "side": "OVER",
-  "p_model": 0.5876,
+  "p_model": 0.5644,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 6.38,
+  "edge_pp": 4.06,
   "market_margin": 0.0476,
   "score": 54,
   "verdict": "NEUTRO",
@@ -3087,42 +2259,42 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 31.9,
+    "points": 20.3,
     "max": 40.0,
-    "detail": "modelo 58.8% vs equilibrio 52.4% (+6.4 pp)"
+    "detail": "modelo 56.4% vs equilibrio 52.4% (+4.1 pp)"
    },
    {
     "check": "estabilidad",
-    "points": 4.3,
+    "points": 7.3,
     "max": 20.0,
-    "detail": "CV últimos 10 = 0.51"
+    "detail": "CV últimos 10 = 0.45"
    },
    {
     "check": "minutos",
-    "points": 4.2,
+    "points": 14.5,
     "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 6.6"
+    "detail": "desv. minutos últimos 10 = 3.2"
    },
    {
     "check": "rival",
-    "points": 8.1,
+    "points": 7.7,
     "max": 15.0,
-    "detail": "factor rival = 1.01"
+    "detail": "factor rival = 1.00"
    },
    {
     "check": "contexto",
-    "points": 6.0,
+    "points": 4.0,
     "max": 10.0,
-    "detail": "descanso 2 d, local"
+    "detail": "descanso 2 d, visitante"
    }
   ],
   "kelly_quarter_pct": 0.0,
   "version": "0.2.0",
-  "team": "SAC",
-  "opp": "PHI",
+  "team": "BKN",
+  "opp": "POR",
   "projection": {
-   "mean": 16.05,
-   "sd": 7.0
+   "mean": 8.39,
+   "sd": 5.49
   },
   "line_source": "proxy",
   "odds": {
@@ -3135,10 +2307,10 @@
   "stat": "PTS",
   "line": 5.5,
   "side": "OVER",
-  "p_model": 0.6743,
+  "p_model": 0.6746,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 15.05,
+  "edge_pp": 15.08,
   "market_margin": 0.0476,
   "score": 54,
   "verdict": "NEUTRO",
@@ -3150,7 +2322,7 @@
     "check": "ventaja",
     "points": 40.0,
     "max": 40.0,
-    "detail": "modelo 67.4% vs equilibrio 52.4% (+15.1 pp)"
+    "detail": "modelo 67.5% vs equilibrio 52.4% (+15.1 pp)"
    },
    {
     "check": "estabilidad",
@@ -3183,7 +2355,7 @@
   "opp": "OKC",
   "projection": {
    "mean": 7.94,
-   "sd": 5.4
+   "sd": 5.39
   },
   "line_source": "proxy",
   "odds": {
@@ -3192,101 +2364,42 @@
   }
  },
  {
-  "player": "Buddy Hield",
+  "player": "Giannis Antetokounmpo",
   "stat": "PTS",
-  "line": 10.5,
-  "side": "UNDER",
-  "p_model": 0.5739,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 5.01,
-  "market_margin": 0.0476,
-  "score": 53,
-  "verdict": "NEUTRO",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 25.1,
-    "max": 40.0,
-    "detail": "modelo 57.4% vs equilibrio 52.4% (+5.0 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.71"
-   },
-   {
-    "check": "minutos",
-    "points": 15.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 2.9"
-   },
-   {
-    "check": "rival",
-    "points": 8.1,
-    "max": 15.0,
-    "detail": "factor rival = 0.99"
-   },
-   {
-    "check": "contexto",
-    "points": 5.0,
-    "max": 10.0,
-    "detail": "descanso 3 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "CHI",
-  "opp": "ATL",
-  "projection": {
-   "mean": 9.43,
-   "sd": 5.74
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Day'Ron Sharpe",
-  "stat": "PTS",
-  "line": 7.5,
+  "line": 24.5,
   "side": "OVER",
-  "p_model": 0.5636,
+  "p_model": 0.5435,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 3.97,
+  "edge_pp": 1.97,
   "market_margin": 0.0476,
-  "score": 53,
+  "score": 52,
   "verdict": "NEUTRO",
   "flags": [],
   "checks": [
    {
     "check": "ventaja",
-    "points": 19.9,
+    "points": 9.9,
     "max": 40.0,
-    "detail": "modelo 56.4% vs equilibrio 52.4% (+4.0 pp)"
+    "detail": "modelo 54.4% vs equilibrio 52.4% (+2.0 pp)"
    },
    {
     "check": "estabilidad",
-    "points": 7.3,
+    "points": 18.0,
     "max": 20.0,
-    "detail": "CV últimos 10 = 0.45"
+    "detail": "CV últimos 10 = 0.24"
    },
    {
     "check": "minutos",
-    "points": 14.5,
+    "points": 13.9,
     "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 3.2"
+    "detail": "desv. minutos últimos 10 = 3.4"
    },
    {
     "check": "rival",
-    "points": 7.6,
+    "points": 6.0,
     "max": 15.0,
-    "detail": "factor rival = 1.00"
+    "detail": "factor rival = 0.98"
    },
    {
     "check": "contexto",
@@ -3297,11 +2410,11 @@
   ],
   "kelly_quarter_pct": 0.0,
   "version": "0.2.0",
-  "team": "BKN",
-  "opp": "POR",
+  "team": "MIA",
+  "opp": "DAL",
   "projection": {
-   "mean": 8.38,
-   "sd": 5.5
+   "mean": 25.41,
+   "sd": 8.32
   },
   "line_source": "proxy",
   "odds": {
@@ -3314,10 +2427,10 @@
   "stat": "PTS",
   "line": 14.5,
   "side": "UNDER",
-  "p_model": 0.5855,
+  "p_model": 0.586,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 6.17,
+  "edge_pp": 6.22,
   "market_margin": 0.0476,
   "score": 52,
   "verdict": "NEUTRO",
@@ -3325,7 +2438,7 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 30.9,
+    "points": 31.1,
     "max": 40.0,
     "detail": "modelo 58.6% vs equilibrio 52.4% (+6.2 pp)"
    },
@@ -3360,7 +2473,7 @@
   "opp": "MIA",
   "projection": {
    "mean": 13.1,
-   "sd": 6.48
+   "sd": 6.44
   },
   "line_source": "proxy",
   "odds": {
@@ -3373,10 +2486,10 @@
   "stat": "PTS",
   "line": 10.5,
   "side": "OVER",
-  "p_model": 0.5905,
+  "p_model": 0.5914,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 6.67,
+  "edge_pp": 6.76,
   "market_margin": 0.0476,
   "score": 52,
   "verdict": "NEUTRO",
@@ -3384,9 +2497,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 33.3,
+    "points": 33.8,
     "max": 40.0,
-    "detail": "modelo 59.0% vs equilibrio 52.4% (+6.7 pp)"
+    "detail": "modelo 59.1% vs equilibrio 52.4% (+6.8 pp)"
    },
    {
     "check": "estabilidad",
@@ -3418,8 +2531,8 @@
   "team": "SAS",
   "opp": "MEM",
   "projection": {
-   "mean": 11.93,
-   "sd": 6.25
+   "mean": 11.94,
+   "sd": 6.23
   },
   "line_source": "proxy",
   "odds": {
@@ -3432,10 +2545,10 @@
   "stat": "PTS",
   "line": 9.5,
   "side": "UNDER",
-  "p_model": 0.5763,
+  "p_model": 0.5764,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 5.25,
+  "edge_pp": 5.26,
   "market_margin": 0.0476,
   "score": 52,
   "verdict": "NEUTRO",
@@ -3443,9 +2556,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 26.2,
+    "points": 26.3,
     "max": 40.0,
-    "detail": "modelo 57.6% vs equilibrio 52.4% (+5.2 pp)"
+    "detail": "modelo 57.6% vs equilibrio 52.4% (+5.3 pp)"
    },
    {
     "check": "estabilidad",
@@ -3478,7 +2591,66 @@
   "opp": "SAS",
   "projection": {
    "mean": 8.44,
-   "sd": 5.51
+   "sd": 5.5
+  },
+  "line_source": "proxy",
+  "odds": {
+   "over": -110,
+   "under": -110
+  }
+ },
+ {
+  "player": "Cooper Flagg",
+  "stat": "PTS",
+  "line": 33.5,
+  "side": "OVER",
+  "p_model": 0.526,
+  "p_market_novig": 0.5,
+  "p_breakeven": 0.5238,
+  "edge_pp": 0.21,
+  "market_margin": 0.0476,
+  "score": 51,
+  "verdict": "NEUTRO",
+  "flags": [],
+  "checks": [
+   {
+    "check": "ventaja",
+    "points": 1.1,
+    "max": 40.0,
+    "detail": "modelo 52.6% vs equilibrio 52.4% (+0.2 pp)"
+   },
+   {
+    "check": "estabilidad",
+    "points": 17.4,
+    "max": 20.0,
+    "detail": "CV últimos 10 = 0.25"
+   },
+   {
+    "check": "minutos",
+    "points": 15.0,
+    "max": 15.0,
+    "detail": "desv. minutos últimos 10 = 2.4"
+   },
+   {
+    "check": "rival",
+    "points": 10.3,
+    "max": 15.0,
+    "detail": "factor rival = 1.03"
+   },
+   {
+    "check": "contexto",
+    "points": 7.0,
+    "max": 10.0,
+    "detail": "descanso 3 d, local"
+   }
+  ],
+  "kelly_quarter_pct": 0.0,
+  "version": "0.2.0",
+  "team": "DAL",
+  "opp": "MIA",
+  "projection": {
+   "mean": 34.11,
+   "sd": 9.37
   },
   "line_source": "proxy",
   "odds": {
@@ -3491,10 +2663,10 @@
   "stat": "PTS",
   "line": 24.5,
   "side": "OVER",
-  "p_model": 0.5455,
+  "p_model": 0.5459,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 2.17,
+  "edge_pp": 2.21,
   "market_margin": 0.0476,
   "score": 51,
   "verdict": "NEUTRO",
@@ -3502,9 +2674,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 10.8,
+    "points": 11.1,
     "max": 40.0,
-    "detail": "modelo 54.5% vs equilibrio 52.4% (+2.2 pp)"
+    "detail": "modelo 54.6% vs equilibrio 52.4% (+2.2 pp)"
    },
    {
     "check": "estabilidad",
@@ -3537,243 +2709,7 @@
   "opp": "PHI",
   "projection": {
    "mean": 25.46,
-   "sd": 8.4
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Giannis Antetokounmpo",
-  "stat": "PTS",
-  "line": 24.5,
-  "side": "OVER",
-  "p_model": 0.5427,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 1.89,
-  "market_margin": 0.0476,
-  "score": 51,
-  "verdict": "NEUTRO",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 9.5,
-    "max": 40.0,
-    "detail": "modelo 54.3% vs equilibrio 52.4% (+1.9 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 18.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.24"
-   },
-   {
-    "check": "minutos",
-    "points": 13.9,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 3.4"
-   },
-   {
-    "check": "rival",
-    "points": 6.0,
-    "max": 15.0,
-    "detail": "factor rival = 0.98"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "MIA",
-  "opp": "DAL",
-  "projection": {
-   "mean": 25.4,
-   "sd": 8.39
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Cooper Flagg",
-  "stat": "PTS",
-  "line": 33.5,
-  "side": "OVER",
-  "p_model": 0.5253,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 0.14,
-  "market_margin": 0.0476,
-  "score": 50,
-  "verdict": "NEUTRO",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 0.7,
-    "max": 40.0,
-    "detail": "modelo 52.5% vs equilibrio 52.4% (+0.1 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 17.4,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.25"
-   },
-   {
-    "check": "minutos",
-    "points": 15.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 2.4"
-   },
-   {
-    "check": "rival",
-    "points": 10.3,
-    "max": 15.0,
-    "detail": "factor rival = 1.03"
-   },
-   {
-    "check": "contexto",
-    "points": 7.0,
-    "max": 10.0,
-    "detail": "descanso 3 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "DAL",
-  "opp": "MIA",
-  "projection": {
-   "mean": 34.1,
-   "sd": 9.47
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Matas Buzelis",
-  "stat": "PTS",
-  "line": 13.5,
-  "side": "OVER",
-  "p_model": 0.5475,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 2.37,
-  "market_margin": 0.0476,
-  "score": 50,
-  "verdict": "NEUTRO",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 11.9,
-    "max": 40.0,
-    "detail": "modelo 54.8% vs equilibrio 52.4% (+2.4 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 16.3,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.27"
-   },
-   {
-    "check": "minutos",
-    "points": 9.6,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 4.8"
-   },
-   {
-    "check": "rival",
-    "points": 6.9,
-    "max": 15.0,
-    "detail": "factor rival = 0.99"
-   },
-   {
-    "check": "contexto",
-    "points": 5.0,
-    "max": 10.0,
-    "detail": "descanso 3 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "CHI",
-  "opp": "ATL",
-  "projection": {
-   "mean": 14.3,
-   "sd": 6.7
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "CJ McCollum",
-  "stat": "PTS",
-  "line": 13.5,
-  "side": "OVER",
-  "p_model": 0.5596,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 3.58,
-  "market_margin": 0.0476,
-  "score": 50,
-  "verdict": "NEUTRO",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 17.9,
-    "max": 40.0,
-    "detail": "modelo 56.0% vs equilibrio 52.4% (+3.6 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 7.5,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.45"
-   },
-   {
-    "check": "minutos",
-    "points": 10.2,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 4.6"
-   },
-   {
-    "check": "rival",
-    "points": 8.3,
-    "max": 15.0,
-    "detail": "factor rival = 1.01"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "ATL",
-  "opp": "CHI",
-  "projection": {
-   "mean": 14.51,
-   "sd": 6.73
+   "sd": 8.32
   },
   "line_source": "proxy",
   "odds": {
@@ -3786,10 +2722,10 @@
   "stat": "PTS",
   "line": 17.5,
   "side": "UNDER",
-  "p_model": 0.5403,
+  "p_model": 0.5406,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 1.65,
+  "edge_pp": 1.67,
   "market_margin": 0.0476,
   "score": 49,
   "verdict": "NEUTRO",
@@ -3797,9 +2733,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 8.2,
+    "points": 8.4,
     "max": 40.0,
-    "detail": "modelo 54.0% vs equilibrio 52.4% (+1.6 pp)"
+    "detail": "modelo 54.1% vs equilibrio 52.4% (+1.7 pp)"
    },
    {
     "check": "estabilidad",
@@ -3815,7 +2751,7 @@
    },
    {
     "check": "rival",
-    "points": 7.4,
+    "points": 7.3,
     "max": 15.0,
     "detail": "factor rival = 1.00"
    },
@@ -3832,7 +2768,7 @@
   "opp": "POR",
   "projection": {
    "mean": 16.78,
-   "sd": 7.12
+   "sd": 7.07
   },
   "line_source": "proxy",
   "odds": {
@@ -3845,10 +2781,10 @@
   "stat": "PTS",
   "line": 5.5,
   "side": "UNDER",
-  "p_model": 0.5794,
+  "p_model": 0.5793,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 5.56,
+  "edge_pp": 5.55,
   "market_margin": 0.0476,
   "score": 49,
   "verdict": "NEUTRO",
@@ -3856,9 +2792,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 27.8,
+    "points": 27.7,
     "max": 40.0,
-    "detail": "modelo 57.9% vs equilibrio 52.4% (+5.6 pp)"
+    "detail": "modelo 57.9% vs equilibrio 52.4% (+5.5 pp)"
    },
    {
     "check": "estabilidad",
@@ -3891,66 +2827,7 @@
   "opp": "OKC",
   "projection": {
    "mean": 4.6,
-   "sd": 4.49
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Tyrese Haliburton",
-  "stat": "PTS",
-  "line": 19.5,
-  "side": "OVER",
-  "p_model": 0.5547,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 3.09,
-  "market_margin": 0.0476,
-  "score": 48,
-  "verdict": "NEUTRO",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 15.4,
-    "max": 40.0,
-    "detail": "modelo 55.5% vs equilibrio 52.4% (+3.1 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 12.2,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.36"
-   },
-   {
-    "check": "minutos",
-    "points": 2.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 7.3"
-   },
-   {
-    "check": "rival",
-    "points": 11.9,
-    "max": 15.0,
-    "detail": "factor rival = 1.05"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "IND",
-  "opp": "LAC",
-  "projection": {
-   "mean": 20.56,
-   "sd": 7.71
+   "sd": 4.5
   },
   "line_source": "proxy",
   "odds": {
@@ -3963,10 +2840,10 @@
   "stat": "PTS",
   "line": 8.5,
   "side": "UNDER",
-  "p_model": 0.5719,
+  "p_model": 0.572,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 4.81,
+  "edge_pp": 4.82,
   "market_margin": 0.0476,
   "score": 48,
   "verdict": "NEUTRO",
@@ -3974,7 +2851,7 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 24.0,
+    "points": 24.1,
     "max": 40.0,
     "detail": "modelo 57.2% vs equilibrio 52.4% (+4.8 pp)"
    },
@@ -4009,7 +2886,7 @@
   "opp": "OKC",
   "projection": {
    "mean": 7.54,
-   "sd": 5.3
+   "sd": 5.29
   },
   "line_source": "proxy",
   "odds": {
@@ -4022,10 +2899,10 @@
   "stat": "PTS",
   "line": 9.5,
   "side": "UNDER",
-  "p_model": 0.536,
+  "p_model": 0.5354,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 1.22,
+  "edge_pp": 1.16,
   "market_margin": 0.0476,
   "score": 47,
   "verdict": "NEUTRO",
@@ -4033,9 +2910,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 6.1,
+    "points": 5.8,
     "max": 40.0,
-    "detail": "modelo 53.6% vs equilibrio 52.4% (+1.2 pp)"
+    "detail": "modelo 53.5% vs equilibrio 52.4% (+1.2 pp)"
    },
    {
     "check": "estabilidad",
@@ -4067,8 +2944,67 @@
   "team": "MEM",
   "opp": "SAS",
   "projection": {
-   "mean": 8.99,
-   "sd": 5.64
+   "mean": 9.0,
+   "sd": 5.63
+  },
+  "line_source": "proxy",
+  "odds": {
+   "over": -110,
+   "under": -110
+  }
+ },
+ {
+  "player": "Andrew Wiggins",
+  "stat": "PTS",
+  "line": 7.5,
+  "side": "UNDER",
+  "p_model": 0.5386,
+  "p_market_novig": 0.5,
+  "p_breakeven": 0.5238,
+  "edge_pp": 1.48,
+  "market_margin": 0.0476,
+  "score": 47,
+  "verdict": "NEUTRO",
+  "flags": [],
+  "checks": [
+   {
+    "check": "ventaja",
+    "points": 7.4,
+    "max": 40.0,
+    "detail": "modelo 53.9% vs equilibrio 52.4% (+1.5 pp)"
+   },
+   {
+    "check": "estabilidad",
+    "points": 11.7,
+    "max": 20.0,
+    "detail": "CV últimos 10 = 0.37"
+   },
+   {
+    "check": "minutos",
+    "points": 12.4,
+    "max": 15.0,
+    "detail": "desv. minutos últimos 10 = 3.9"
+   },
+   {
+    "check": "rival",
+    "points": 9.0,
+    "max": 15.0,
+    "detail": "factor rival = 0.98"
+   },
+   {
+    "check": "contexto",
+    "points": 6.0,
+    "max": 10.0,
+    "detail": "descanso 2 d, visitante"
+   }
+  ],
+  "kelly_quarter_pct": 0.0,
+  "version": "0.2.0",
+  "team": "MIA",
+  "opp": "DAL",
+  "projection": {
+   "mean": 7.0,
+   "sd": 5.16
   },
   "line_source": "proxy",
   "odds": {
@@ -4081,10 +3017,10 @@
   "stat": "PTS",
   "line": 9.5,
   "side": "OVER",
-  "p_model": 0.5678,
+  "p_model": 0.5681,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 4.4,
+  "edge_pp": 4.42,
   "market_margin": 0.0476,
   "score": 46,
   "verdict": "NEUTRO",
@@ -4092,7 +3028,7 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 22.0,
+    "points": 22.1,
     "max": 40.0,
     "detail": "modelo 56.8% vs equilibrio 52.4% (+4.4 pp)"
    },
@@ -4127,7 +3063,7 @@
   "opp": "LAL",
   "projection": {
    "mean": 10.52,
-   "sd": 5.97
+   "sd": 5.95
   },
   "line_source": "proxy",
   "odds": {
@@ -4140,10 +3076,10 @@
   "stat": "PTS",
   "line": 8.5,
   "side": "UNDER",
-  "p_model": 0.5557,
+  "p_model": 0.5558,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 3.19,
+  "edge_pp": 3.2,
   "market_margin": 0.0476,
   "score": 46,
   "verdict": "NEUTRO",
@@ -4186,7 +3122,7 @@
   "opp": "SAS",
   "projection": {
    "mean": 7.75,
-   "sd": 5.35
+   "sd": 5.34
   },
   "line_source": "proxy",
   "odds": {
@@ -4199,10 +3135,10 @@
   "stat": "PTS",
   "line": 8.5,
   "side": "OVER",
-  "p_model": 0.5814,
+  "p_model": 0.5816,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 5.76,
+  "edge_pp": 5.77,
   "market_margin": 0.0476,
   "score": 46,
   "verdict": "NEUTRO",
@@ -4210,9 +3146,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 28.8,
+    "points": 28.9,
     "max": 40.0,
-    "detail": "modelo 58.1% vs equilibrio 52.4% (+5.8 pp)"
+    "detail": "modelo 58.2% vs equilibrio 52.4% (+5.8 pp)"
    },
    {
     "check": "estabilidad",
@@ -4245,125 +3181,7 @@
   "opp": "MIA",
   "projection": {
    "mean": 9.69,
-   "sd": 5.79
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Andrew Wiggins",
-  "stat": "PTS",
-  "line": 7.5,
-  "side": "UNDER",
-  "p_model": 0.5385,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 1.47,
-  "market_margin": 0.0476,
-  "score": 46,
-  "verdict": "NEUTRO",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 7.4,
-    "max": 40.0,
-    "detail": "modelo 53.9% vs equilibrio 52.4% (+1.5 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 11.7,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.37"
-   },
-   {
-    "check": "minutos",
-    "points": 12.4,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 3.9"
-   },
-   {
-    "check": "rival",
-    "points": 9.0,
-    "max": 15.0,
-    "detail": "factor rival = 0.98"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "MIA",
-  "opp": "DAL",
-  "projection": {
-   "mean": 7.0,
-   "sd": 5.17
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Josh Giddey",
-  "stat": "PTS",
-  "line": 10.5,
-  "side": "UNDER",
-  "p_model": 0.5485,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 2.47,
-  "market_margin": 0.0476,
-  "score": 45,
-  "verdict": "NEUTRO",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 12.4,
-    "max": 40.0,
-    "detail": "modelo 54.9% vs equilibrio 52.4% (+2.5 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 8.2,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.44"
-   },
-   {
-    "check": "minutos",
-    "points": 11.4,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 4.2"
-   },
-   {
-    "check": "rival",
-    "points": 8.1,
-    "max": 15.0,
-    "detail": "factor rival = 0.99"
-   },
-   {
-    "check": "contexto",
-    "points": 5.0,
-    "max": 10.0,
-    "detail": "descanso 3 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "CHI",
-  "opp": "ATL",
-  "projection": {
-   "mean": 9.79,
-   "sd": 5.82
+   "sd": 5.78
   },
   "line_source": "proxy",
   "odds": {
@@ -4376,12 +3194,12 @@
   "stat": "PTS",
   "line": 13.5,
   "side": "OVER",
-  "p_model": 0.581,
+  "p_model": 0.582,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 5.72,
+  "edge_pp": 5.82,
   "market_margin": 0.0476,
-  "score": 70,
+  "score": 71,
   "verdict": "EVITAR",
   "flags": [
    "MUESTRA_INSUFICIENTE"
@@ -4389,9 +3207,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 28.6,
+    "points": 29.1,
     "max": 40.0,
-    "detail": "modelo 58.1% vs equilibrio 52.4% (+5.7 pp)"
+    "detail": "modelo 58.2% vs equilibrio 52.4% (+5.8 pp)"
    },
    {
     "check": "estabilidad",
@@ -4423,8 +3241,8 @@
   "team": "OKC",
   "opp": "MIL",
   "projection": {
-   "mean": 14.89,
-   "sd": 6.8
+   "mean": 14.9,
+   "sd": 6.76
   },
   "line_source": "proxy",
   "odds": {
@@ -4437,10 +3255,10 @@
   "stat": "PTS",
   "line": 12.5,
   "side": "OVER",
-  "p_model": 0.5357,
+  "p_model": 0.5359,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 1.19,
+  "edge_pp": 1.21,
   "market_margin": 0.0476,
   "score": 62,
   "verdict": "EVITAR",
@@ -4485,313 +3303,7 @@
   "opp": "MIL",
   "projection": {
    "mean": 13.08,
-   "sd": 6.47
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Royce O'Neale",
-  "stat": "PTS",
-  "line": 5.5,
-  "side": "UNDER",
-  "p_model": 0.6996,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 17.58,
-  "market_margin": 0.0476,
-  "score": 58,
-  "verdict": "EVITAR",
-  "flags": [
-   "ROL_CAMBIANTE",
-   "EDGE_SOSPECHOSO"
-  ],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 40.0,
-    "max": 40.0,
-    "detail": "modelo 70.0% vs equilibrio 52.4% (+17.6 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.99"
-   },
-   {
-    "check": "minutos",
-    "points": 0.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 8.4"
-   },
-   {
-    "check": "rival",
-    "points": 14.4,
-    "max": 15.0,
-    "detail": "factor rival = 0.93"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "CHA",
-  "opp": "ORL",
-  "projection": {
-   "mean": 3.37,
-   "sd": 4.07
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Jordan Hawkins",
-  "stat": "PTS",
-  "line": 9.5,
-  "side": "UNDER",
-  "p_model": 0.6596,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 13.58,
-  "market_margin": 0.0476,
-  "score": 53,
-  "verdict": "EVITAR",
-  "flags": [
-   "ROL_CAMBIANTE"
-  ],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 40.0,
-    "max": 40.0,
-    "detail": "modelo 66.0% vs equilibrio 52.4% (+13.6 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.84"
-   },
-   {
-    "check": "minutos",
-    "points": 0.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 8.8"
-   },
-   {
-    "check": "rival",
-    "points": 8.1,
-    "max": 15.0,
-    "detail": "factor rival = 0.99"
-   },
-   {
-    "check": "contexto",
-    "points": 5.0,
-    "max": 10.0,
-    "detail": "descanso 3 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "CHI",
-  "opp": "ATL",
-  "projection": {
-   "mean": 7.34,
-   "sd": 5.25
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Paolo Banchero",
-  "stat": "PTS",
-  "line": 24.5,
-  "side": "UNDER",
-  "p_model": 0.5837,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 5.99,
-  "market_margin": 0.0476,
-  "score": 49,
-  "verdict": "EVITAR",
-  "flags": [
-   "MUESTRA_INSUFICIENTE"
-  ],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 30.0,
-    "max": 40.0,
-    "detail": "modelo 58.4% vs equilibrio 52.4% (+6.0 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.61"
-   },
-   {
-    "check": "minutos",
-    "points": 0.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 10.6"
-   },
-   {
-    "check": "rival",
-    "points": 13.1,
-    "max": 15.0,
-    "detail": "factor rival = 0.94"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "ORL",
-  "opp": "CHA",
-  "projection": {
-   "mean": 22.8,
-   "sd": 8.04
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Desmond Bane",
-  "stat": "PTS",
-  "line": 21.5,
-  "side": "UNDER",
-  "p_model": 0.5117,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": -1.21,
-  "market_margin": 0.0476,
-  "score": 47,
-  "verdict": "EVITAR",
-  "flags": [
-   "SIN_VENTAJA"
-  ],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 0.0,
-    "max": 40.0,
-    "detail": "modelo 51.2% vs equilibrio 52.4% (-1.2 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 17.1,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.26"
-   },
-   {
-    "check": "minutos",
-    "points": 10.9,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 4.4"
-   },
-   {
-    "check": "rival",
-    "points": 13.1,
-    "max": 15.0,
-    "detail": "factor rival = 0.94"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "ORL",
-  "opp": "CHA",
-  "projection": {
-   "mean": 21.27,
-   "sd": 7.82
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Tre Jones",
-  "stat": "PTS",
-  "line": 14.5,
-  "side": "UNDER",
-  "p_model": 0.5077,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": -1.61,
-  "market_margin": 0.0476,
-  "score": 45,
-  "verdict": "EVITAR",
-  "flags": [
-   "SIN_VENTAJA"
-  ],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 0.0,
-    "max": 40.0,
-    "detail": "modelo 50.8% vs equilibrio 52.4% (-1.6 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 17.2,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.26"
-   },
-   {
-    "check": "minutos",
-    "points": 15.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 2.7"
-   },
-   {
-    "check": "rival",
-    "points": 8.1,
-    "max": 15.0,
-    "detail": "factor rival = 0.99"
-   },
-   {
-    "check": "contexto",
-    "points": 5.0,
-    "max": 10.0,
-    "detail": "descanso 3 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "CHI",
-  "opp": "ATL",
-  "projection": {
-   "mean": 14.37,
-   "sd": 6.71
+   "sd": 6.44
   },
   "line_source": "proxy",
   "odds": {
@@ -4804,10 +3316,10 @@
   "stat": "PTS",
   "line": 20.5,
   "side": "OVER",
-  "p_model": 0.519,
+  "p_model": 0.5192,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": -0.48,
+  "edge_pp": -0.46,
   "market_margin": 0.0476,
   "score": 44,
   "verdict": "EVITAR",
@@ -4852,66 +3364,7 @@
   "opp": "SAC",
   "projection": {
    "mean": 20.87,
-   "sd": 7.76
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Aaron Gordon",
-  "stat": "PTS",
-  "line": 9.5,
-  "side": "OVER",
-  "p_model": 0.5717,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 4.79,
-  "market_margin": 0.0476,
-  "score": 44,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 23.9,
-    "max": 40.0,
-    "detail": "modelo 57.2% vs equilibrio 52.4% (+4.8 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 2.3,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.55"
-   },
-   {
-    "check": "minutos",
-    "points": 9.3,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 4.9"
-   },
-   {
-    "check": "rival",
-    "points": 4.8,
-    "max": 15.0,
-    "detail": "factor rival = 0.97"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "LAC",
-  "opp": "IND",
-  "projection": {
-   "mean": 10.58,
-   "sd": 5.98
+   "sd": 7.7
   },
   "line_source": "proxy",
   "odds": {
@@ -4924,10 +3377,10 @@
   "stat": "PTS",
   "line": 6.5,
   "side": "UNDER",
-  "p_model": 0.585,
+  "p_model": 0.5848,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 6.12,
+  "edge_pp": 6.1,
   "market_margin": 0.0476,
   "score": 44,
   "verdict": "EVITAR",
@@ -4937,7 +3390,7 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 30.6,
+    "points": 30.5,
     "max": 40.0,
     "detail": "modelo 58.5% vs equilibrio 52.4% (+6.1 pp)"
    },
@@ -4955,7 +3408,7 @@
    },
    {
     "check": "rival",
-    "points": 7.4,
+    "points": 7.3,
     "max": 15.0,
     "detail": "factor rival = 1.00"
    },
@@ -4972,66 +3425,7 @@
   "opp": "POR",
   "projection": {
    "mean": 5.48,
-   "sd": 4.75
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Patrick Williams",
-  "stat": "PTS",
-  "line": 6.5,
-  "side": "OVER",
-  "p_model": 0.557,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 3.32,
-  "market_margin": 0.0476,
-  "score": 44,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 16.6,
-    "max": 40.0,
-    "detail": "modelo 55.7% vs equilibrio 52.4% (+3.3 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 4.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.52"
-   },
-   {
-    "check": "minutos",
-    "points": 11.7,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 4.1"
-   },
-   {
-    "check": "rival",
-    "points": 6.9,
-    "max": 15.0,
-    "detail": "factor rival = 0.99"
-   },
-   {
-    "check": "contexto",
-    "points": 5.0,
-    "max": 10.0,
-    "detail": "descanso 3 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "CHI",
-  "opp": "ATL",
-  "projection": {
-   "mean": 7.25,
-   "sd": 5.23
+   "sd": 4.76
   },
   "line_source": "proxy",
   "odds": {
@@ -5044,10 +3438,10 @@
   "stat": "PTS",
   "line": 5.5,
   "side": "UNDER",
-  "p_model": 0.5666,
+  "p_model": 0.5665,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 4.28,
+  "edge_pp": 4.27,
   "market_margin": 0.0476,
   "score": 44,
   "verdict": "EVITAR",
@@ -5055,9 +3449,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 21.4,
+    "points": 21.3,
     "max": 40.0,
-    "detail": "modelo 56.7% vs equilibrio 52.4% (+4.3 pp)"
+    "detail": "modelo 56.6% vs equilibrio 52.4% (+4.3 pp)"
    },
    {
     "check": "estabilidad",
@@ -5090,7 +3484,7 @@
   "opp": "BKN",
   "projection": {
    "mean": 4.74,
-   "sd": 4.53
+   "sd": 4.54
   },
   "line_source": "proxy",
   "odds": {
@@ -5103,10 +3497,10 @@
   "stat": "PTS",
   "line": 17.5,
   "side": "UNDER",
-  "p_model": 0.52,
+  "p_model": 0.5196,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": -0.38,
+  "edge_pp": -0.42,
   "market_margin": 0.0476,
   "score": 43,
   "verdict": "EVITAR",
@@ -5150,67 +3544,8 @@
   "team": "POR",
   "opp": "BKN",
   "projection": {
-   "mean": 17.14,
-   "sd": 7.18
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Aaron Wiggins",
-  "stat": "PTS",
-  "line": 12.5,
-  "side": "OVER",
-  "p_model": 0.5571,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 3.33,
-  "market_margin": 0.0476,
-  "score": 43,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 16.7,
-    "max": 40.0,
-    "detail": "modelo 55.7% vs equilibrio 52.4% (+3.3 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 10.8,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.38"
-   },
-   {
-    "check": "minutos",
-    "points": 1.6,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 7.5"
-   },
-   {
-    "check": "rival",
-    "points": 8.3,
-    "max": 15.0,
-    "detail": "factor rival = 1.01"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "ATL",
-  "opp": "CHI",
-  "projection": {
-   "mean": 13.44,
-   "sd": 6.54
+   "mean": 17.15,
+   "sd": 7.13
   },
   "line_source": "proxy",
   "odds": {
@@ -5223,10 +3558,10 @@
   "stat": "PTS",
   "line": 3.5,
   "side": "UNDER",
-  "p_model": 0.5516,
+  "p_model": 0.5514,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 2.78,
+  "edge_pp": 2.76,
   "market_margin": 0.0476,
   "score": 43,
   "verdict": "EVITAR",
@@ -5234,9 +3569,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 13.9,
+    "points": 13.8,
     "max": 40.0,
-    "detail": "modelo 55.2% vs equilibrio 52.4% (+2.8 pp)"
+    "detail": "modelo 55.1% vs equilibrio 52.4% (+2.8 pp)"
    },
    {
     "check": "estabilidad",
@@ -5252,7 +3587,7 @@
    },
    {
     "check": "rival",
-    "points": 7.4,
+    "points": 7.3,
     "max": 15.0,
     "detail": "factor rival = 1.00"
    },
@@ -5269,7 +3604,7 @@
   "opp": "POR",
   "projection": {
    "mean": 2.99,
-   "sd": 3.93
+   "sd": 3.95
   },
   "line_source": "proxy",
   "odds": {
@@ -5282,10 +3617,10 @@
   "stat": "PTS",
   "line": 34.5,
   "side": "OVER",
-  "p_model": 0.5042,
+  "p_model": 0.5047,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": -1.96,
+  "edge_pp": -1.92,
   "market_margin": 0.0476,
   "score": 42,
   "verdict": "EVITAR",
@@ -5297,7 +3632,7 @@
     "check": "ventaja",
     "points": 0.0,
     "max": 40.0,
-    "detail": "modelo 50.4% vs equilibrio 52.4% (-2.0 pp)"
+    "detail": "modelo 50.5% vs equilibrio 52.4% (-1.9 pp)"
    },
    {
     "check": "estabilidad",
@@ -5329,8 +3664,8 @@
   "team": "LAL",
   "opp": "HOU",
   "projection": {
-   "mean": 34.6,
-   "sd": 9.53
+   "mean": 34.61,
+   "sd": 9.43
   },
   "line_source": "proxy",
   "odds": {
@@ -5343,10 +3678,10 @@
   "stat": "PTS",
   "line": 15.5,
   "side": "UNDER",
-  "p_model": 0.5705,
+  "p_model": 0.5709,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 4.67,
+  "edge_pp": 4.71,
   "market_margin": 0.0476,
   "score": 42,
   "verdict": "EVITAR",
@@ -5354,9 +3689,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 23.3,
+    "points": 23.5,
     "max": 40.0,
-    "detail": "modelo 57.0% vs equilibrio 52.4% (+4.7 pp)"
+    "detail": "modelo 57.1% vs equilibrio 52.4% (+4.7 pp)"
    },
    {
     "check": "estabilidad",
@@ -5389,66 +3724,7 @@
   "opp": "HOU",
   "projection": {
    "mean": 14.31,
-   "sd": 6.7
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Kingston Flemings",
-  "stat": "PTS",
-  "line": 12.5,
-  "side": "UNDER",
-  "p_model": 0.5447,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 2.09,
-  "market_margin": 0.0476,
-  "score": 42,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 10.5,
-    "max": 40.0,
-    "detail": "modelo 54.5% vs equilibrio 52.4% (+2.1 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 10.1,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.40"
-   },
-   {
-    "check": "minutos",
-    "points": 10.7,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 4.4"
-   },
-   {
-    "check": "rival",
-    "points": 6.7,
-    "max": 15.0,
-    "detail": "factor rival = 1.01"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "ATL",
-  "opp": "CHI",
-  "projection": {
-   "mean": 11.8,
-   "sd": 6.23
+   "sd": 6.66
   },
   "line_source": "proxy",
   "odds": {
@@ -5461,10 +3737,10 @@
   "stat": "PTS",
   "line": 11.5,
   "side": "UNDER",
-  "p_model": 0.5408,
+  "p_model": 0.5404,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 1.7,
+  "edge_pp": 1.65,
   "market_margin": 0.0476,
   "score": 42,
   "verdict": "EVITAR",
@@ -5472,9 +3748,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 8.5,
+    "points": 8.3,
     "max": 40.0,
-    "detail": "modelo 54.1% vs equilibrio 52.4% (+1.7 pp)"
+    "detail": "modelo 54.0% vs equilibrio 52.4% (+1.7 pp)"
    },
    {
     "check": "estabilidad",
@@ -5506,8 +3782,8 @@
   "team": "MIA",
   "opp": "DAL",
   "projection": {
-   "mean": 10.88,
-   "sd": 6.05
+   "mean": 10.89,
+   "sd": 6.02
   },
   "line_source": "proxy",
   "odds": {
@@ -5579,10 +3855,10 @@
   "stat": "PTS",
   "line": 7.5,
   "side": "UNDER",
-  "p_model": 0.5592,
+  "p_model": 0.5593,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 3.54,
+  "edge_pp": 3.55,
   "market_margin": 0.0476,
   "score": 42,
   "verdict": "EVITAR",
@@ -5590,9 +3866,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 17.7,
+    "points": 17.8,
     "max": 40.0,
-    "detail": "modelo 55.9% vs equilibrio 52.4% (+3.5 pp)"
+    "detail": "modelo 55.9% vs equilibrio 52.4% (+3.6 pp)"
    },
    {
     "check": "estabilidad",
@@ -5625,7 +3901,7 @@
   "opp": "DAL",
   "projection": {
    "mean": 6.74,
-   "sd": 5.1
+   "sd": 5.09
   },
   "line_source": "proxy",
   "odds": {
@@ -5638,10 +3914,10 @@
   "stat": "PTS",
   "line": 24.5,
   "side": "OVER",
-  "p_model": 0.5182,
+  "p_model": 0.5189,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": -0.56,
+  "edge_pp": -0.5,
   "market_margin": 0.0476,
   "score": 41,
   "verdict": "EVITAR",
@@ -5653,7 +3929,7 @@
     "check": "ventaja",
     "points": 0.0,
     "max": 40.0,
-    "detail": "modelo 51.8% vs equilibrio 52.4% (-0.6 pp)"
+    "detail": "modelo 51.9% vs equilibrio 52.4% (-0.5 pp)"
    },
    {
     "check": "estabilidad",
@@ -5685,8 +3961,8 @@
   "team": "HOU",
   "opp": "LAL",
   "projection": {
-   "mean": 24.88,
-   "sd": 8.32
+   "mean": 24.89,
+   "sd": 8.25
   },
   "line_source": "proxy",
   "odds": {
@@ -5699,10 +3975,10 @@
   "stat": "PTS",
   "line": 20.5,
   "side": "UNDER",
-  "p_model": 0.5266,
+  "p_model": 0.5269,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 0.28,
+  "edge_pp": 0.3,
   "market_margin": 0.0476,
   "score": 41,
   "verdict": "EVITAR",
@@ -5710,7 +3986,7 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 1.4,
+    "points": 1.5,
     "max": 40.0,
     "detail": "modelo 52.7% vs equilibrio 52.4% (+0.3 pp)"
    },
@@ -5745,7 +4021,7 @@
   "opp": "SAC",
   "projection": {
    "mean": 19.99,
-   "sd": 7.63
+   "sd": 7.57
   },
   "line_source": "proxy",
   "odds": {
@@ -5806,7 +4082,7 @@
   "opp": "DAL",
   "projection": {
    "mean": 12.47,
-   "sd": 6.36
+   "sd": 6.33
   },
   "line_source": "proxy",
   "odds": {
@@ -5819,7 +4095,7 @@
   "stat": "PTS",
   "line": 12.5,
   "side": "UNDER",
-  "p_model": 0.5088,
+  "p_model": 0.5089,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
   "edge_pp": -1.5,
@@ -5867,7 +4143,7 @@
   "opp": "LAL",
   "projection": {
    "mean": 12.36,
-   "sd": 6.34
+   "sd": 6.31
   },
   "line_source": "proxy",
   "odds": {
@@ -5880,10 +4156,10 @@
   "stat": "PTS",
   "line": 10.5,
   "side": "OVER",
-  "p_model": 0.5469,
+  "p_model": 0.5471,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 2.31,
+  "edge_pp": 2.32,
   "market_margin": 0.0476,
   "score": 41,
   "verdict": "EVITAR",
@@ -5891,7 +4167,7 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 11.5,
+    "points": 11.6,
     "max": 40.0,
     "detail": "modelo 54.7% vs equilibrio 52.4% (+2.3 pp)"
    },
@@ -5926,243 +4202,7 @@
   "opp": "DAL",
   "projection": {
    "mean": 11.22,
-   "sd": 6.11
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Wendell Carter Jr.",
-  "stat": "PTS",
-  "line": 10.5,
-  "side": "UNDER",
-  "p_model": 0.5264,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 0.26,
-  "market_margin": 0.0476,
-  "score": 41,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 1.3,
-    "max": 40.0,
-    "detail": "modelo 52.6% vs equilibrio 52.4% (+0.3 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 11.2,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.38"
-   },
-   {
-    "check": "minutos",
-    "points": 9.4,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 4.9"
-   },
-   {
-    "check": "rival",
-    "points": 13.1,
-    "max": 15.0,
-    "detail": "factor rival = 0.94"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "ORL",
-  "opp": "CHA",
-  "projection": {
-   "mean": 10.11,
-   "sd": 5.88
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Isaac Okoro",
-  "stat": "PTS",
-  "line": 8.5,
-  "side": "UNDER",
-  "p_model": 0.5619,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 3.81,
-  "market_margin": 0.0476,
-  "score": 41,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 19.0,
-    "max": 40.0,
-    "detail": "modelo 56.2% vs equilibrio 52.4% (+3.8 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.70"
-   },
-   {
-    "check": "minutos",
-    "points": 9.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 5.0"
-   },
-   {
-    "check": "rival",
-    "points": 8.1,
-    "max": 15.0,
-    "detail": "factor rival = 0.99"
-   },
-   {
-    "check": "contexto",
-    "points": 5.0,
-    "max": 10.0,
-    "detail": "descanso 3 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "CHI",
-  "opp": "ATL",
-  "projection": {
-   "mean": 7.67,
-   "sd": 5.33
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "T.J. McConnell",
-  "stat": "PTS",
-  "line": 7.5,
-  "side": "OVER",
-  "p_model": 0.5296,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 0.58,
-  "market_margin": 0.0476,
-  "score": 41,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 2.9,
-    "max": 40.0,
-    "detail": "modelo 53.0% vs equilibrio 52.4% (+0.6 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 4.8,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.50"
-   },
-   {
-    "check": "minutos",
-    "points": 15.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 2.8"
-   },
-   {
-    "check": "rival",
-    "points": 11.9,
-    "max": 15.0,
-    "detail": "factor rival = 1.05"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "IND",
-  "opp": "LAC",
-  "projection": {
-   "mean": 7.9,
-   "sd": 5.39
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Nickeil Alexander-Walker",
-  "stat": "PTS",
-  "line": 19.5,
-  "side": "UNDER",
-  "p_model": 0.5283,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 0.45,
-  "market_margin": 0.0476,
-  "score": 40,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 2.2,
-    "max": 40.0,
-    "detail": "modelo 52.8% vs equilibrio 52.4% (+0.4 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 12.2,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.36"
-   },
-   {
-    "check": "minutos",
-    "points": 15.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 2.9"
-   },
-   {
-    "check": "rival",
-    "points": 6.7,
-    "max": 15.0,
-    "detail": "factor rival = 1.01"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "ATL",
-  "opp": "CHI",
-  "projection": {
-   "mean": 18.97,
-   "sd": 7.47
+   "sd": 6.09
   },
   "line_source": "proxy",
   "odds": {
@@ -6223,66 +4263,7 @@
   "opp": "MEM",
   "projection": {
    "mean": 9.33,
-   "sd": 5.71
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Norman Powell",
-  "stat": "PTS",
-  "line": 20.5,
-  "side": "OVER",
-  "p_model": 0.5402,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 1.64,
-  "market_margin": 0.0476,
-  "score": 38,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 8.2,
-    "max": 40.0,
-    "detail": "modelo 54.0% vs equilibrio 52.4% (+1.6 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 7.6,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.45"
-   },
-   {
-    "check": "minutos",
-    "points": 10.7,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 4.4"
-   },
-   {
-    "check": "rival",
-    "points": 6.9,
-    "max": 15.0,
-    "detail": "factor rival = 0.99"
-   },
-   {
-    "check": "contexto",
-    "points": 5.0,
-    "max": 10.0,
-    "detail": "descanso 3 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "CHI",
-  "opp": "ATL",
-  "projection": {
-   "mean": 21.29,
-   "sd": 7.82
+   "sd": 5.7
   },
   "line_source": "proxy",
   "odds": {
@@ -6295,10 +4276,10 @@
   "stat": "PTS",
   "line": 14.5,
   "side": "UNDER",
-  "p_model": 0.5434,
+  "p_model": 0.5436,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 1.96,
+  "edge_pp": 1.98,
   "market_margin": 0.0476,
   "score": 38,
   "verdict": "EVITAR",
@@ -6306,9 +4287,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 9.8,
+    "points": 9.9,
     "max": 40.0,
-    "detail": "modelo 54.3% vs equilibrio 52.4% (+2.0 pp)"
+    "detail": "modelo 54.4% vs equilibrio 52.4% (+2.0 pp)"
    },
    {
     "check": "estabilidad",
@@ -6341,7 +4322,125 @@
   "opp": "LAL",
   "projection": {
    "mean": 13.78,
-   "sd": 6.6
+   "sd": 6.57
+  },
+  "line_source": "proxy",
+  "odds": {
+   "over": -110,
+   "under": -110
+  }
+ },
+ {
+  "player": "Alex Caruso",
+  "stat": "PTS",
+  "line": 10.5,
+  "side": "UNDER",
+  "p_model": 0.5806,
+  "p_market_novig": 0.5,
+  "p_breakeven": 0.5238,
+  "edge_pp": 5.68,
+  "market_margin": 0.0476,
+  "score": 38,
+  "verdict": "EVITAR",
+  "flags": [],
+  "checks": [
+   {
+    "check": "ventaja",
+    "points": 28.4,
+    "max": 40.0,
+    "detail": "modelo 58.1% vs equilibrio 52.4% (+5.7 pp)"
+   },
+   {
+    "check": "estabilidad",
+    "points": 5.1,
+    "max": 20.0,
+    "detail": "CV últimos 10 = 0.50"
+   },
+   {
+    "check": "minutos",
+    "points": 0.0,
+    "max": 15.0,
+    "detail": "desv. minutos últimos 10 = 8.3"
+   },
+   {
+    "check": "rival",
+    "points": 0.1,
+    "max": 15.0,
+    "detail": "factor rival = 1.08"
+   },
+   {
+    "check": "contexto",
+    "points": 4.0,
+    "max": 10.0,
+    "detail": "descanso 2 d, local"
+   }
+  ],
+  "kelly_quarter_pct": 0.0,
+  "version": "0.2.0",
+  "team": "OKC",
+  "opp": "MIL",
+  "projection": {
+   "mean": 9.34,
+   "sd": 5.7
+  },
+  "line_source": "proxy",
+  "odds": {
+   "over": -110,
+   "under": -110
+  }
+ },
+ {
+  "player": "Julian Champagnie",
+  "stat": "PTS",
+  "line": 9.5,
+  "side": "OVER",
+  "p_model": 0.5546,
+  "p_market_novig": 0.5,
+  "p_breakeven": 0.5238,
+  "edge_pp": 3.08,
+  "market_margin": 0.0476,
+  "score": 38,
+  "verdict": "EVITAR",
+  "flags": [],
+  "checks": [
+   {
+    "check": "ventaja",
+    "points": 15.4,
+    "max": 40.0,
+    "detail": "modelo 55.5% vs equilibrio 52.4% (+3.1 pp)"
+   },
+   {
+    "check": "estabilidad",
+    "points": 0.0,
+    "max": 20.0,
+    "detail": "CV últimos 10 = 0.66"
+   },
+   {
+    "check": "minutos",
+    "points": 13.8,
+    "max": 15.0,
+    "detail": "desv. minutos últimos 10 = 3.4"
+   },
+   {
+    "check": "rival",
+    "points": 4.4,
+    "max": 15.0,
+    "detail": "factor rival = 0.97"
+   },
+   {
+    "check": "contexto",
+    "points": 4.0,
+    "max": 10.0,
+    "detail": "descanso 2 d, visitante"
+   }
+  ],
+  "kelly_quarter_pct": 0.0,
+  "version": "0.2.0",
+  "team": "SAS",
+  "opp": "MEM",
+  "projection": {
+   "mean": 10.31,
+   "sd": 5.9
   },
   "line_source": "proxy",
   "odds": {
@@ -6354,7 +4453,7 @@
   "stat": "PTS",
   "line": 8.5,
   "side": "UNDER",
-  "p_model": 0.5459,
+  "p_model": 0.546,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
   "edge_pp": 2.21,
@@ -6365,7 +4464,7 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 11.0,
+    "points": 11.1,
     "max": 40.0,
     "detail": "modelo 54.6% vs equilibrio 52.4% (+2.2 pp)"
    },
@@ -6400,125 +4499,7 @@
   "opp": "SAS",
   "projection": {
    "mean": 7.88,
-   "sd": 5.38
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Jock Landale",
-  "stat": "PTS",
-  "line": 8.5,
-  "side": "UNDER",
-  "p_model": 0.5657,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 4.19,
-  "market_margin": 0.0476,
-  "score": 38,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 20.9,
-    "max": 40.0,
-    "detail": "modelo 56.6% vs equilibrio 52.4% (+4.2 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.70"
-   },
-   {
-    "check": "minutos",
-    "points": 6.2,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 5.9"
-   },
-   {
-    "check": "rival",
-    "points": 6.7,
-    "max": 15.0,
-    "detail": "factor rival = 1.01"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "ATL",
-  "opp": "CHI",
-  "projection": {
-   "mean": 7.62,
-   "sd": 5.32
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Naz Reid",
-  "stat": "PTS",
-  "line": 17.5,
-  "side": "OVER",
-  "p_model": 0.5496,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 2.58,
-  "market_margin": 0.0476,
-  "score": 37,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 12.9,
-    "max": 40.0,
-    "detail": "modelo 55.0% vs equilibrio 52.4% (+2.6 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 3.9,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.52"
-   },
-   {
-    "check": "minutos",
-    "points": 13.5,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 3.5"
-   },
-   {
-    "check": "rival",
-    "points": 0.6,
-    "max": 15.0,
-    "detail": "factor rival = 0.93"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "CHA",
-  "opp": "ORL",
-  "projection": {
-   "mean": 18.42,
-   "sd": 7.38
+   "sd": 5.37
   },
   "line_source": "proxy",
   "odds": {
@@ -6531,10 +4512,10 @@
   "stat": "PTS",
   "line": 15.5,
   "side": "UNDER",
-  "p_model": 0.5506,
+  "p_model": 0.5503,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 2.68,
+  "edge_pp": 2.65,
   "market_margin": 0.0476,
   "score": 37,
   "verdict": "EVITAR",
@@ -6542,9 +4523,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 13.4,
+    "points": 13.3,
     "max": 40.0,
-    "detail": "modelo 55.1% vs equilibrio 52.4% (+2.7 pp)"
+    "detail": "modelo 55.0% vs equilibrio 52.4% (+2.7 pp)"
    },
    {
     "check": "estabilidad",
@@ -6576,8 +4557,8 @@
   "team": "HOU",
   "opp": "LAL",
   "projection": {
-   "mean": 14.64,
-   "sd": 6.76
+   "mean": 14.65,
+   "sd": 6.72
   },
   "line_source": "proxy",
   "odds": {
@@ -6593,19 +4574,17 @@
   "p_model": 0.5238,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": -0.0,
+  "edge_pp": 0.0,
   "market_margin": 0.0476,
   "score": 37,
   "verdict": "EVITAR",
-  "flags": [
-   "SIN_VENTAJA"
-  ],
+  "flags": [],
   "checks": [
    {
     "check": "ventaja",
     "points": 0.0,
     "max": 40.0,
-    "detail": "modelo 52.4% vs equilibrio 52.4% (-0.0 pp)"
+    "detail": "modelo 52.4% vs equilibrio 52.4% (+0.0 pp)"
    },
    {
     "check": "estabilidad",
@@ -6638,125 +4617,7 @@
   "opp": "HOU",
   "projection": {
    "mean": 10.86,
-   "sd": 6.04
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Alex Caruso",
-  "stat": "PTS",
-  "line": 10.5,
-  "side": "UNDER",
-  "p_model": 0.5804,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 5.65,
-  "market_margin": 0.0476,
-  "score": 37,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 28.3,
-    "max": 40.0,
-    "detail": "modelo 58.0% vs equilibrio 52.4% (+5.7 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 5.1,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.50"
-   },
-   {
-    "check": "minutos",
-    "points": 0.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 8.3"
-   },
-   {
-    "check": "rival",
-    "points": 0.1,
-    "max": 15.0,
-    "detail": "factor rival = 1.08"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "OKC",
-  "opp": "MIL",
-  "projection": {
-   "mean": 9.34,
-   "sd": 5.72
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Julian Champagnie",
-  "stat": "PTS",
-  "line": 9.5,
-  "side": "OVER",
-  "p_model": 0.5543,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 3.05,
-  "market_margin": 0.0476,
-  "score": 37,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 15.3,
-    "max": 40.0,
-    "detail": "modelo 55.4% vs equilibrio 52.4% (+3.1 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.66"
-   },
-   {
-    "check": "minutos",
-    "points": 13.8,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 3.4"
-   },
-   {
-    "check": "rival",
-    "points": 4.4,
-    "max": 15.0,
-    "detail": "factor rival = 0.97"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "SAS",
-  "opp": "MEM",
-  "projection": {
-   "mean": 10.31,
-   "sd": 5.93
+   "sd": 6.02
   },
   "line_source": "proxy",
   "odds": {
@@ -6769,10 +4630,10 @@
   "stat": "PTS",
   "line": 8.5,
   "side": "OVER",
-  "p_model": 0.5469,
+  "p_model": 0.5471,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 2.31,
+  "edge_pp": 2.33,
   "market_margin": 0.0476,
   "score": 37,
   "verdict": "EVITAR",
@@ -6780,7 +4641,7 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 11.6,
+    "points": 11.7,
     "max": 40.0,
     "detail": "modelo 54.7% vs equilibrio 52.4% (+2.3 pp)"
    },
@@ -6815,7 +4676,7 @@
   "opp": "SAC",
   "projection": {
    "mean": 9.17,
-   "sd": 5.68
+   "sd": 5.66
   },
   "line_source": "proxy",
   "odds": {
@@ -6824,59 +4685,57 @@
   }
  },
  {
-  "player": "Onyeka Okongwu",
+  "player": "VJ Edgecombe",
   "stat": "PTS",
-  "line": 18.5,
+  "line": 13.5,
   "side": "OVER",
-  "p_model": 0.5038,
+  "p_model": 0.5278,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": -2.0,
+  "edge_pp": 0.4,
   "market_margin": 0.0476,
-  "score": 36,
+  "score": 35,
   "verdict": "EVITAR",
-  "flags": [
-   "SIN_VENTAJA"
-  ],
+  "flags": [],
   "checks": [
    {
     "check": "ventaja",
-    "points": 0.0,
+    "points": 2.0,
     "max": 40.0,
-    "detail": "modelo 50.4% vs equilibrio 52.4% (-2.0 pp)"
+    "detail": "modelo 52.8% vs equilibrio 52.4% (+0.4 pp)"
    },
    {
     "check": "estabilidad",
-    "points": 11.4,
+    "points": 3.8,
     "max": 20.0,
-    "detail": "CV últimos 10 = 0.37"
+    "detail": "CV últimos 10 = 0.52"
    },
    {
     "check": "minutos",
-    "points": 10.6,
+    "points": 12.8,
     "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 4.5"
+    "detail": "desv. minutos últimos 10 = 3.7"
    },
    {
     "check": "rival",
-    "points": 8.3,
+    "points": 12.0,
     "max": 15.0,
-    "detail": "factor rival = 1.01"
+    "detail": "factor rival = 1.05"
    },
    {
     "check": "contexto",
-    "points": 6.0,
+    "points": 4.0,
     "max": 10.0,
-    "detail": "descanso 2 d, local"
+    "detail": "descanso 2 d, visitante"
    }
   ],
   "kelly_quarter_pct": 0.0,
   "version": "0.2.0",
-  "team": "ATL",
-  "opp": "CHI",
+  "team": "PHI",
+  "opp": "SAC",
   "projection": {
-   "mean": 18.57,
-   "sd": 7.41
+   "mean": 13.96,
+   "sd": 6.6
   },
   "line_source": "proxy",
   "odds": {
@@ -6889,10 +4748,10 @@
   "stat": "PTS",
   "line": 9.5,
   "side": "OVER",
-  "p_model": 0.5246,
+  "p_model": 0.5247,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 0.08,
+  "edge_pp": 0.09,
   "market_margin": 0.0476,
   "score": 35,
   "verdict": "EVITAR",
@@ -6935,66 +4794,7 @@
   "opp": "HOU",
   "projection": {
    "mean": 9.86,
-   "sd": 5.83
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Goga Bitadze",
-  "stat": "PTS",
-  "line": 7.5,
-  "side": "UNDER",
-  "p_model": 0.5291,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 0.53,
-  "market_margin": 0.0476,
-  "score": 35,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 2.7,
-    "max": 40.0,
-    "detail": "modelo 52.9% vs equilibrio 52.4% (+0.5 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 3.6,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.53"
-   },
-   {
-    "check": "minutos",
-    "points": 9.4,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 4.9"
-   },
-   {
-    "check": "rival",
-    "points": 13.1,
-    "max": 15.0,
-    "detail": "factor rival = 0.94"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "ORL",
-  "opp": "CHA",
-  "projection": {
-   "mean": 7.12,
-   "sd": 5.2
+   "sd": 5.81
   },
   "line_source": "proxy",
   "odds": {
@@ -7064,77 +4864,16 @@
   }
  },
  {
-  "player": "Aaron Nesmith",
+  "player": "Kel'el Ware",
   "stat": "PTS",
-  "line": 19.5,
-  "side": "UNDER",
-  "p_model": 0.5058,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": -1.8,
-  "market_margin": 0.0476,
-  "score": 34,
-  "verdict": "EVITAR",
-  "flags": [
-   "SIN_VENTAJA"
-  ],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 0.0,
-    "max": 40.0,
-    "detail": "modelo 50.6% vs equilibrio 52.4% (-1.8 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 13.5,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.33"
-   },
-   {
-    "check": "minutos",
-    "points": 13.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 3.7"
-   },
-   {
-    "check": "rival",
-    "points": 3.1,
-    "max": 15.0,
-    "detail": "factor rival = 1.05"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "IND",
-  "opp": "LAC",
-  "projection": {
-   "mean": 19.39,
-   "sd": 7.53
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "VJ Edgecombe",
-  "stat": "PTS",
-  "line": 13.5,
+  "line": 14.5,
   "side": "OVER",
   "p_model": 0.5271,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 0.32,
+  "edge_pp": 0.33,
   "market_margin": 0.0476,
-  "score": 34,
+  "score": 33,
   "verdict": "EVITAR",
   "flags": [],
   "checks": [
@@ -7143,124 +4882,6 @@
     "points": 1.6,
     "max": 40.0,
     "detail": "modelo 52.7% vs equilibrio 52.4% (+0.3 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 3.8,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.52"
-   },
-   {
-    "check": "minutos",
-    "points": 12.8,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 3.7"
-   },
-   {
-    "check": "rival",
-    "points": 12.0,
-    "max": 15.0,
-    "detail": "factor rival = 1.05"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "PHI",
-  "opp": "SAC",
-  "projection": {
-   "mean": 13.95,
-   "sd": 6.63
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Ivica Zubac",
-  "stat": "PTS",
-  "line": 14.5,
-  "side": "UNDER",
-  "p_model": 0.5331,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 0.92,
-  "market_margin": 0.0476,
-  "score": 33,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 4.6,
-    "max": 40.0,
-    "detail": "modelo 53.3% vs equilibrio 52.4% (+0.9 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 10.3,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.39"
-   },
-   {
-    "check": "minutos",
-    "points": 11.1,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 4.3"
-   },
-   {
-    "check": "rival",
-    "points": 3.1,
-    "max": 15.0,
-    "detail": "factor rival = 1.05"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "IND",
-  "opp": "LAC",
-  "projection": {
-   "mean": 13.95,
-   "sd": 6.63
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Kel'el Ware",
-  "stat": "PTS",
-  "line": 14.5,
-  "side": "OVER",
-  "p_model": 0.5263,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 0.25,
-  "market_margin": 0.0476,
-  "score": 33,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 1.3,
-    "max": 40.0,
-    "detail": "modelo 52.6% vs equilibrio 52.4% (+0.3 pp)"
    },
    {
     "check": "estabilidad",
@@ -7292,8 +4913,8 @@
   "team": "MIL",
   "opp": "OKC",
   "projection": {
-   "mean": 14.95,
-   "sd": 6.81
+   "mean": 14.96,
+   "sd": 6.77
   },
   "line_source": "proxy",
   "odds": {
@@ -7306,10 +4927,10 @@
   "stat": "PTS",
   "line": 13.5,
   "side": "OVER",
-  "p_model": 0.5493,
+  "p_model": 0.5496,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 2.55,
+  "edge_pp": 2.58,
   "market_margin": 0.0476,
   "score": 33,
   "verdict": "EVITAR",
@@ -7317,9 +4938,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 12.7,
+    "points": 12.9,
     "max": 40.0,
-    "detail": "modelo 54.9% vs equilibrio 52.4% (+2.5 pp)"
+    "detail": "modelo 55.0% vs equilibrio 52.4% (+2.6 pp)"
    },
    {
     "check": "estabilidad",
@@ -7352,7 +4973,7 @@
   "opp": "OKC",
   "projection": {
    "mean": 14.33,
-   "sd": 6.7
+   "sd": 6.66
   },
   "line_source": "proxy",
   "odds": {
@@ -7365,10 +4986,10 @@
   "stat": "PTS",
   "line": 7.5,
   "side": "UNDER",
-  "p_model": 0.5229,
+  "p_model": 0.5222,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": -0.09,
+  "edge_pp": -0.16,
   "market_margin": 0.0476,
   "score": 33,
   "verdict": "EVITAR",
@@ -7380,7 +5001,7 @@
     "check": "ventaja",
     "points": 0.0,
     "max": 40.0,
-    "detail": "modelo 52.3% vs equilibrio 52.4% (-0.1 pp)"
+    "detail": "modelo 52.2% vs equilibrio 52.4% (-0.2 pp)"
    },
    {
     "check": "estabilidad",
@@ -7412,187 +5033,8 @@
   "team": "MEM",
   "opp": "SAS",
   "projection": {
-   "mean": 7.2,
-   "sd": 5.22
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Brandon Miller",
-  "stat": "PTS",
-  "line": 20.5,
-  "side": "UNDER",
-  "p_model": 0.5062,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": -1.76,
-  "market_margin": 0.0476,
-  "score": 32,
-  "verdict": "EVITAR",
-  "flags": [
-   "SIN_VENTAJA"
-  ],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 0.0,
-    "max": 40.0,
-    "detail": "modelo 50.6% vs equilibrio 52.4% (-1.8 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 8.5,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.43"
-   },
-   {
-    "check": "minutos",
-    "points": 5.3,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 6.2"
-   },
-   {
-    "check": "rival",
-    "points": 14.4,
-    "max": 15.0,
-    "detail": "factor rival = 0.93"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "CHA",
-  "opp": "ORL",
-  "projection": {
-   "mean": 20.38,
-   "sd": 7.68
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Kelly Oubre Jr.",
-  "stat": "PTS",
-  "line": 14.5,
-  "side": "UNDER",
-  "p_model": 0.5379,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 1.41,
-  "market_margin": 0.0476,
-  "score": 32,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 7.0,
-    "max": 40.0,
-    "detail": "modelo 53.8% vs equilibrio 52.4% (+1.4 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 3.1,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.54"
-   },
-   {
-    "check": "minutos",
-    "points": 15.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 2.9"
-   },
-   {
-    "check": "rival",
-    "points": 3.1,
-    "max": 15.0,
-    "detail": "factor rival = 1.05"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "IND",
-  "opp": "LAC",
-  "projection": {
-   "mean": 13.87,
-   "sd": 6.62
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Tristan da Silva",
-  "stat": "PTS",
-  "line": 12.5,
-  "side": "OVER",
-  "p_model": 0.5266,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 0.28,
-  "market_margin": 0.0476,
-  "score": 32,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 1.4,
-    "max": 40.0,
-    "detail": "modelo 52.7% vs equilibrio 52.4% (+0.3 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 13.1,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.34"
-   },
-   {
-    "check": "minutos",
-    "points": 11.4,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 4.2"
-   },
-   {
-    "check": "rival",
-    "points": 1.9,
-    "max": 15.0,
-    "detail": "factor rival = 0.94"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "ORL",
-  "opp": "CHA",
-  "projection": {
-   "mean": 12.93,
-   "sd": 6.45
+   "mean": 7.21,
+   "sd": 5.21
   },
   "line_source": "proxy",
   "odds": {
@@ -7605,10 +5047,10 @@
   "stat": "PTS",
   "line": 12.5,
   "side": "UNDER",
-  "p_model": 0.5222,
+  "p_model": 0.5223,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": -0.17,
+  "edge_pp": -0.16,
   "market_margin": 0.0476,
   "score": 32,
   "verdict": "EVITAR",
@@ -7636,7 +5078,7 @@
    },
    {
     "check": "rival",
-    "points": 7.4,
+    "points": 7.3,
     "max": 15.0,
     "detail": "factor rival = 1.00"
    },
@@ -7653,7 +5095,7 @@
   "opp": "POR",
   "projection": {
    "mean": 12.15,
-   "sd": 6.3
+   "sd": 6.27
   },
   "line_source": "proxy",
   "odds": {
@@ -7666,7 +5108,7 @@
   "stat": "PTS",
   "line": 11.5,
   "side": "UNDER",
-  "p_model": 0.5045,
+  "p_model": 0.5046,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
   "edge_pp": -1.93,
@@ -7714,7 +5156,7 @@
   "opp": "BKN",
   "projection": {
    "mean": 11.43,
-   "sd": 6.16
+   "sd": 6.13
   },
   "line_source": "proxy",
   "odds": {
@@ -7815,7 +5257,7 @@
    },
    {
     "check": "rival",
-    "points": 7.4,
+    "points": 7.3,
     "max": 15.0,
     "detail": "factor rival = 1.00"
    },
@@ -7845,10 +5287,10 @@
   "stat": "PTS",
   "line": 4.5,
   "side": "OVER",
-  "p_model": 0.5539,
+  "p_model": 0.5538,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 3.01,
+  "edge_pp": 3.0,
   "market_margin": 0.0476,
   "score": 32,
   "verdict": "EVITAR",
@@ -7874,7 +5316,7 @@
    },
    {
     "check": "rival",
-    "points": 7.6,
+    "points": 7.7,
     "max": 15.0,
     "detail": "factor rival = 1.00"
    },
@@ -7891,7 +5333,7 @@
   "opp": "POR",
   "projection": {
    "mean": 5.13,
-   "sd": 4.65
+   "sd": 4.66
   },
   "line_source": "proxy",
   "odds": {
@@ -7904,10 +5346,10 @@
   "stat": "PTS",
   "line": 4.5,
   "side": "UNDER",
-  "p_model": 0.5648,
+  "p_model": 0.5646,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 4.1,
+  "edge_pp": 4.08,
   "market_margin": 0.0476,
   "score": 32,
   "verdict": "EVITAR",
@@ -7915,7 +5357,7 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 20.5,
+    "points": 20.4,
     "max": 40.0,
     "detail": "modelo 56.5% vs equilibrio 52.4% (+4.1 pp)"
    },
@@ -7950,7 +5392,7 @@
   "opp": "SAC",
   "projection": {
    "mean": 3.81,
-   "sd": 4.23
+   "sd": 4.24
   },
   "line_source": "proxy",
   "odds": {
@@ -7963,10 +5405,10 @@
   "stat": "PTS",
   "line": 10.5,
   "side": "OVER",
-  "p_model": 0.545,
+  "p_model": 0.5458,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 2.11,
+  "edge_pp": 2.2,
   "market_margin": 0.0476,
   "score": 31,
   "verdict": "EVITAR",
@@ -7974,9 +5416,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 10.6,
+    "points": 11.0,
     "max": 40.0,
-    "detail": "modelo 54.5% vs equilibrio 52.4% (+2.1 pp)"
+    "detail": "modelo 54.6% vs equilibrio 52.4% (+2.2 pp)"
    },
    {
     "check": "estabilidad",
@@ -8008,8 +5450,8 @@
   "team": "DAL",
   "opp": "MIA",
   "projection": {
-   "mean": 11.19,
-   "sd": 6.11
+   "mean": 11.2,
+   "sd": 6.08
   },
   "line_source": "proxy",
   "odds": {
@@ -8022,10 +5464,10 @@
   "stat": "PTS",
   "line": 7.5,
   "side": "OVER",
-  "p_model": 0.5411,
+  "p_model": 0.5419,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 1.73,
+  "edge_pp": 1.81,
   "market_margin": 0.0476,
   "score": 31,
   "verdict": "EVITAR",
@@ -8033,9 +5475,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 8.6,
+    "points": 9.0,
     "max": 40.0,
-    "detail": "modelo 54.1% vs equilibrio 52.4% (+1.7 pp)"
+    "detail": "modelo 54.2% vs equilibrio 52.4% (+1.8 pp)"
    },
    {
     "check": "estabilidad",
@@ -8067,8 +5509,8 @@
   "team": "SAC",
   "opp": "PHI",
   "projection": {
-   "mean": 8.06,
-   "sd": 5.43
+   "mean": 8.07,
+   "sd": 5.42
   },
   "line_source": "proxy",
   "odds": {
@@ -8129,7 +5571,7 @@
   "opp": "HOU",
   "projection": {
    "mean": 6.5,
-   "sd": 5.04
+   "sd": 5.03
   },
   "line_source": "proxy",
   "odds": {
@@ -8142,10 +5584,10 @@
   "stat": "PTS",
   "line": 20.5,
   "side": "UNDER",
-  "p_model": 0.5277,
+  "p_model": 0.5274,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 0.39,
+  "edge_pp": 0.36,
   "market_margin": 0.0476,
   "score": 30,
   "verdict": "EVITAR",
@@ -8153,9 +5595,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 2.0,
+    "points": 1.8,
     "max": 40.0,
-    "detail": "modelo 52.8% vs equilibrio 52.4% (+0.4 pp)"
+    "detail": "modelo 52.7% vs equilibrio 52.4% (+0.4 pp)"
    },
    {
     "check": "estabilidad",
@@ -8187,67 +5629,8 @@
   "team": "POR",
   "opp": "BKN",
   "projection": {
-   "mean": 19.97,
-   "sd": 7.62
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Quenton Jackson",
-  "stat": "PTS",
-  "line": 8.5,
-  "side": "OVER",
-  "p_model": 0.5263,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 0.25,
-  "market_margin": 0.0476,
-  "score": 30,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 1.2,
-    "max": 40.0,
-    "detail": "modelo 52.6% vs equilibrio 52.4% (+0.2 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.62"
-   },
-   {
-    "check": "minutos",
-    "points": 10.9,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 4.4"
-   },
-   {
-    "check": "rival",
-    "points": 11.9,
-    "max": 15.0,
-    "detail": "factor rival = 1.05"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "IND",
-  "opp": "LAC",
-  "projection": {
-   "mean": 8.87,
-   "sd": 5.61
+   "mean": 19.98,
+   "sd": 7.56
   },
   "line_source": "proxy",
   "odds": {
@@ -8260,10 +5643,10 @@
   "stat": "PTS",
   "line": 2.5,
   "side": "OVER",
-  "p_model": 0.535,
+  "p_model": 0.5348,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 1.12,
+  "edge_pp": 1.1,
   "market_margin": 0.0476,
   "score": 30,
   "verdict": "EVITAR",
@@ -8271,7 +5654,7 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 5.6,
+    "points": 5.5,
     "max": 40.0,
     "detail": "modelo 53.5% vs equilibrio 52.4% (+1.1 pp)"
    },
@@ -8306,7 +5689,7 @@
   "opp": "MIL",
   "projection": {
    "mean": 2.84,
-   "sd": 3.87
+   "sd": 3.89
   },
   "line_source": "proxy",
   "odds": {
@@ -8319,10 +5702,10 @@
   "stat": "PTS",
   "line": 21.5,
   "side": "OVER",
-  "p_model": 0.5036,
+  "p_model": 0.5041,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": -2.03,
+  "edge_pp": -1.97,
   "market_margin": 0.0476,
   "score": 29,
   "verdict": "EVITAR",
@@ -8366,8 +5749,8 @@
   "team": "POR",
   "opp": "BKN",
   "projection": {
-   "mean": 21.57,
-   "sd": 7.86
+   "mean": 21.58,
+   "sd": 7.8
   },
   "line_source": "proxy",
   "odds": {
@@ -8376,44 +5759,42 @@
   }
  },
  {
-  "player": "Corey Kispert",
+  "player": "Donovan Clingan",
   "stat": "PTS",
   "line": 10.5,
   "side": "OVER",
-  "p_model": 0.5205,
+  "p_model": 0.5265,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": -0.33,
+  "edge_pp": 0.27,
   "market_margin": 0.0476,
   "score": 29,
   "verdict": "EVITAR",
-  "flags": [
-   "SIN_VENTAJA"
-  ],
+  "flags": [],
   "checks": [
    {
     "check": "ventaja",
-    "points": 0.0,
+    "points": 1.3,
     "max": 40.0,
-    "detail": "modelo 52.1% vs equilibrio 52.4% (-0.3 pp)"
+    "detail": "modelo 52.6% vs equilibrio 52.4% (+0.3 pp)"
    },
    {
     "check": "estabilidad",
-    "points": 5.5,
+    "points": 7.4,
     "max": 20.0,
-    "detail": "CV últimos 10 = 0.49"
+    "detail": "CV últimos 10 = 0.45"
    },
    {
     "check": "minutos",
-    "points": 8.8,
+    "points": 10.5,
     "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 5.1"
+    "detail": "desv. minutos últimos 10 = 4.5"
    },
    {
     "check": "rival",
-    "points": 8.3,
+    "points": 3.7,
     "max": 15.0,
-    "detail": "factor rival = 1.01"
+    "detail": "factor rival = 0.96"
    },
    {
     "check": "contexto",
@@ -8424,11 +5805,11 @@
   ],
   "kelly_quarter_pct": 0.0,
   "version": "0.2.0",
-  "team": "ATL",
-  "opp": "CHI",
+  "team": "POR",
+  "opp": "BKN",
   "projection": {
-   "mean": 10.81,
-   "sd": 6.03
+   "mean": 10.9,
+   "sd": 6.02
   },
   "line_source": "proxy",
   "odds": {
@@ -8441,10 +5822,10 @@
   "stat": "PTS",
   "line": 10.5,
   "side": "OVER",
-  "p_model": 0.5475,
+  "p_model": 0.5484,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 2.37,
+  "edge_pp": 2.45,
   "market_margin": 0.0476,
   "score": 29,
   "verdict": "EVITAR",
@@ -8452,9 +5833,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 11.8,
+    "points": 12.3,
     "max": 40.0,
-    "detail": "modelo 54.7% vs equilibrio 52.4% (+2.4 pp)"
+    "detail": "modelo 54.8% vs equilibrio 52.4% (+2.5 pp)"
    },
    {
     "check": "estabilidad",
@@ -8486,8 +5867,8 @@
   "team": "SAC",
   "opp": "PHI",
   "projection": {
-   "mean": 11.23,
-   "sd": 6.12
+   "mean": 11.24,
+   "sd": 6.09
   },
   "line_source": "proxy",
   "odds": {
@@ -8546,7 +5927,7 @@
   "opp": "LAL",
   "projection": {
    "mean": 8.11,
-   "sd": 5.44
+   "sd": 5.43
   },
   "line_source": "proxy",
   "odds": {
@@ -8559,10 +5940,10 @@
   "stat": "PTS",
   "line": 6.5,
   "side": "OVER",
-  "p_model": 0.5249,
+  "p_model": 0.525,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 0.11,
+  "edge_pp": 0.12,
   "market_margin": 0.0476,
   "score": 29,
   "verdict": "EVITAR",
@@ -8605,243 +5986,7 @@
   "opp": "DAL",
   "projection": {
    "mean": 6.82,
-   "sd": 5.12
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Donovan Clingan",
-  "stat": "PTS",
-  "line": 10.5,
-  "side": "OVER",
-  "p_model": 0.5257,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 0.19,
-  "market_margin": 0.0476,
-  "score": 28,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 0.9,
-    "max": 40.0,
-    "detail": "modelo 52.6% vs equilibrio 52.4% (+0.2 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 7.4,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.45"
-   },
-   {
-    "check": "minutos",
-    "points": 10.5,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 4.5"
-   },
-   {
-    "check": "rival",
-    "points": 3.7,
-    "max": 15.0,
-    "detail": "factor rival = 0.96"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "POR",
-  "opp": "BKN",
-  "projection": {
-   "mean": 10.89,
-   "sd": 6.05
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Braden Smith",
-  "stat": "PTS",
-  "line": 4.5,
-  "side": "UNDER",
-  "p_model": 0.5648,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 4.1,
-  "market_margin": 0.0476,
-  "score": 28,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 20.5,
-    "max": 40.0,
-    "detail": "modelo 56.5% vs equilibrio 52.4% (+4.1 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.73"
-   },
-   {
-    "check": "minutos",
-    "points": 0.8,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 7.7"
-   },
-   {
-    "check": "rival",
-    "points": 3.1,
-    "max": 15.0,
-    "detail": "factor rival = 1.05"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "IND",
-  "opp": "LAC",
-  "projection": {
-   "mean": 3.81,
-   "sd": 4.23
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Dylan Harper",
-  "stat": "PTS",
-  "line": 18.5,
-  "side": "UNDER",
-  "p_model": 0.5377,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 1.39,
-  "market_margin": 0.0476,
-  "score": 27,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 6.9,
-    "max": 40.0,
-    "detail": "modelo 53.8% vs equilibrio 52.4% (+1.4 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 3.1,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.54"
-   },
-   {
-    "check": "minutos",
-    "points": 0.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 8.2"
-   },
-   {
-    "check": "rival",
-    "points": 10.6,
-    "max": 15.0,
-    "detail": "factor rival = 0.97"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "SAS",
-  "opp": "MEM",
-  "projection": {
-   "mean": 17.81,
-   "sd": 7.29
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Luguentz Dort",
-  "stat": "PTS",
-  "line": 11.5,
-  "side": "OVER",
-  "p_model": 0.5485,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 2.47,
-  "market_margin": 0.0476,
-  "score": 27,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 12.3,
-    "max": 40.0,
-    "detail": "modelo 54.8% vs equilibrio 52.4% (+2.5 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.73"
-   },
-   {
-    "check": "minutos",
-    "points": 0.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 8.8"
-   },
-   {
-    "check": "rival",
-    "points": 8.3,
-    "max": 15.0,
-    "detail": "factor rival = 1.01"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "ATL",
-  "opp": "CHI",
-  "projection": {
-   "mean": 12.27,
-   "sd": 6.32
+   "sd": 5.11
   },
   "line_source": "proxy",
   "odds": {
@@ -8902,7 +6047,7 @@
   "opp": "MIL",
   "projection": {
    "mean": 10.68,
-   "sd": 6.0
+   "sd": 5.98
   },
   "line_source": "proxy",
   "odds": {
@@ -8915,10 +6060,10 @@
   "stat": "PTS",
   "line": 5.5,
   "side": "UNDER",
-  "p_model": 0.5423,
+  "p_model": 0.5422,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 1.85,
+  "edge_pp": 1.84,
   "market_margin": 0.0476,
   "score": 27,
   "verdict": "EVITAR",
@@ -8926,9 +6071,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 9.3,
+    "points": 9.2,
     "max": 40.0,
-    "detail": "modelo 54.2% vs equilibrio 52.4% (+1.9 pp)"
+    "detail": "modelo 54.2% vs equilibrio 52.4% (+1.8 pp)"
    },
    {
     "check": "estabilidad",
@@ -8961,7 +6106,7 @@
   "opp": "SAC",
   "projection": {
    "mean": 5.01,
-   "sd": 4.61
+   "sd": 4.62
   },
   "line_source": "proxy",
   "odds": {
@@ -8970,59 +6115,57 @@
   }
  },
  {
-  "player": "Nic Claxton",
+  "player": "Dylan Harper",
   "stat": "PTS",
-  "line": 10.5,
+  "line": 18.5,
   "side": "UNDER",
-  "p_model": 0.5169,
+  "p_model": 0.5374,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": -0.69,
+  "edge_pp": 1.36,
   "market_margin": 0.0476,
   "score": 26,
   "verdict": "EVITAR",
-  "flags": [
-   "SIN_VENTAJA"
-  ],
+  "flags": [],
   "checks": [
    {
     "check": "ventaja",
-    "points": 0.0,
+    "points": 6.8,
     "max": 40.0,
-    "detail": "modelo 51.7% vs equilibrio 52.4% (-0.7 pp)"
+    "detail": "modelo 53.7% vs equilibrio 52.4% (+1.4 pp)"
    },
    {
     "check": "estabilidad",
-    "points": 5.7,
+    "points": 3.1,
     "max": 20.0,
-    "detail": "CV últimos 10 = 0.49"
+    "detail": "CV últimos 10 = 0.54"
    },
    {
     "check": "minutos",
-    "points": 6.9,
+    "points": 0.0,
     "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 5.7"
+    "detail": "desv. minutos últimos 10 = 8.2"
    },
    {
     "check": "rival",
-    "points": 8.1,
+    "points": 10.6,
     "max": 15.0,
-    "detail": "factor rival = 0.99"
+    "detail": "factor rival = 0.97"
    },
    {
     "check": "contexto",
-    "points": 5.0,
+    "points": 6.0,
     "max": 10.0,
-    "detail": "descanso 3 d, visitante"
+    "detail": "descanso 2 d, visitante"
    }
   ],
   "kelly_quarter_pct": 0.0,
   "version": "0.2.0",
-  "team": "CHI",
-  "opp": "ATL",
+  "team": "SAS",
+  "opp": "MEM",
   "projection": {
-   "mean": 10.25,
-   "sd": 5.91
+   "mean": 17.82,
+   "sd": 7.24
   },
   "line_source": "proxy",
   "odds": {
@@ -9035,10 +6178,10 @@
   "stat": "PTS",
   "line": 7.5,
   "side": "UNDER",
-  "p_model": 0.5433,
+  "p_model": 0.5434,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 1.95,
+  "edge_pp": 1.96,
   "market_margin": 0.0476,
   "score": 26,
   "verdict": "EVITAR",
@@ -9046,9 +6189,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 9.7,
+    "points": 9.8,
     "max": 40.0,
-    "detail": "modelo 54.3% vs equilibrio 52.4% (+1.9 pp)"
+    "detail": "modelo 54.3% vs equilibrio 52.4% (+2.0 pp)"
    },
    {
     "check": "estabilidad",
@@ -9081,66 +6224,7 @@
   "opp": "SAC",
   "projection": {
    "mean": 6.94,
-   "sd": 5.15
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Emanuel Sharp",
-  "stat": "PTS",
-  "line": 4.5,
-  "side": "UNDER",
-  "p_model": 0.5444,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 2.06,
-  "market_margin": 0.0476,
-  "score": 26,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 10.3,
-    "max": 40.0,
-    "detail": "modelo 54.4% vs equilibrio 52.4% (+2.1 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 1.07"
-   },
-   {
-    "check": "minutos",
-    "points": 4.3,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 6.6"
-   },
-   {
-    "check": "rival",
-    "points": 6.9,
-    "max": 15.0,
-    "detail": "factor rival = 1.01"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "SAC",
-  "opp": "PHI",
-  "projection": {
-   "mean": 4.02,
-   "sd": 4.3
+   "sd": 5.14
   },
   "line_source": "proxy",
   "odds": {
@@ -9153,10 +6237,10 @@
   "stat": "PTS",
   "line": 2.5,
   "side": "OVER",
-  "p_model": 0.535,
+  "p_model": 0.5348,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 1.12,
+  "edge_pp": 1.1,
   "market_margin": 0.0476,
   "score": 26,
   "verdict": "EVITAR",
@@ -9164,7 +6248,7 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 5.6,
+    "points": 5.5,
     "max": 40.0,
     "detail": "modelo 53.5% vs equilibrio 52.4% (+1.1 pp)"
    },
@@ -9199,7 +6283,7 @@
   "opp": "PHI",
   "projection": {
    "mean": 2.84,
-   "sd": 3.87
+   "sd": 3.89
   },
   "line_source": "proxy",
   "odds": {
@@ -9212,10 +6296,10 @@
   "stat": "PTS",
   "line": 18.5,
   "side": "UNDER",
-  "p_model": 0.5305,
+  "p_model": 0.5302,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 0.67,
+  "edge_pp": 0.64,
   "market_margin": 0.0476,
   "score": 25,
   "verdict": "EVITAR",
@@ -9223,9 +6307,9 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 3.4,
+    "points": 3.2,
     "max": 40.0,
-    "detail": "modelo 53.1% vs equilibrio 52.4% (+0.7 pp)"
+    "detail": "modelo 53.0% vs equilibrio 52.4% (+0.6 pp)"
    },
    {
     "check": "estabilidad",
@@ -9257,8 +6341,8 @@
   "team": "PHI",
   "opp": "SAC",
   "projection": {
-   "mean": 17.94,
-   "sd": 7.31
+   "mean": 17.95,
+   "sd": 7.26
   },
   "line_source": "proxy",
   "odds": {
@@ -9271,10 +6355,10 @@
   "stat": "PTS",
   "line": 15.5,
   "side": "UNDER",
-  "p_model": 0.5216,
+  "p_model": 0.5211,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": -0.22,
+  "edge_pp": -0.27,
   "market_margin": 0.0476,
   "score": 25,
   "verdict": "EVITAR",
@@ -9286,7 +6370,7 @@
     "check": "ventaja",
     "points": 0.0,
     "max": 40.0,
-    "detail": "modelo 52.2% vs equilibrio 52.4% (-0.2 pp)"
+    "detail": "modelo 52.1% vs equilibrio 52.4% (-0.3 pp)"
    },
    {
     "check": "estabilidad",
@@ -9318,8 +6402,8 @@
   "team": "MIL",
   "opp": "OKC",
   "projection": {
-   "mean": 15.13,
-   "sd": 6.84
+   "mean": 15.14,
+   "sd": 6.8
   },
   "line_source": "proxy",
   "odds": {
@@ -9332,10 +6416,10 @@
   "stat": "PTS",
   "line": 11.5,
   "side": "OVER",
-  "p_model": 0.5205,
+  "p_model": 0.5206,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": -0.33,
+  "edge_pp": -0.32,
   "market_margin": 0.0476,
   "score": 25,
   "verdict": "EVITAR",
@@ -9347,7 +6431,7 @@
     "check": "ventaja",
     "points": 0.0,
     "max": 40.0,
-    "detail": "modelo 52.0% vs equilibrio 52.4% (-0.3 pp)"
+    "detail": "modelo 52.1% vs equilibrio 52.4% (-0.3 pp)"
    },
    {
     "check": "estabilidad",
@@ -9380,66 +6464,7 @@
   "opp": "MIA",
   "projection": {
    "mean": 11.82,
-   "sd": 6.23
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Baba Miller",
-  "stat": "PTS",
-  "line": 8.5,
-  "side": "UNDER",
-  "p_model": 0.5413,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 1.75,
-  "market_margin": 0.0476,
-  "score": 25,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 8.7,
-    "max": 40.0,
-    "detail": "modelo 54.1% vs equilibrio 52.4% (+1.7 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.60"
-   },
-   {
-    "check": "minutos",
-    "points": 0.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 8.6"
-   },
-   {
-    "check": "rival",
-    "points": 10.2,
-    "max": 15.0,
-    "detail": "factor rival = 0.97"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "LAC",
-  "opp": "IND",
-  "projection": {
-   "mean": 7.94,
-   "sd": 5.4
+   "sd": 6.2
   },
   "line_source": "proxy",
   "odds": {
@@ -9452,10 +6477,10 @@
   "stat": "PTS",
   "line": 7.5,
   "side": "OVER",
-  "p_model": 0.5517,
+  "p_model": 0.5518,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 2.79,
+  "edge_pp": 2.8,
   "market_margin": 0.0476,
   "score": 25,
   "verdict": "EVITAR",
@@ -9498,7 +6523,7 @@
   "opp": "BKN",
   "projection": {
    "mean": 8.21,
-   "sd": 5.46
+   "sd": 5.45
   },
   "line_source": "proxy",
   "odds": {
@@ -9507,59 +6532,57 @@
   }
  },
  {
-  "player": "Jalen Johnson",
+  "player": "Emanuel Sharp",
   "stat": "PTS",
-  "line": 19.5,
-  "side": "OVER",
-  "p_model": 0.5189,
+  "line": 4.5,
+  "side": "UNDER",
+  "p_model": 0.5443,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": -0.49,
+  "edge_pp": 2.05,
   "market_margin": 0.0476,
-  "score": 24,
+  "score": 25,
   "verdict": "EVITAR",
-  "flags": [
-   "SIN_VENTAJA"
-  ],
+  "flags": [],
   "checks": [
    {
     "check": "ventaja",
-    "points": 0.0,
+    "points": 10.3,
     "max": 40.0,
-    "detail": "modelo 51.9% vs equilibrio 52.4% (-0.5 pp)"
+    "detail": "modelo 54.4% vs equilibrio 52.4% (+2.1 pp)"
    },
    {
     "check": "estabilidad",
-    "points": 9.2,
+    "points": 0.0,
     "max": 20.0,
-    "detail": "CV últimos 10 = 0.42"
+    "detail": "CV últimos 10 = 1.07"
    },
    {
     "check": "minutos",
-    "points": 0.0,
+    "points": 4.3,
     "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 8.4"
+    "detail": "desv. minutos últimos 10 = 6.6"
    },
    {
     "check": "rival",
-    "points": 8.3,
+    "points": 6.9,
     "max": 15.0,
     "detail": "factor rival = 1.01"
    },
    {
     "check": "contexto",
-    "points": 6.0,
+    "points": 4.0,
     "max": 10.0,
     "detail": "descanso 2 d, local"
    }
   ],
   "kelly_quarter_pct": 0.0,
   "version": "0.2.0",
-  "team": "ATL",
-  "opp": "CHI",
+  "team": "SAC",
+  "opp": "PHI",
   "projection": {
-   "mean": 19.86,
-   "sd": 7.61
+   "mean": 4.02,
+   "sd": 4.31
   },
   "line_source": "proxy",
   "odds": {
@@ -9572,10 +6595,10 @@
   "stat": "PTS",
   "line": 17.5,
   "side": "UNDER",
-  "p_model": 0.5251,
+  "p_model": 0.5252,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 0.12,
+  "edge_pp": 0.14,
   "market_margin": 0.0476,
   "score": 24,
   "verdict": "EVITAR",
@@ -9583,7 +6606,7 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 0.6,
+    "points": 0.7,
     "max": 40.0,
     "detail": "modelo 52.5% vs equilibrio 52.4% (+0.1 pp)"
    },
@@ -9618,129 +6641,7 @@
   "opp": "MIA",
   "projection": {
    "mean": 17.05,
-   "sd": 7.16
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Jalen Smith",
-  "stat": "PTS",
-  "line": 10.5,
-  "side": "OVER",
-  "p_model": 0.5053,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": -1.85,
-  "market_margin": 0.0476,
-  "score": 24,
-  "verdict": "EVITAR",
-  "flags": [
-   "SIN_VENTAJA"
-  ],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 0.0,
-    "max": 40.0,
-    "detail": "modelo 50.5% vs equilibrio 52.4% (-1.8 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.64"
-   },
-   {
-    "check": "minutos",
-    "points": 12.6,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 3.8"
-   },
-   {
-    "check": "rival",
-    "points": 6.9,
-    "max": 15.0,
-    "detail": "factor rival = 0.99"
-   },
-   {
-    "check": "contexto",
-    "points": 5.0,
-    "max": 10.0,
-    "detail": "descanso 3 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "CHI",
-  "opp": "ATL",
-  "projection": {
-   "mean": 10.58,
-   "sd": 5.98
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Zuby Ejiofor",
-  "stat": "PTS",
-  "line": 8.5,
-  "side": "UNDER",
-  "p_model": 0.5007,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": -2.31,
-  "market_margin": 0.0476,
-  "score": 24,
-  "verdict": "EVITAR",
-  "flags": [
-   "SIN_VENTAJA"
-  ],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 0.0,
-    "max": 40.0,
-    "detail": "modelo 50.1% vs equilibrio 52.4% (-2.3 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 3.9,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.52"
-   },
-   {
-    "check": "minutos",
-    "points": 9.2,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 4.9"
-   },
-   {
-    "check": "rival",
-    "points": 6.7,
-    "max": 15.0,
-    "detail": "factor rival = 1.01"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "ATL",
-  "opp": "CHI",
-  "projection": {
-   "mean": 8.49,
-   "sd": 5.53
+   "sd": 7.12
   },
   "line_source": "proxy",
   "odds": {
@@ -9808,128 +6709,6 @@
   }
  },
  {
-  "player": "Dyson Daniels",
-  "stat": "PTS",
-  "line": 10.5,
-  "side": "UNDER",
-  "p_model": 0.5223,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": -0.15,
-  "market_margin": 0.0476,
-  "score": 23,
-  "verdict": "EVITAR",
-  "flags": [
-   "SIN_VENTAJA"
-  ],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 0.0,
-    "max": 40.0,
-    "detail": "modelo 52.2% vs equilibrio 52.4% (-0.2 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.64"
-   },
-   {
-    "check": "minutos",
-    "points": 12.2,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 3.9"
-   },
-   {
-    "check": "rival",
-    "points": 6.7,
-    "max": 15.0,
-    "detail": "factor rival = 1.01"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "ATL",
-  "opp": "CHI",
-  "projection": {
-   "mean": 10.17,
-   "sd": 5.9
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Grant Williams",
-  "stat": "PTS",
-  "line": 8.5,
-  "side": "UNDER",
-  "p_model": 0.5204,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": -0.34,
-  "market_margin": 0.0476,
-  "score": 23,
-  "verdict": "EVITAR",
-  "flags": [
-   "SIN_VENTAJA"
-  ],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 0.0,
-    "max": 40.0,
-    "detail": "modelo 52.0% vs equilibrio 52.4% (-0.3 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.80"
-   },
-   {
-    "check": "minutos",
-    "points": 4.8,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 6.4"
-   },
-   {
-    "check": "rival",
-    "points": 14.4,
-    "max": 15.0,
-    "detail": "factor rival = 0.93"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "CHA",
-  "opp": "ORL",
-  "projection": {
-   "mean": 8.22,
-   "sd": 5.46
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
   "player": "Dean Wade",
   "stat": "PTS",
   "line": 5.5,
@@ -9982,7 +6761,7 @@
   "opp": "SAC",
   "projection": {
    "mean": 5.41,
-   "sd": 4.73
+   "sd": 4.74
   },
   "line_source": "proxy",
   "odds": {
@@ -9995,10 +6774,10 @@
   "stat": "PTS",
   "line": 9.5,
   "side": "OVER",
-  "p_model": 0.5239,
+  "p_model": 0.524,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 0.01,
+  "edge_pp": 0.02,
   "market_margin": 0.0476,
   "score": 21,
   "verdict": "EVITAR",
@@ -10041,7 +6820,7 @@
   "opp": "MIA",
   "projection": {
    "mean": 9.85,
-   "sd": 5.83
+   "sd": 5.81
   },
   "line_source": "proxy",
   "odds": {
@@ -10054,10 +6833,10 @@
   "stat": "PTS",
   "line": 8.5,
   "side": "OVER",
-  "p_model": 0.515,
+  "p_model": 0.5158,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": -0.88,
+  "edge_pp": -0.8,
   "market_margin": 0.0476,
   "score": 21,
   "verdict": "EVITAR",
@@ -10069,7 +6848,7 @@
     "check": "ventaja",
     "points": 0.0,
     "max": 40.0,
-    "detail": "modelo 51.5% vs equilibrio 52.4% (-0.9 pp)"
+    "detail": "modelo 51.6% vs equilibrio 52.4% (-0.8 pp)"
    },
    {
     "check": "estabilidad",
@@ -10101,67 +6880,8 @@
   "team": "HOU",
   "opp": "LAL",
   "projection": {
-   "mean": 8.71,
-   "sd": 5.58
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Max Strus",
-  "stat": "PTS",
-  "line": 9.5,
-  "side": "OVER",
-  "p_model": 0.5386,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 1.48,
-  "market_margin": 0.0476,
-  "score": 20,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 7.4,
-    "max": 40.0,
-    "detail": "modelo 53.9% vs equilibrio 52.4% (+1.5 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.77"
-   },
-   {
-    "check": "minutos",
-    "points": 3.7,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 6.8"
-   },
-   {
-    "check": "rival",
-    "points": 4.8,
-    "max": 15.0,
-    "detail": "factor rival = 0.97"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "LAC",
-  "opp": "IND",
-  "projection": {
-   "mean": 10.07,
-   "sd": 5.88
+   "mean": 8.72,
+   "sd": 5.56
   },
   "line_source": "proxy",
   "odds": {
@@ -10222,7 +6942,7 @@
   "opp": "OKC",
   "projection": {
    "mean": 8.55,
-   "sd": 5.54
+   "sd": 5.53
   },
   "line_source": "proxy",
   "odds": {
@@ -10281,68 +7001,7 @@
   "opp": "HOU",
   "projection": {
    "mean": 8.84,
-   "sd": 5.61
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Anthony Black",
-  "stat": "PTS",
-  "line": 12.5,
-  "side": "OVER",
-  "p_model": 0.5149,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": -0.89,
-  "market_margin": 0.0476,
-  "score": 19,
-  "verdict": "EVITAR",
-  "flags": [
-   "SIN_VENTAJA"
-  ],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 0.0,
-    "max": 40.0,
-    "detail": "modelo 51.5% vs equilibrio 52.4% (-0.9 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 1.4,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.57"
-   },
-   {
-    "check": "minutos",
-    "points": 12.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 4.0"
-   },
-   {
-    "check": "rival",
-    "points": 1.9,
-    "max": 15.0,
-    "detail": "factor rival = 0.94"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "ORL",
-  "opp": "CHA",
-  "projection": {
-   "mean": 12.74,
-   "sd": 6.41
+   "sd": 5.59
   },
   "line_source": "proxy",
   "odds": {
@@ -10355,10 +7014,10 @@
   "stat": "PTS",
   "line": 7.5,
   "side": "OVER",
-  "p_model": 0.5208,
+  "p_model": 0.5209,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": -0.3,
+  "edge_pp": -0.29,
   "market_margin": 0.0476,
   "score": 19,
   "verdict": "EVITAR",
@@ -10403,68 +7062,7 @@
   "opp": "MEM",
   "projection": {
    "mean": 7.78,
-   "sd": 5.36
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Grayson Allen",
-  "stat": "PTS",
-  "line": 14.5,
-  "side": "UNDER",
-  "p_model": 0.5191,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": -0.47,
-  "market_margin": 0.0476,
-  "score": 18,
-  "verdict": "EVITAR",
-  "flags": [
-   "SIN_VENTAJA"
-  ],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 0.0,
-    "max": 40.0,
-    "detail": "modelo 51.9% vs equilibrio 52.4% (-0.5 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.60"
-   },
-   {
-    "check": "minutos",
-    "points": 0.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 8.8"
-   },
-   {
-    "check": "rival",
-    "points": 14.4,
-    "max": 15.0,
-    "detail": "factor rival = 0.93"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "CHA",
-  "opp": "ORL",
-  "projection": {
-   "mean": 14.18,
-   "sd": 6.67
+   "sd": 5.35
   },
   "line_source": "proxy",
   "odds": {
@@ -10477,10 +7075,10 @@
   "stat": "PTS",
   "line": 11.5,
   "side": "UNDER",
-  "p_model": 0.5322,
+  "p_model": 0.5316,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
-  "edge_pp": 0.84,
+  "edge_pp": 0.78,
   "market_margin": 0.0476,
   "score": 17,
   "verdict": "EVITAR",
@@ -10488,7 +7086,7 @@
   "checks": [
    {
     "check": "ventaja",
-    "points": 4.2,
+    "points": 3.9,
     "max": 40.0,
     "detail": "modelo 53.2% vs equilibrio 52.4% (+0.8 pp)"
    },
@@ -10522,8 +7120,8 @@
   "team": "SAC",
   "opp": "PHI",
   "projection": {
-   "mean": 11.01,
-   "sd": 6.07
+   "mean": 11.02,
+   "sd": 6.05
   },
   "line_source": "proxy",
   "odds": {
@@ -10584,186 +7182,7 @@
   "opp": "MEM",
   "projection": {
    "mean": 8.69,
-   "sd": 5.57
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Kobe Sanders",
-  "stat": "PTS",
-  "line": 7.5,
-  "side": "OVER",
-  "p_model": 0.5339,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 1.01,
-  "market_margin": 0.0476,
-  "score": 16,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 5.1,
-    "max": 40.0,
-    "detail": "modelo 53.4% vs equilibrio 52.4% (+1.0 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.60"
-   },
-   {
-    "check": "minutos",
-    "points": 1.8,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 7.4"
-   },
-   {
-    "check": "rival",
-    "points": 4.8,
-    "max": 15.0,
-    "detail": "factor rival = 0.97"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "LAC",
-  "opp": "IND",
-  "projection": {
-   "mean": 7.96,
-   "sd": 5.4
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Darius Garland",
-  "stat": "PTS",
-  "line": 15.5,
-  "side": "OVER",
-  "p_model": 0.5029,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": -2.09,
-  "market_margin": 0.0476,
-  "score": 12,
-  "verdict": "EVITAR",
-  "flags": [
-   "SIN_VENTAJA"
-  ],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 0.0,
-    "max": 40.0,
-    "detail": "modelo 50.3% vs equilibrio 52.4% (-2.1 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 2.9,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.54"
-   },
-   {
-    "check": "minutos",
-    "points": 0.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 9.3"
-   },
-   {
-    "check": "rival",
-    "points": 4.8,
-    "max": 15.0,
-    "detail": "factor rival = 0.97"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "LAC",
-  "opp": "IND",
-  "projection": {
-   "mean": 15.55,
-   "sd": 6.91
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Dennis Schroder",
-  "stat": "PTS",
-  "line": 9.5,
-  "side": "OVER",
-  "p_model": 0.5307,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 0.68,
-  "market_margin": 0.0476,
-  "score": 12,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 3.4,
-    "max": 40.0,
-    "detail": "modelo 53.1% vs equilibrio 52.4% (+0.7 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.82"
-   },
-   {
-    "check": "minutos",
-    "points": 1.7,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 7.4"
-   },
-   {
-    "check": "rival",
-    "points": 0.6,
-    "max": 15.0,
-    "detail": "factor rival = 0.93"
-   },
-   {
-    "check": "contexto",
-    "points": 6.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, local"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "CHA",
-  "opp": "ORL",
-  "projection": {
-   "mean": 9.95,
-   "sd": 5.85
+   "sd": 5.56
   },
   "line_source": "proxy",
   "odds": {
@@ -10824,66 +7243,7 @@
   "opp": "HOU",
   "projection": {
    "mean": 4.73,
-   "sd": 4.53
-  },
-  "line_source": "proxy",
-  "odds": {
-   "over": -110,
-   "under": -110
-  }
- },
- {
-  "player": "Nikola Vucevic",
-  "stat": "PTS",
-  "line": 6.5,
-  "side": "OVER",
-  "p_model": 0.5295,
-  "p_market_novig": 0.5,
-  "p_breakeven": 0.5238,
-  "edge_pp": 0.57,
-  "market_margin": 0.0476,
-  "score": 9,
-  "verdict": "EVITAR",
-  "flags": [],
-  "checks": [
-   {
-    "check": "ventaja",
-    "points": 2.9,
-    "max": 40.0,
-    "detail": "modelo 53.0% vs equilibrio 52.4% (+0.6 pp)"
-   },
-   {
-    "check": "estabilidad",
-    "points": 0.0,
-    "max": 20.0,
-    "detail": "CV últimos 10 = 0.95"
-   },
-   {
-    "check": "minutos",
-    "points": 0.0,
-    "max": 15.0,
-    "detail": "desv. minutos últimos 10 = 9.0"
-   },
-   {
-    "check": "rival",
-    "points": 1.9,
-    "max": 15.0,
-    "detail": "factor rival = 0.94"
-   },
-   {
-    "check": "contexto",
-    "points": 4.0,
-    "max": 10.0,
-    "detail": "descanso 2 d, visitante"
-   }
-  ],
-  "kelly_quarter_pct": 0.0,
-  "version": "0.2.0",
-  "team": "ORL",
-  "opp": "CHA",
-  "projection": {
-   "mean": 6.88,
-   "sd": 5.13
+   "sd": 4.54
   },
   "line_source": "proxy",
   "odds": {
@@ -10896,7 +7256,7 @@
   "stat": "PTS",
   "line": 3.5,
   "side": "UNDER",
-  "p_model": 0.5108,
+  "p_model": 0.5107,
   "p_market_novig": 0.5,
   "p_breakeven": 0.5238,
   "edge_pp": -1.31,
@@ -10945,7 +7305,7 @@
   "opp": "MIL",
   "projection": {
    "mean": 3.39,
-   "sd": 4.08
+   "sd": 4.1
   },
   "line_source": "proxy",
   "odds": {
@@ -11006,7 +7366,7 @@
   "opp": "MIL",
   "projection": {
    "mean": 2.42,
-   "sd": 3.69
+   "sd": 3.72
   },
   "line_source": "proxy",
   "odds": {
