@@ -1,74 +1,74 @@
 {
- "trained_at": "2026-12-30T02:41:42+00:00",
- "n_train_val": 2492,
- "n_val": 624,
- "n_full": 3116,
- "val_from": "2026-04-06",
+ "trained_at": "2026-12-30T16:58:15+00:00",
+ "n_train_val": 2497,
+ "n_val": 625,
+ "n_full": 3122,
+ "val_from": "2026-04-07",
  "models": {
   "bayes": {
    "description": "Naive Bayes gaussiano calibrado sobre 7 features (incluye la cuota del mercado)",
-   "logloss": 0.6260036797415705,
-   "brier": 0.21784576443000064,
-   "accuracy": 0.6506410256410257,
-   "val_s": 0.93,
-   "full_s": 0.93
+   "logloss": 0.6251458112632736,
+   "brier": 0.2174504820375354,
+   "accuracy": 0.6496,
+   "val_s": 1.16,
+   "full_s": 1.01
   },
   "markov": {
    "description": "Cadena de Markov de orden 3 sobre la forma W/L, combinada con log5",
-   "logloss": 0.6694318174795247,
-   "brier": 0.2381232246649917,
-   "accuracy": 0.5977564102564102,
-   "val_s": 0.0,
+   "logloss": 0.6683978712966673,
+   "brier": 0.23769237296700008,
+   "accuracy": 0.5968,
+   "val_s": 0.01,
    "full_s": 0.01
   },
   "arboles": {
    "description": "Gradient boosting de árboles (HistGradientBoosting), con la cuota del mercado como feature",
-   "logloss": 0.6526620980459408,
-   "brier": 0.22771900139452184,
-   "accuracy": 0.6378205128205128,
-   "val_s": 1.29,
-   "full_s": 1.21
+   "logloss": 0.6441747825010284,
+   "brier": 0.22454741621640523,
+   "accuracy": 0.6352,
+   "val_s": 1.28,
+   "full_s": 0.96
   },
   "transformer": {
    "description": "Encoder Transformer (2 capas, 4 cabezas) sobre los últimos 10 partidos + Elo y cuota",
-   "logloss": 0.6827849360488278,
-   "brier": 0.23661411439752109,
-   "accuracy": 0.6314102564102564,
-   "val_s": 10.31,
-   "full_s": 11.88
+   "logloss": 0.7003919608707513,
+   "brier": 0.24286411841467478,
+   "accuracy": 0.632,
+   "val_s": 9.59,
+   "full_s": 10.9
   },
   "mercado": {
    "description": "Cuota de cierre sin margen (DraftKings / ESPN BET vía ESPN); si falta, el Elo",
-   "logloss": 0.5993746464718773,
-   "brier": 0.20714676963953435,
-   "accuracy": 0.6714743589743589,
+   "logloss": 0.5985840706626498,
+   "brier": 0.20684237606741782,
+   "accuracy": 0.6704,
    "val_s": 0.0,
    "full_s": 0.0
   }
  },
  "ensamble": {
-  "logloss": 0.603533857601097,
-  "brier": 0.20858399189987878,
-  "accuracy": 0.6698717948717948,
-  "accuracy_voto_duro": 0.6602564102564102,
+  "logloss": 0.6031532980563048,
+  "brier": 0.2085152503132138,
+  "accuracy": 0.6624,
+  "accuracy_voto_duro": 0.6496,
   "weights": {
-   "bayes": 0.2476,
+   "bayes": 0.2466,
    "markov": 0.0836,
-   "arboles": 0.1271,
-   "transformer": 0.0599,
-   "mercado": 0.4818
+   "arboles": 0.1532,
+   "transformer": 0.0376,
+   "mercado": 0.479
   }
  },
  "baselines": {
   "elo": {
-   "logloss": 0.6330178782129753,
-   "brier": 0.22088019626246863,
-   "accuracy": 0.6506410256410257
+   "logloss": 0.631443788093955,
+   "brier": 0.22020285641383217,
+   "accuracy": 0.6512
   },
   "siempre_local": {
-   "accuracy": 0.530448717948718,
-   "logloss": 0.6912917839274269,
-   "brier": 0.24907287557527943
+   "accuracy": 0.5296,
+   "logloss": 0.6913938355805933,
+   "brier": 0.24912384
   }
  },
  "market_coverage": {
@@ -78,9 +78,9 @@
  "monthly": [
   {
    "month": "2026-04",
-   "n": 96,
-   "ens_acc": 0.7395833333333334,
-   "market_acc": 0.71875
+   "n": 91,
+   "ens_acc": 0.7252747252747253,
+   "market_acc": 0.7142857142857143
   },
   {
    "month": "2026-05",
@@ -97,7 +97,7 @@
   {
    "month": "2026-10",
    "n": 88,
-   "ens_acc": 0.625,
+   "ens_acc": 0.6136363636363636,
    "market_acc": 0.6931818181818182
   },
   {
@@ -108,36 +108,36 @@
   },
   {
    "month": "2026-12",
-   "n": 182,
-   "ens_acc": 0.6648351648351648,
-   "market_acc": 0.6483516483516484
+   "n": 188,
+   "ens_acc": 0.6542553191489362,
+   "market_acc": 0.648936170212766
   }
  ],
  "solo_con_cuota": {
-  "n": 624,
+  "n": 625,
   "bayes": {
-   "logloss": 0.6260036797415705,
-   "accuracy": 0.6506410256410257
+   "logloss": 0.6251458112632736,
+   "accuracy": 0.6496
   },
   "markov": {
-   "logloss": 0.6694318174795247,
-   "accuracy": 0.5977564102564102
+   "logloss": 0.6683978712966673,
+   "accuracy": 0.5968
   },
   "arboles": {
-   "logloss": 0.6526620980459408,
-   "accuracy": 0.6378205128205128
+   "logloss": 0.6441747825010284,
+   "accuracy": 0.6352
   },
   "transformer": {
-   "logloss": 0.6827849360488278,
-   "accuracy": 0.6314102564102564
+   "logloss": 0.7003919608707513,
+   "accuracy": 0.632
   },
   "mercado": {
-   "logloss": 0.5993746464718773,
-   "accuracy": 0.6714743589743589
+   "logloss": 0.5985840706626498,
+   "accuracy": 0.6704
   },
   "ensamble": {
-   "logloss": 0.603533857601097,
-   "accuracy": 0.6698717948717948
+   "logloss": 0.6031532980563048,
+   "accuracy": 0.6624
   }
  },
  "skipped": [],
