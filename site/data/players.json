@@ -11,7 +11,12 @@
   "fg3m": 4.8,
   "pts_l5": 36.2,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 35.5,
+   "side": "OVER",
+   "score": 50,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 4594268,
@@ -25,7 +30,12 @@
   "fg3m": 4.5,
   "pts_l5": 33.2,
   "last_game": "2026-10-26",
-  "prop": null
+  "prop": {
+   "line": 33.5,
+   "side": "UNDER",
+   "score": 28,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 5104157,
@@ -53,7 +63,12 @@
   "fg3m": 2.2,
   "pts_l5": 33.8,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 30.5,
+   "side": "OVER",
+   "score": 94,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 3975,
@@ -67,7 +82,12 @@
   "fg3m": 4.8,
   "pts_l5": 25.6,
   "last_game": "2026-12-27",
-  "prop": null
+  "prop": {
+   "line": 26.5,
+   "side": "UNDER",
+   "score": 23,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4433134,
@@ -81,12 +101,7 @@
   "fg3m": 0.9,
   "pts_l5": 29.8,
   "last_game": "2026-12-16",
-  "prop": {
-   "line": 32.5,
-   "side": "OVER",
-   "score": 47,
-   "verdict": "EVITAR"
-  }
+  "prop": null
  },
  {
   "id": 5041939,
@@ -103,8 +118,8 @@
   "prop": {
    "line": 34.5,
    "side": "UNDER",
-   "score": 46,
-   "verdict": "EVITAR"
+   "score": 62,
+   "verdict": "VALOR"
   }
  },
  {
@@ -119,7 +134,12 @@
   "fg3m": 2.4,
   "pts_l5": 32.4,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 34.5,
+   "side": "UNDER",
+   "score": 39,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4065648,
@@ -135,9 +155,9 @@
   "last_game": "2026-12-30",
   "prop": {
    "line": 29.5,
-   "side": "OVER",
-   "score": 54,
-   "verdict": "NEUTRO"
+   "side": "UNDER",
+   "score": 84,
+   "verdict": "FUERTE"
   }
  },
  {
@@ -152,7 +172,12 @@
   "fg3m": 0.7,
   "pts_l5": 23.0,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 24.5,
+   "side": "UNDER",
+   "score": 44,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 3936299,
@@ -166,7 +191,12 @@
   "fg3m": 3.2,
   "pts_l5": 31.0,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 28.5,
+   "side": "OVER",
+   "score": 38,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 3908809,
@@ -180,7 +210,12 @@
   "fg3m": 2.7,
   "pts_l5": 27.8,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 27.5,
+   "side": "UNDER",
+   "score": 90,
+   "verdict": "FUERTE"
+  }
  },
  {
   "id": 4066457,
@@ -194,7 +229,12 @@
   "fg3m": 2.5,
   "pts_l5": 27.0,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 27.5,
+   "side": "UNDER",
+   "score": 41,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 3934672,
@@ -208,26 +248,26 @@
   "fg3m": 2.2,
   "pts_l5": 27.0,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 25.5,
+   "side": "UNDER",
+   "score": 50,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4431678,
   "name": "Tyrese Maxey",
   "team": "PHI",
-  "gp": 33,
+  "gp": 34,
   "min": 34.9,
-  "pts": 24.8,
+  "pts": 24.9,
   "reb": 3.4,
   "ast": 5.3,
   "fg3m": 2.2,
-  "pts_l5": 27.4,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 24.5,
-   "side": "OVER",
-   "score": 80,
-   "verdict": "FUERTE"
-  }
+  "pts_l5": 29.6,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 4566434,
@@ -241,12 +281,7 @@
   "fg3m": 1.1,
   "pts_l5": 26.6,
   "last_game": "2026-12-12",
-  "prop": {
-   "line": 25.5,
-   "side": "UNDER",
-   "score": 53,
-   "verdict": "NEUTRO"
-  }
+  "prop": null
  },
  {
   "id": 5142620,
@@ -260,7 +295,12 @@
   "fg3m": 2.9,
   "pts_l5": 24.2,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 24.5,
+   "side": "UNDER",
+   "score": 57,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 4432573,
@@ -274,12 +314,7 @@
   "fg3m": 1.5,
   "pts_l5": 24.5,
   "last_game": "2026-10-23",
-  "prop": {
-   "line": 24.5,
-   "side": "UNDER",
-   "score": 36,
-   "verdict": "EVITAR"
-  }
+  "prop": null
  },
  {
   "id": 6583,
@@ -307,12 +342,7 @@
   "fg3m": 1.9,
   "pts_l5": 28.0,
   "last_game": "2026-11-22",
-  "prop": {
-   "line": 25.5,
-   "side": "UNDER",
-   "score": 40,
-   "verdict": "EVITAR"
-  }
+  "prop": null
  },
  {
   "id": 3112335,
@@ -326,24 +356,10 @@
   "fg3m": 1.3,
   "pts_l5": 22.2,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 4871144,
-  "name": "Alperen Sengun",
-  "team": "HOU",
-  "gp": 30,
-  "min": 33.6,
-  "pts": 23.0,
-  "reb": 9.2,
-  "ast": 7.3,
-  "fg3m": 0.9,
-  "pts_l5": 26.8,
-  "last_game": "2026-12-30",
   "prop": {
-   "line": 24.5,
-   "side": "OVER",
-   "score": 39,
+   "line": 22.5,
+   "side": "UNDER",
+   "score": 42,
    "verdict": "EVITAR"
   }
  },
@@ -359,6 +375,25 @@
   "fg3m": 1.9,
   "pts_l5": 19.0,
   "last_game": "2026-12-29",
+  "prop": {
+   "line": 21.5,
+   "side": "UNDER",
+   "score": 63,
+   "verdict": "VALOR"
+  }
+ },
+ {
+  "id": 4871144,
+  "name": "Alperen Sengun",
+  "team": "HOU",
+  "gp": 31,
+  "min": 33.6,
+  "pts": 22.9,
+  "reb": 9.1,
+  "ast": 7.1,
+  "fg3m": 0.9,
+  "pts_l5": 25.8,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -373,7 +408,12 @@
   "fg3m": 1.8,
   "pts_l5": 24.0,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 22.5,
+   "side": "OVER",
+   "score": 48,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 4395628,
@@ -387,7 +427,12 @@
   "fg3m": 0.5,
   "pts_l5": 16.6,
   "last_game": "2026-12-30",
-  "prop": null
+  "prop": {
+   "line": 20.5,
+   "side": "OVER",
+   "score": 46,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 4065733,
@@ -415,24 +460,10 @@
   "fg3m": 1.8,
   "pts_l5": 19.4,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 3202,
-  "name": "Kevin Durant",
-  "team": "HOU",
-  "gp": 32,
-  "min": 33.3,
-  "pts": 21.3,
-  "reb": 4.7,
-  "ast": 3.8,
-  "fg3m": 1.5,
-  "pts_l5": 19.4,
-  "last_game": "2026-12-29",
   "prop": {
-   "line": 21.5,
-   "side": "UNDER",
-   "score": 58,
+   "line": 19.5,
+   "side": "OVER",
+   "score": 54,
    "verdict": "NEUTRO"
   }
  },
@@ -448,6 +479,25 @@
   "fg3m": 1.7,
   "pts_l5": 21.0,
   "last_game": "2026-12-31",
+  "prop": {
+   "line": 19.5,
+   "side": "OVER",
+   "score": 48,
+   "verdict": "NEUTRO"
+  }
+ },
+ {
+  "id": 3202,
+  "name": "Kevin Durant",
+  "team": "HOU",
+  "gp": 33,
+  "min": 33.3,
+  "pts": 21.2,
+  "reb": 4.7,
+  "ast": 3.9,
+  "fg3m": 1.6,
+  "pts_l5": 19.8,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -462,6 +512,25 @@
   "fg3m": 3.1,
   "pts_l5": 23.8,
   "last_game": "2026-12-29",
+  "prop": {
+   "line": 22.5,
+   "side": "UNDER",
+   "score": 40,
+   "verdict": "EVITAR"
+  }
+ },
+ {
+  "id": 3917376,
+  "name": "Jaylen Brown",
+  "team": "PHI",
+  "gp": 23,
+  "min": 32.7,
+  "pts": 21.0,
+  "reb": 5.6,
+  "ast": 3.3,
+  "fg3m": 1.7,
+  "pts_l5": 22.0,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -476,6 +545,39 @@
   "fg3m": 2.4,
   "pts_l5": 21.4,
   "last_game": "2026-12-30",
+  "prop": {
+   "line": 20.5,
+   "side": "OVER",
+   "score": 46,
+   "verdict": "NEUTRO"
+  }
+ },
+ {
+  "id": 4395725,
+  "name": "Tyler Herro",
+  "team": "MIL",
+  "gp": 30,
+  "min": 32.0,
+  "pts": 20.9,
+  "reb": 4.2,
+  "ast": 4.5,
+  "fg3m": 3.0,
+  "pts_l5": 19.4,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
+  "id": 4395625,
+  "name": "RJ Barrett",
+  "team": "TOR",
+  "gp": 25,
+  "min": 33.4,
+  "pts": 20.8,
+  "reb": 5.9,
+  "ast": 4.3,
+  "fg3m": 1.4,
+  "pts_l5": 26.8,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -490,82 +592,44 @@
   "fg3m": 3.2,
   "pts_l5": 19.6,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 4395625,
-  "name": "RJ Barrett",
-  "team": "TOR",
-  "gp": 24,
-  "min": 33.7,
-  "pts": 20.6,
-  "reb": 5.9,
-  "ast": 4.2,
-  "fg3m": 1.4,
-  "pts_l5": 23.6,
-  "last_game": "2026-12-30",
   "prop": {
-   "line": 20.5,
-   "side": "OVER",
-   "score": 80,
-   "verdict": "FUERTE"
-  }
- },
- {
-  "id": 3917376,
-  "name": "Jaylen Brown",
-  "team": "PHI",
-  "gp": 22,
-  "min": 32.5,
-  "pts": 20.6,
-  "reb": 5.6,
-  "ast": 3.3,
-  "fg3m": 1.5,
-  "pts_l5": 21.0,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 19.5,
-   "side": "OVER",
-   "score": 67,
-   "verdict": "VALOR"
-  }
- },
- {
-  "id": 4395725,
-  "name": "Tyler Herro",
-  "team": "MIL",
-  "gp": 29,
-  "min": 31.8,
-  "pts": 20.4,
-  "reb": 4.2,
-  "ast": 4.6,
-  "fg3m": 2.9,
-  "pts_l5": 14.0,
-  "last_game": "2026-12-31",
-  "prop": {
-   "line": 17.5,
+   "line": 21.5,
    "side": "UNDER",
-   "score": 68,
+   "score": 73,
    "verdict": "VALOR"
   }
+ },
+ {
+  "id": 3059318,
+  "name": "Joel Embiid",
+  "team": "PHI",
+  "gp": 24,
+  "min": 31.7,
+  "pts": 20.1,
+  "reb": 8.9,
+  "ast": 4.0,
+  "fg3m": 0.5,
+  "pts_l5": 23.2,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 4433627,
   "name": "Keyonte George",
   "team": "UTA",
-  "gp": 33,
-  "min": 34.3,
-  "pts": 20.2,
+  "gp": 34,
+  "min": 34.1,
+  "pts": 20.0,
   "reb": 3.7,
-  "ast": 7.4,
+  "ast": 7.3,
   "fg3m": 2.2,
-  "pts_l5": 19.0,
-  "last_game": "2026-12-30",
+  "pts_l5": 17.6,
+  "last_game": "2027-01-01",
   "prop": {
-   "line": 18.5,
+   "line": 17.5,
    "side": "UNDER",
-   "score": 45,
-   "verdict": "EVITAR"
+   "score": 59,
+   "verdict": "NEUTRO"
   }
  },
  {
@@ -580,25 +644,11 @@
   "fg3m": 2.8,
   "pts_l5": 18.8,
   "last_game": "2026-12-16",
-  "prop": null
- },
- {
-  "id": 3059318,
-  "name": "Joel Embiid",
-  "team": "PHI",
-  "gp": 23,
-  "min": 31.6,
-  "pts": 19.8,
-  "reb": 9.0,
-  "ast": 4.2,
-  "fg3m": 0.5,
-  "pts_l5": 20.8,
-  "last_game": "2026-12-29",
   "prop": {
    "line": 19.5,
    "side": "OVER",
-   "score": 75,
-   "verdict": "FUERTE"
+   "score": 30,
+   "verdict": "EVITAR"
   }
  },
  {
@@ -613,7 +663,12 @@
   "fg3m": 2.6,
   "pts_l5": 23.8,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 20.5,
+   "side": "OVER",
+   "score": 63,
+   "verdict": "VALOR"
+  }
  },
  {
   "id": 3992,
@@ -627,7 +682,12 @@
   "fg3m": 2.9,
   "pts_l5": 23.0,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 21.5,
+   "side": "UNDER",
+   "score": 81,
+   "verdict": "FUERTE"
+  }
  },
  {
   "id": 4701230,
@@ -641,7 +701,12 @@
   "fg3m": 0.9,
   "pts_l5": 19.0,
   "last_game": "2026-12-12",
-  "prop": null
+  "prop": {
+   "line": 19.5,
+   "side": "UNDER",
+   "score": 31,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 3064440,
@@ -655,7 +720,12 @@
   "fg3m": 2.6,
   "pts_l5": 17.4,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 18.5,
+   "side": "UNDER",
+   "score": 48,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 6450,
@@ -669,12 +739,7 @@
   "fg3m": 2.0,
   "pts_l5": 19.5,
   "last_game": "2026-10-23",
-  "prop": {
-   "line": 19.5,
-   "side": "OVER",
-   "score": 80,
-   "verdict": "EVITAR"
-  }
+  "prop": null
  },
  {
   "id": 6442,
@@ -691,28 +756,42 @@
   "prop": {
    "line": 17.5,
    "side": "UNDER",
-   "score": 56,
-   "verdict": "NEUTRO"
+   "score": 71,
+   "verdict": "VALOR"
+  }
+ },
+ {
+  "id": 4251,
+  "name": "Paul George",
+  "team": "BOS",
+  "gp": 29,
+  "min": 31.0,
+  "pts": 19.4,
+  "reb": 5.0,
+  "ast": 3.7,
+  "fg3m": 3.2,
+  "pts_l5": 21.0,
+  "last_game": "2027-01-01",
+  "prop": {
+   "line": 19.5,
+   "side": "OVER",
+   "score": 22,
+   "verdict": "EVITAR"
   }
  },
  {
   "id": 4066320,
   "name": "Desmond Bane",
   "team": "ORL",
-  "gp": 32,
-  "min": 33.6,
-  "pts": 19.3,
-  "reb": 3.4,
+  "gp": 33,
+  "min": 33.5,
+  "pts": 19.4,
+  "reb": 3.5,
   "ast": 3.1,
-  "fg3m": 4.0,
-  "pts_l5": 20.2,
-  "last_game": "2026-12-31",
-  "prop": {
-   "line": 20.5,
-   "side": "UNDER",
-   "score": 61,
-   "verdict": "VALOR"
-  }
+  "fg3m": 3.9,
+  "pts_l5": 18.6,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 4066261,
@@ -726,7 +805,12 @@
   "fg3m": 1.0,
   "pts_l5": 15.0,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 20.5,
+   "side": "UNDER",
+   "score": 71,
+   "verdict": "VALOR"
+  }
  },
  {
   "id": 4396907,
@@ -740,12 +824,7 @@
   "fg3m": 2.3,
   "pts_l5": 13.8,
   "last_game": "2026-12-31",
-  "prop": {
-   "line": 17.5,
-   "side": "UNDER",
-   "score": 64,
-   "verdict": "VALOR"
-  }
+  "prop": null
  },
  {
   "id": 4278104,
@@ -759,7 +838,12 @@
   "fg3m": 3.0,
   "pts_l5": 12.6,
   "last_game": "2026-12-28",
-  "prop": null
+  "prop": {
+   "line": 16.5,
+   "side": "OVER",
+   "score": 41,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4432816,
@@ -773,44 +857,11 @@
   "fg3m": 3.4,
   "pts_l5": 16.8,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 4251,
-  "name": "Paul George",
-  "team": "BOS",
-  "gp": 28,
-  "min": 30.8,
-  "pts": 18.9,
-  "reb": 4.9,
-  "ast": 3.7,
-  "fg3m": 3.2,
-  "pts_l5": 20.4,
-  "last_game": "2026-12-30",
   "prop": {
-   "line": 18.5,
-   "side": "OVER",
-   "score": 73,
-   "verdict": "VALOR"
-  }
- },
- {
-  "id": 4066336,
-  "name": "Lauri Markkanen",
-  "team": "UTA",
-  "gp": 18,
-  "min": 31.8,
-  "pts": 18.8,
-  "reb": 6.2,
-  "ast": 1.8,
-  "fg3m": 3.7,
-  "pts_l5": 23.6,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 19.5,
-   "side": "OVER",
-   "score": 27,
-   "verdict": "EVITAR"
+   "line": 22.5,
+   "side": "UNDER",
+   "score": 78,
+   "verdict": "NEUTRO"
   }
  },
  {
@@ -839,7 +890,31 @@
   "fg3m": 1.7,
   "pts_l5": 17.4,
   "last_game": "2026-12-30",
-  "prop": null
+  "prop": {
+   "line": 15.5,
+   "side": "OVER",
+   "score": 56,
+   "verdict": "NEUTRO"
+  }
+ },
+ {
+  "id": 4066336,
+  "name": "Lauri Markkanen",
+  "team": "UTA",
+  "gp": 19,
+  "min": 31.9,
+  "pts": 18.4,
+  "reb": 6.0,
+  "ast": 1.8,
+  "fg3m": 3.6,
+  "pts_l5": 22.0,
+  "last_game": "2027-01-01",
+  "prop": {
+   "line": 18.5,
+   "side": "UNDER",
+   "score": 38,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4279888,
@@ -853,7 +928,12 @@
   "fg3m": 1.6,
   "pts_l5": 20.0,
   "last_game": "2026-12-29",
-  "prop": null
+  "prop": {
+   "line": 20.5,
+   "side": "UNDER",
+   "score": 54,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 4395651,
@@ -867,45 +947,40 @@
   "fg3m": 2.4,
   "pts_l5": 19.4,
   "last_game": "2026-12-23",
-  "prop": null
- },
- {
-  "id": 1966,
-  "name": "LeBron James",
-  "team": "PHI",
-  "gp": 25,
-  "min": 32.4,
-  "pts": 18.0,
-  "reb": 6.8,
-  "ast": 6.7,
-  "fg3m": 1.9,
-  "pts_l5": 19.2,
-  "last_game": "2026-12-29",
   "prop": {
-   "line": 19.5,
-   "side": "OVER",
-   "score": 44,
-   "verdict": "EVITAR"
+   "line": 21.5,
+   "side": "UNDER",
+   "score": 46,
+   "verdict": "NEUTRO"
   }
  },
  {
   "id": 4395724,
   "name": "Immanuel Quickley",
   "team": "TOR",
-  "gp": 29,
-  "min": 32.2,
+  "gp": 30,
+  "min": 32.1,
   "pts": 18.0,
   "reb": 3.8,
   "ast": 7.1,
   "fg3m": 2.5,
-  "pts_l5": 22.0,
-  "last_game": "2026-12-28",
-  "prop": {
-   "line": 19.5,
-   "side": "OVER",
-   "score": 75,
-   "verdict": "FUERTE"
-  }
+  "pts_l5": 22.2,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
+  "id": 1966,
+  "name": "LeBron James",
+  "team": "PHI",
+  "gp": 26,
+  "min": 32.6,
+  "pts": 18.0,
+  "reb": 6.9,
+  "ast": 6.8,
+  "fg3m": 1.8,
+  "pts_l5": 19.8,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 4845367,
@@ -947,7 +1022,12 @@
   "fg3m": 2.4,
   "pts_l5": 21.2,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 16.5,
+   "side": "OVER",
+   "score": 71,
+   "verdict": "VALOR"
+  }
  },
  {
   "id": 4397002,
@@ -961,7 +1041,12 @@
   "fg3m": 2.0,
   "pts_l5": 14.6,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 16.5,
+   "side": "UNDER",
+   "score": 39,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 5174563,
@@ -989,7 +1074,12 @@
   "fg3m": 1.5,
   "pts_l5": 18.8,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 17.5,
+   "side": "OVER",
+   "score": 43,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 5142718,
@@ -1017,7 +1107,12 @@
   "fg3m": 2.0,
   "pts_l5": 22.2,
   "last_game": "2026-12-18",
-  "prop": null
+  "prop": {
+   "line": 21.5,
+   "side": "OVER",
+   "score": 38,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4277905,
@@ -1045,7 +1140,12 @@
   "fg3m": 3.0,
   "pts_l5": 18.6,
   "last_game": "2026-12-30",
-  "prop": null
+  "prop": {
+   "line": 18.5,
+   "side": "UNDER",
+   "score": 50,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 4900671,
@@ -1059,7 +1159,12 @@
   "fg3m": 1.0,
   "pts_l5": 16.8,
   "last_game": "2026-12-18",
-  "prop": null
+  "prop": {
+   "line": 17.5,
+   "side": "OVER",
+   "score": 69,
+   "verdict": "VALOR"
+  }
  },
  {
   "id": 4397688,
@@ -1073,7 +1178,12 @@
   "fg3m": 2.8,
   "pts_l5": 16.4,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 17.5,
+   "side": "UNDER",
+   "score": 38,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4432158,
@@ -1087,7 +1197,12 @@
   "fg3m": 1.6,
   "pts_l5": 19.0,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 18.5,
+   "side": "UNDER",
+   "score": 89,
+   "verdict": "FUERTE"
+  }
  },
  {
   "id": 4683778,
@@ -1101,26 +1216,26 @@
   "fg3m": 2.7,
   "pts_l5": 24.4,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 21.5,
+   "side": "OVER",
+   "score": 93,
+   "verdict": "FUERTE"
+  }
  },
  {
   "id": 4684740,
   "name": "Amen Thompson",
   "team": "HOU",
-  "gp": 32,
-  "min": 32.7,
+  "gp": 33,
+  "min": 32.9,
   "pts": 16.5,
-  "reb": 7.0,
-  "ast": 3.3,
-  "fg3m": 0.6,
-  "pts_l5": 13.0,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 16.5,
-   "side": "UNDER",
-   "score": 64,
-   "verdict": "VALOR"
-  }
+  "reb": 7.1,
+  "ast": 3.5,
+  "fg3m": 0.5,
+  "pts_l5": 15.4,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 3934719,
@@ -1134,7 +1249,12 @@
   "fg3m": 2.1,
   "pts_l5": 14.8,
   "last_game": "2026-12-30",
-  "prop": null
+  "prop": {
+   "line": 16.5,
+   "side": "UNDER",
+   "score": 66,
+   "verdict": "VALOR"
+  }
  },
  {
   "id": 5095151,
@@ -1148,25 +1268,11 @@
   "fg3m": 1.9,
   "pts_l5": 10.4,
   "last_game": "2026-12-30",
-  "prop": null
- },
- {
-  "id": 3913176,
-  "name": "Brandon Ingram",
-  "team": "LAC",
-  "gp": 16,
-  "min": 29.7,
-  "pts": 15.8,
-  "reb": 4.4,
-  "ast": 3.9,
-  "fg3m": 1.2,
-  "pts_l5": 12.8,
-  "last_game": "2026-12-31",
   "prop": {
    "line": 14.5,
    "side": "UNDER",
-   "score": 63,
-   "verdict": "VALOR"
+   "score": 39,
+   "verdict": "EVITAR"
   }
  },
  {
@@ -1181,7 +1287,12 @@
   "fg3m": 1.9,
   "pts_l5": 18.0,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 18.5,
+   "side": "OVER",
+   "score": 47,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 5041955,
@@ -1198,7 +1309,7 @@
   "prop": {
    "line": 13.5,
    "side": "UNDER",
-   "score": 25,
+   "score": 40,
    "verdict": "EVITAR"
   }
  },
@@ -1214,26 +1325,40 @@
   "fg3m": 2.1,
   "pts_l5": 14.2,
   "last_game": "2026-12-30",
-  "prop": null
+  "prop": {
+   "line": 15.5,
+   "side": "UNDER",
+   "score": 40,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4432639,
   "name": "Jabari Smith Jr.",
   "team": "HOU",
-  "gp": 32,
-  "min": 31.7,
-  "pts": 15.3,
-  "reb": 6.1,
-  "ast": 1.8,
+  "gp": 33,
+  "min": 31.9,
+  "pts": 15.4,
+  "reb": 6.0,
+  "ast": 1.9,
   "fg3m": 2.2,
-  "pts_l5": 14.6,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 15.5,
-   "side": "UNDER",
-   "score": 34,
-   "verdict": "EVITAR"
-  }
+  "pts_l5": 15.6,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
+  "id": 3913176,
+  "name": "Brandon Ingram",
+  "team": "LAC",
+  "gp": 17,
+  "min": 29.2,
+  "pts": 15.4,
+  "reb": 4.3,
+  "ast": 3.6,
+  "fg3m": 1.1,
+  "pts_l5": 13.2,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 5144091,
@@ -1247,6 +1372,25 @@
   "fg3m": 1.0,
   "pts_l5": 17.6,
   "last_game": "2026-12-31",
+  "prop": {
+   "line": 15.5,
+   "side": "OVER",
+   "score": 81,
+   "verdict": "FUERTE"
+  }
+ },
+ {
+  "id": 5107199,
+  "name": "Daniss Jenkins",
+  "team": "DET",
+  "gp": 34,
+  "min": 31.6,
+  "pts": 15.2,
+  "reb": 3.2,
+  "ast": 4.7,
+  "fg3m": 2.5,
+  "pts_l5": 13.6,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -1261,25 +1405,11 @@
   "fg3m": 2.0,
   "pts_l5": 18.0,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 3157465,
-  "name": "Duncan Robinson",
-  "team": "DET",
-  "gp": 26,
-  "min": 29.8,
-  "pts": 15.1,
-  "reb": 2.1,
-  "ast": 2.3,
-  "fg3m": 3.3,
-  "pts_l5": 13.8,
-  "last_game": "2026-12-30",
   "prop": {
-   "line": 14.5,
+   "line": 18.5,
    "side": "UNDER",
-   "score": 69,
-   "verdict": "VALOR"
+   "score": 75,
+   "verdict": "FUERTE"
   }
  },
  {
@@ -1294,26 +1424,26 @@
   "fg3m": 2.7,
   "pts_l5": 15.4,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 17.5,
+   "side": "UNDER",
+   "score": 61,
+   "verdict": "VALOR"
+  }
  },
  {
-  "id": 5107199,
-  "name": "Daniss Jenkins",
+  "id": 3157465,
+  "name": "Duncan Robinson",
   "team": "DET",
-  "gp": 33,
-  "min": 31.5,
+  "gp": 27,
+  "min": 29.8,
   "pts": 14.9,
-  "reb": 3.3,
-  "ast": 4.8,
-  "fg3m": 2.4,
-  "pts_l5": 12.8,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 16.5,
-   "side": "UNDER",
-   "score": 80,
-   "verdict": "FUERTE"
-  }
+  "reb": 2.1,
+  "ast": 2.3,
+  "fg3m": 3.3,
+  "pts_l5": 11.4,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 5041935,
@@ -1344,8 +1474,8 @@
   "prop": {
    "line": 16.5,
    "side": "UNDER",
-   "score": 52,
-   "verdict": "NEUTRO"
+   "score": 69,
+   "verdict": "VALOR"
   }
  },
  {
@@ -1360,31 +1490,21 @@
   "fg3m": 1.7,
   "pts_l5": 16.2,
   "last_game": "2026-12-12",
-  "prop": {
-   "line": 13.5,
-   "side": "OVER",
-   "score": 38,
-   "verdict": "EVITAR"
-  }
+  "prop": null
  },
  {
   "id": 4395702,
   "name": "Isaiah Joe",
   "team": "DET",
-  "gp": 22,
-  "min": 27.0,
+  "gp": 23,
+  "min": 27.1,
   "pts": 14.7,
-  "reb": 2.4,
-  "ast": 3.1,
-  "fg3m": 2.8,
+  "reb": 2.5,
+  "ast": 3.3,
+  "fg3m": 2.7,
   "pts_l5": 18.4,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 14.5,
-   "side": "OVER",
-   "score": 34,
-   "verdict": "EVITAR"
-  }
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 4278053,
@@ -1398,25 +1518,11 @@
   "fg3m": 1.9,
   "pts_l5": 10.0,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 4066354,
-  "name": "Payton Pritchard",
-  "team": "BOS",
-  "gp": 31,
-  "min": 28.8,
-  "pts": 14.5,
-  "reb": 2.8,
-  "ast": 4.1,
-  "fg3m": 2.5,
-  "pts_l5": 19.4,
-  "last_game": "2026-12-30",
   "prop": {
-   "line": 17.5,
-   "side": "OVER",
-   "score": 77,
-   "verdict": "FUERTE"
+   "line": 11.5,
+   "side": "UNDER",
+   "score": 37,
+   "verdict": "EVITAR"
   }
  },
  {
@@ -1431,7 +1537,12 @@
   "fg3m": 1.5,
   "pts_l5": 17.4,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 18.5,
+   "side": "UNDER",
+   "score": 31,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 3135045,
@@ -1445,7 +1556,31 @@
   "fg3m": 2.9,
   "pts_l5": 15.0,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 14.5,
+   "side": "OVER",
+   "score": 22,
+   "verdict": "EVITAR"
+  }
+ },
+ {
+  "id": 4066354,
+  "name": "Payton Pritchard",
+  "team": "BOS",
+  "gp": 32,
+  "min": 28.9,
+  "pts": 14.3,
+  "reb": 2.9,
+  "ast": 4.2,
+  "fg3m": 2.4,
+  "pts_l5": 19.0,
+  "last_game": "2027-01-01",
+  "prop": {
+   "line": 17.5,
+   "side": "UNDER",
+   "score": 51,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 4433247,
@@ -1459,7 +1594,12 @@
   "fg3m": 1.6,
   "pts_l5": 15.8,
   "last_game": "2026-12-27",
-  "prop": null
+  "prop": {
+   "line": 15.5,
+   "side": "UNDER",
+   "score": 27,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4397136,
@@ -1473,7 +1613,12 @@
   "fg3m": 2.0,
   "pts_l5": 15.0,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 12.5,
+   "side": "OVER",
+   "score": 82,
+   "verdict": "FUERTE"
+  }
  },
  {
   "id": 4433083,
@@ -1490,6 +1635,25 @@
   "prop": null
  },
  {
+  "id": 3078576,
+  "name": "Derrick White",
+  "team": "BOS",
+  "gp": 33,
+  "min": 30.8,
+  "pts": 14.1,
+  "reb": 3.7,
+  "ast": 5.1,
+  "fg3m": 2.1,
+  "pts_l5": 16.0,
+  "last_game": "2027-01-01",
+  "prop": {
+   "line": 17.5,
+   "side": "UNDER",
+   "score": 74,
+   "verdict": "VALOR"
+  }
+ },
+ {
   "id": 4065732,
   "name": "De'Andre Hunter",
   "team": "SAC",
@@ -1501,7 +1665,12 @@
   "fg3m": 2.0,
   "pts_l5": 10.8,
   "last_game": "2026-12-29",
-  "prop": null
+  "prop": {
+   "line": 14.5,
+   "side": "UNDER",
+   "score": 71,
+   "verdict": "VALOR"
+  }
  },
  {
   "id": 4066648,
@@ -1515,7 +1684,12 @@
   "fg3m": 2.3,
   "pts_l5": 12.8,
   "last_game": "2026-12-23",
-  "prop": null
+  "prop": {
+   "line": 13.5,
+   "side": "UNDER",
+   "score": 30,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 3995,
@@ -1529,21 +1703,12 @@
   "fg3m": 2.4,
   "pts_l5": 16.0,
   "last_game": "2026-12-29",
-  "prop": null
- },
- {
-  "id": 3155942,
-  "name": "Domantas Sabonis",
-  "team": "SAC",
-  "gp": 31,
-  "min": 30.4,
-  "pts": 14.0,
-  "reb": 12.5,
-  "ast": 4.4,
-  "fg3m": 0.2,
-  "pts_l5": 12.2,
-  "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 14.5,
+   "side": "OVER",
+   "score": 41,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4278078,
@@ -1560,7 +1725,26 @@
   "prop": {
    "line": 13.5,
    "side": "OVER",
-   "score": 37,
+   "score": 24,
+   "verdict": "EVITAR"
+  }
+ },
+ {
+  "id": 3155942,
+  "name": "Domantas Sabonis",
+  "team": "SAC",
+  "gp": 31,
+  "min": 30.4,
+  "pts": 14.0,
+  "reb": 12.5,
+  "ast": 4.4,
+  "fg3m": 0.2,
+  "pts_l5": 12.2,
+  "last_game": "2026-12-31",
+  "prop": {
+   "line": 12.5,
+   "side": "UNDER",
+   "score": 17,
    "verdict": "EVITAR"
   }
  },
@@ -1576,24 +1760,10 @@
   "fg3m": 3.1,
   "pts_l5": 17.2,
   "last_game": "2026-12-29",
-  "prop": null
- },
- {
-  "id": 4702382,
-  "name": "Tristan da Silva",
-  "team": "ORL",
-  "gp": 31,
-  "min": 30.5,
-  "pts": 13.9,
-  "reb": 3.8,
-  "ast": 1.5,
-  "fg3m": 3.2,
-  "pts_l5": 12.8,
-  "last_game": "2026-12-31",
   "prop": {
-   "line": 13.5,
+   "line": 17.5,
    "side": "UNDER",
-   "score": 64,
+   "score": 72,
    "verdict": "VALOR"
   }
  },
@@ -1609,7 +1779,12 @@
   "fg3m": 2.0,
   "pts_l5": 19.8,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 19.5,
+   "side": "UNDER",
+   "score": 46,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 4432847,
@@ -1623,7 +1798,12 @@
   "fg3m": 1.5,
   "pts_l5": 17.0,
   "last_game": "2026-12-21",
-  "prop": null
+  "prop": {
+   "line": 15.5,
+   "side": "UNDER",
+   "score": 41,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 6475,
@@ -1637,7 +1817,12 @@
   "fg3m": 3.5,
   "pts_l5": 10.8,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 12.5,
+   "side": "UNDER",
+   "score": 49,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 4397183,
@@ -1651,26 +1836,26 @@
   "fg3m": 2.7,
   "pts_l5": 13.2,
   "last_game": "2026-12-17",
-  "prop": null
+  "prop": {
+   "line": 12.5,
+   "side": "OVER",
+   "score": 22,
+   "verdict": "EVITAR"
+  }
  },
  {
-  "id": 3078576,
-  "name": "Derrick White",
-  "team": "BOS",
+  "id": 4702382,
+  "name": "Tristan da Silva",
+  "team": "ORL",
   "gp": 32,
   "min": 30.6,
   "pts": 13.7,
-  "reb": 3.6,
-  "ast": 5.0,
-  "fg3m": 2.1,
-  "pts_l5": 13.6,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 15.5,
-   "side": "OVER",
-   "score": 41,
-   "verdict": "EVITAR"
-  }
+  "reb": 3.8,
+  "ast": 1.6,
+  "fg3m": 3.2,
+  "pts_l5": 12.2,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 4593803,
@@ -1684,7 +1869,12 @@
   "fg3m": 1.0,
   "pts_l5": 13.7,
   "last_game": "2026-10-25",
-  "prop": null
+  "prop": {
+   "line": 13.5,
+   "side": "OVER",
+   "score": 78,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 2490149,
@@ -1698,24 +1888,10 @@
   "fg3m": 1.8,
   "pts_l5": 15.2,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 4712849,
-  "name": "Anthony Black",
-  "team": "ORL",
-  "gp": 29,
-  "min": 31.3,
-  "pts": 13.5,
-  "reb": 5.2,
-  "ast": 4.9,
-  "fg3m": 1.5,
-  "pts_l5": 15.8,
-  "last_game": "2026-12-31",
   "prop": {
    "line": 13.5,
    "side": "OVER",
-   "score": 24,
+   "score": 23,
    "verdict": "EVITAR"
   }
  },
@@ -1731,12 +1907,7 @@
   "fg3m": 1.6,
   "pts_l5": 13.6,
   "last_game": "2026-12-30",
-  "prop": {
-   "line": 11.5,
-   "side": "OVER",
-   "score": 75,
-   "verdict": "FUERTE"
-  }
+  "prop": null
  },
  {
   "id": 3133603,
@@ -1750,26 +1921,26 @@
   "fg3m": 1.7,
   "pts_l5": 13.2,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 5082206,
-  "name": "Brayden Burries",
-  "team": "MIL",
-  "gp": 35,
-  "min": 25.7,
-  "pts": 13.2,
-  "reb": 5.4,
-  "ast": 2.9,
-  "fg3m": 1.3,
-  "pts_l5": 19.8,
-  "last_game": "2026-12-31",
   "prop": {
-   "line": 17.5,
-   "side": "UNDER",
-   "score": 42,
+   "line": 13.5,
+   "side": "OVER",
+   "score": 32,
    "verdict": "EVITAR"
   }
+ },
+ {
+  "id": 4712849,
+  "name": "Anthony Black",
+  "team": "ORL",
+  "gp": 30,
+  "min": 31.4,
+  "pts": 13.2,
+  "reb": 5.2,
+  "ast": 4.9,
+  "fg3m": 1.5,
+  "pts_l5": 13.2,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 4397014,
@@ -1783,7 +1954,12 @@
   "fg3m": 2.1,
   "pts_l5": 15.6,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 14.5,
+   "side": "OVER",
+   "score": 22,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 3134907,
@@ -1797,12 +1973,7 @@
   "fg3m": 1.7,
   "pts_l5": 12.2,
   "last_game": "2026-12-23",
-  "prop": {
-   "line": 14.5,
-   "side": "UNDER",
-   "score": 70,
-   "verdict": "VALOR"
-  }
+  "prop": null
  },
  {
   "id": 4066328,
@@ -1816,45 +1987,26 @@
   "fg3m": 0.1,
   "pts_l5": 14.6,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 3448,
-  "name": "Brook Lopez",
-  "team": "LAC",
-  "gp": 33,
-  "min": 24.0,
-  "pts": 13.0,
-  "reb": 5.0,
-  "ast": 1.6,
-  "fg3m": 1.8,
-  "pts_l5": 13.0,
-  "last_game": "2026-12-31",
   "prop": {
-   "line": 11.5,
-   "side": "UNDER",
-   "score": 28,
+   "line": 12.5,
+   "side": "OVER",
+   "score": 33,
    "verdict": "EVITAR"
   }
  },
  {
-  "id": 4277961,
-  "name": "Jaren Jackson Jr.",
-  "team": "UTA",
-  "gp": 12,
-  "min": 21.4,
-  "pts": 12.9,
-  "reb": 4.5,
-  "ast": 1.8,
-  "fg3m": 0.9,
-  "pts_l5": 9.6,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 11.5,
-   "side": "UNDER",
-   "score": 52,
-   "verdict": "NEUTRO"
-  }
+  "id": 5082206,
+  "name": "Brayden Burries",
+  "team": "MIL",
+  "gp": 36,
+  "min": 26.0,
+  "pts": 13.0,
+  "reb": 5.5,
+  "ast": 2.8,
+  "fg3m": 1.3,
+  "pts_l5": 17.8,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 4592492,
@@ -1868,7 +2020,12 @@
   "fg3m": 2.7,
   "pts_l5": 18.6,
   "last_game": "2026-12-23",
-  "prop": null
+  "prop": {
+   "line": 18.5,
+   "side": "UNDER",
+   "score": 61,
+   "verdict": "VALOR"
+  }
  },
  {
   "id": 5279130,
@@ -1882,7 +2039,12 @@
   "fg3m": 1.5,
   "pts_l5": 13.0,
   "last_game": "2026-11-20",
-  "prop": null
+  "prop": {
+   "line": 14.5,
+   "side": "UNDER",
+   "score": 48,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 4397189,
@@ -1896,24 +2058,43 @@
   "fg3m": 2.0,
   "pts_l5": 9.4,
   "last_game": "2026-12-18",
+  "prop": {
+   "line": 10.5,
+   "side": "OVER",
+   "score": 30,
+   "verdict": "EVITAR"
+  }
+ },
+ {
+  "id": 4397140,
+  "name": "Kevin Porter Jr.",
+  "team": "ORL",
+  "gp": 15,
+  "min": 19.2,
+  "pts": 12.7,
+  "reb": 3.5,
+  "ast": 2.9,
+  "fg3m": 1.3,
+  "pts_l5": 16.8,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
-  "id": 4432165,
-  "name": "Jalen Suggs",
-  "team": "ORL",
-  "gp": 25,
-  "min": 29.1,
+  "id": 4277961,
+  "name": "Jaren Jackson Jr.",
+  "team": "UTA",
+  "gp": 13,
+  "min": 21.3,
   "pts": 12.7,
-  "reb": 5.3,
-  "ast": 5.3,
-  "fg3m": 1.6,
-  "pts_l5": 10.0,
-  "last_game": "2026-12-31",
+  "reb": 4.2,
+  "ast": 1.8,
+  "fg3m": 0.8,
+  "pts_l5": 9.6,
+  "last_game": "2027-01-01",
   "prop": {
-   "line": 17.5,
+   "line": 10.5,
    "side": "UNDER",
-   "score": 69,
+   "score": 55,
    "verdict": "NEUTRO"
   }
  },
@@ -1929,12 +2110,35 @@
   "fg3m": 1.8,
   "pts_l5": 18.0,
   "last_game": "2026-12-27",
-  "prop": {
-   "line": 15.5,
-   "side": "UNDER",
-   "score": 23,
-   "verdict": "EVITAR"
-  }
+  "prop": null
+ },
+ {
+  "id": 4432165,
+  "name": "Jalen Suggs",
+  "team": "ORL",
+  "gp": 26,
+  "min": 28.9,
+  "pts": 12.7,
+  "reb": 5.3,
+  "ast": 5.3,
+  "fg3m": 1.7,
+  "pts_l5": 9.4,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
+  "id": 3448,
+  "name": "Brook Lopez",
+  "team": "LAC",
+  "gp": 34,
+  "min": 23.9,
+  "pts": 12.6,
+  "reb": 4.9,
+  "ast": 1.7,
+  "fg3m": 1.8,
+  "pts_l5": 9.4,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 4395626,
@@ -1948,6 +2152,25 @@
   "fg3m": 0.3,
   "pts_l5": 13.6,
   "last_game": "2026-12-30",
+  "prop": {
+   "line": 14.5,
+   "side": "UNDER",
+   "score": 51,
+   "verdict": "NEUTRO"
+  }
+ },
+ {
+  "id": 5105623,
+  "name": "Kel'el Ware",
+  "team": "MIL",
+  "gp": 36,
+  "min": 24.4,
+  "pts": 12.5,
+  "reb": 8.5,
+  "ast": 1.5,
+  "fg3m": 1.0,
+  "pts_l5": 19.6,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -1962,26 +2185,26 @@
   "fg3m": 1.5,
   "pts_l5": 12.6,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 11.5,
+   "side": "OVER",
+   "score": 22,
+   "verdict": "EVITAR"
+  }
  },
  {
-  "id": 5105623,
-  "name": "Kel'el Ware",
-  "team": "MIL",
-  "gp": 35,
-  "min": 24.3,
+  "id": 4433621,
+  "name": "Jalen Duren",
+  "team": "DET",
+  "gp": 5,
+  "min": 17.6,
   "pts": 12.4,
-  "reb": 8.4,
-  "ast": 1.5,
-  "fg3m": 1.0,
-  "pts_l5": 18.6,
-  "last_game": "2026-12-31",
-  "prop": {
-   "line": 17.5,
-   "side": "UNDER",
-   "score": 64,
-   "verdict": "VALOR"
-  }
+  "reb": 7.8,
+  "ast": 2.2,
+  "fg3m": 0.4,
+  "pts_l5": 12.4,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 4066259,
@@ -2012,25 +2235,6 @@
   "prop": null
  },
  {
-  "id": 4433621,
-  "name": "Jalen Duren",
-  "team": "DET",
-  "gp": 4,
-  "min": 17.8,
-  "pts": 12.2,
-  "reb": 8.0,
-  "ast": 2.0,
-  "fg3m": 0.5,
-  "pts_l5": 12.2,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 12.5,
-   "side": "UNDER",
-   "score": 39,
-   "verdict": "EVITAR"
-  }
- },
- {
   "id": 3907497,
   "name": "Dejounte Murray",
   "team": "PHX",
@@ -2042,6 +2246,25 @@
   "fg3m": 0.9,
   "pts_l5": 12.4,
   "last_game": "2026-12-30",
+  "prop": {
+   "line": 11.5,
+   "side": "OVER",
+   "score": 64,
+   "verdict": "VALOR"
+  }
+ },
+ {
+  "id": 5093267,
+  "name": "Collin Murray-Boyles",
+  "team": "TOR",
+  "gp": 28,
+  "min": 25.2,
+  "pts": 12.2,
+  "reb": 6.0,
+  "ast": 2.2,
+  "fg3m": 0.6,
+  "pts_l5": 16.8,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -2056,26 +2279,26 @@
   "fg3m": 1.6,
   "pts_l5": 6.4,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 4397140,
-  "name": "Kevin Porter Jr.",
-  "team": "ORL",
-  "gp": 14,
-  "min": 18.5,
-  "pts": 12.2,
-  "reb": 3.6,
-  "ast": 2.8,
-  "fg3m": 1.1,
-  "pts_l5": 14.8,
-  "last_game": "2026-12-31",
   "prop": {
-   "line": 12.5,
-   "side": "OVER",
-   "score": 18,
+   "line": 9.5,
+   "side": "UNDER",
+   "score": 22,
    "verdict": "EVITAR"
   }
+ },
+ {
+  "id": 5254165,
+  "name": "Keaton Wagler",
+  "team": "LAC",
+  "gp": 33,
+  "min": 22.0,
+  "pts": 12.2,
+  "reb": 3.4,
+  "ast": 2.5,
+  "fg3m": 1.5,
+  "pts_l5": 17.8,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 3908845,
@@ -2089,12 +2312,7 @@
   "fg3m": 1.7,
   "pts_l5": 11.4,
   "last_game": "2026-12-26",
-  "prop": {
-   "line": 13.5,
-   "side": "UNDER",
-   "score": 66,
-   "verdict": "VALOR"
-  }
+  "prop": null
  },
  {
   "id": 3138196,
@@ -2108,7 +2326,12 @@
   "fg3m": 1.9,
   "pts_l5": 11.8,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 11.5,
+   "side": "OVER",
+   "score": 21,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4433136,
@@ -2122,6 +2345,25 @@
   "fg3m": 0.0,
   "pts_l5": 9.4,
   "last_game": "2026-12-29",
+  "prop": {
+   "line": 10.5,
+   "side": "UNDER",
+   "score": 36,
+   "verdict": "EVITAR"
+  }
+ },
+ {
+  "id": 4277847,
+  "name": "Wendell Carter Jr.",
+  "team": "ORL",
+  "gp": 33,
+  "min": 31.4,
+  "pts": 12.0,
+  "reb": 8.4,
+  "ast": 1.7,
+  "fg3m": 1.1,
+  "pts_l5": 12.4,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -2136,21 +2378,12 @@
   "fg3m": 1.9,
   "pts_l5": 16.6,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 4433255,
-  "name": "Chet Holmgren",
-  "team": "OKC",
-  "gp": 3,
-  "min": 30.0,
-  "pts": 12.0,
-  "reb": 9.3,
-  "ast": 1.3,
-  "fg3m": 0.7,
-  "pts_l5": 12.0,
-  "last_game": "2026-10-25",
-  "prop": null
+  "prop": {
+   "line": 16.5,
+   "side": "UNDER",
+   "score": 62,
+   "verdict": "VALOR"
+  }
  },
  {
   "id": 4017837,
@@ -2164,25 +2397,30 @@
   "fg3m": 0.0,
   "pts_l5": 12.8,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 13.5,
+   "side": "UNDER",
+   "score": 31,
+   "verdict": "EVITAR"
+  }
  },
  {
-  "id": 2991230,
-  "name": "Fred VanVleet",
-  "team": "HOU",
-  "gp": 27,
-  "min": 29.6,
+  "id": 4433255,
+  "name": "Chet Holmgren",
+  "team": "OKC",
+  "gp": 3,
+  "min": 30.0,
   "pts": 12.0,
-  "reb": 2.6,
-  "ast": 5.5,
-  "fg3m": 2.5,
-  "pts_l5": 9.8,
-  "last_game": "2026-12-29",
+  "reb": 9.3,
+  "ast": 1.3,
+  "fg3m": 0.7,
+  "pts_l5": 12.0,
+  "last_game": "2026-10-25",
   "prop": {
-   "line": 8.5,
+   "line": 12.5,
    "side": "OVER",
-   "score": 60,
-   "verdict": "VALOR"
+   "score": 69,
+   "verdict": "EVITAR"
   }
  },
  {
@@ -2197,24 +2435,10 @@
   "fg3m": 0.8,
   "pts_l5": 17.0,
   "last_game": "2026-12-30",
-  "prop": null
- },
- {
-  "id": 4277847,
-  "name": "Wendell Carter Jr.",
-  "team": "ORL",
-  "gp": 32,
-  "min": 31.2,
-  "pts": 11.8,
-  "reb": 8.5,
-  "ast": 1.7,
-  "fg3m": 1.0,
-  "pts_l5": 10.4,
-  "last_game": "2026-12-31",
   "prop": {
-   "line": 9.5,
-   "side": "OVER",
-   "score": 33,
+   "line": 14.5,
+   "side": "UNDER",
+   "score": 29,
    "verdict": "EVITAR"
   }
  },
@@ -2230,63 +2454,11 @@
   "fg3m": 1.6,
   "pts_l5": 15.4,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 5254165,
-  "name": "Keaton Wagler",
-  "team": "LAC",
-  "gp": 32,
-  "min": 21.8,
-  "pts": 11.8,
-  "reb": 3.4,
-  "ast": 2.5,
-  "fg3m": 1.4,
-  "pts_l5": 13.8,
-  "last_game": "2026-12-31",
   "prop": {
    "line": 12.5,
-   "side": "UNDER",
-   "score": 42,
-   "verdict": "EVITAR"
-  }
- },
- {
-  "id": 5105839,
-  "name": "Brice Sensabaugh",
-  "team": "UTA",
-  "gp": 34,
-  "min": 20.7,
-  "pts": 11.7,
-  "reb": 3.7,
-  "ast": 1.6,
-  "fg3m": 2.0,
-  "pts_l5": 7.6,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 12.5,
-   "side": "UNDER",
-   "score": 66,
-   "verdict": "NEUTRO"
-  }
- },
- {
-  "id": 5093267,
-  "name": "Collin Murray-Boyles",
-  "team": "TOR",
-  "gp": 27,
-  "min": 25.1,
-  "pts": 11.7,
-  "reb": 6.0,
-  "ast": 2.2,
-  "fg3m": 0.6,
-  "pts_l5": 15.6,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 14.5,
    "side": "OVER",
-   "score": 48,
-   "verdict": "NEUTRO"
+   "score": 41,
+   "verdict": "EVITAR"
   }
  },
  {
@@ -2301,7 +2473,31 @@
   "fg3m": 0.1,
   "pts_l5": 14.0,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 14.5,
+   "side": "OVER",
+   "score": 47,
+   "verdict": "NEUTRO"
+  }
+ },
+ {
+  "id": 5105839,
+  "name": "Brice Sensabaugh",
+  "team": "UTA",
+  "gp": 35,
+  "min": 20.9,
+  "pts": 11.6,
+  "reb": 3.7,
+  "ast": 1.7,
+  "fg3m": 2.0,
+  "pts_l5": 7.6,
+  "last_game": "2027-01-01",
+  "prop": {
+   "line": 12.5,
+   "side": "UNDER",
+   "score": 67,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 4278355,
@@ -2315,6 +2511,25 @@
   "fg3m": 1.8,
   "pts_l5": 13.2,
   "last_game": "2026-12-31",
+  "prop": {
+   "line": 12.5,
+   "side": "OVER",
+   "score": 39,
+   "verdict": "EVITAR"
+  }
+ },
+ {
+  "id": 2991230,
+  "name": "Fred VanVleet",
+  "team": "HOU",
+  "gp": 28,
+  "min": 29.7,
+  "pts": 11.6,
+  "reb": 2.5,
+  "ast": 5.5,
+  "fg3m": 2.4,
+  "pts_l5": 8.4,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -2329,6 +2544,25 @@
   "fg3m": 0.7,
   "pts_l5": 13.4,
   "last_game": "2026-12-29",
+  "prop": {
+   "line": 10.5,
+   "side": "OVER",
+   "score": 55,
+   "verdict": "NEUTRO"
+  }
+ },
+ {
+  "id": 4684742,
+  "name": "Ausar Thompson",
+  "team": "DET",
+  "gp": 33,
+  "min": 29.6,
+  "pts": 11.3,
+  "reb": 8.5,
+  "ast": 5.8,
+  "fg3m": 0.0,
+  "pts_l5": 10.6,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -2343,7 +2577,12 @@
   "fg3m": 1.6,
   "pts_l5": 8.2,
   "last_game": "2026-12-29",
-  "prop": null
+  "prop": {
+   "line": 10.5,
+   "side": "UNDER",
+   "score": 44,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4869780,
@@ -2357,25 +2596,11 @@
   "fg3m": 0.4,
   "pts_l5": 11.2,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 4684742,
-  "name": "Ausar Thompson",
-  "team": "DET",
-  "gp": 32,
-  "min": 29.6,
-  "pts": 11.2,
-  "reb": 8.4,
-  "ast": 5.8,
-  "fg3m": 0.0,
-  "pts_l5": 10.2,
-  "last_game": "2026-12-30",
   "prop": {
-   "line": 11.5,
-   "side": "UNDER",
-   "score": 77,
-   "verdict": "FUERTE"
+   "line": 9.5,
+   "side": "OVER",
+   "score": 67,
+   "verdict": "VALOR"
   }
  },
  {
@@ -2390,7 +2615,12 @@
   "fg3m": 2.4,
   "pts_l5": 10.0,
   "last_game": "2026-12-30",
-  "prop": null
+  "prop": {
+   "line": 10.5,
+   "side": "UNDER",
+   "score": 31,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 5175643,
@@ -2404,24 +2634,29 @@
   "fg3m": 2.0,
   "pts_l5": 9.6,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 4397424,
-  "name": "Neemias Queta",
-  "team": "BOS",
-  "gp": 31,
-  "min": 23.5,
-  "pts": 11.1,
-  "reb": 7.5,
-  "ast": 2.1,
-  "fg3m": 0.5,
-  "pts_l5": 12.2,
-  "last_game": "2026-12-30",
   "prop": {
    "line": 12.5,
-   "side": "OVER",
-   "score": 36,
+   "side": "UNDER",
+   "score": 57,
+   "verdict": "NEUTRO"
+  }
+ },
+ {
+  "id": 4432174,
+  "name": "Cam Thomas",
+  "team": "UTA",
+  "gp": 14,
+  "min": 16.8,
+  "pts": 11.1,
+  "reb": 2.1,
+  "ast": 2.7,
+  "fg3m": 1.1,
+  "pts_l5": 14.8,
+  "last_game": "2027-01-01",
+  "prop": {
+   "line": 12.5,
+   "side": "UNDER",
+   "score": 37,
    "verdict": "EVITAR"
   }
  },
@@ -2437,7 +2672,12 @@
   "fg3m": 1.2,
   "pts_l5": 11.2,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 9.5,
+   "side": "OVER",
+   "score": 19,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 6440,
@@ -2465,12 +2705,21 @@
   "fg3m": 0.0,
   "pts_l5": 15.2,
   "last_game": "2026-12-30",
-  "prop": {
-   "line": 14.5,
-   "side": "OVER",
-   "score": 37,
-   "verdict": "EVITAR"
-  }
+  "prop": null
+ },
+ {
+  "id": 4684272,
+  "name": "Ja'Kobe Walter",
+  "team": "TOR",
+  "gp": 34,
+  "min": 31.1,
+  "pts": 11.0,
+  "reb": 3.6,
+  "ast": 1.9,
+  "fg3m": 2.1,
+  "pts_l5": 9.2,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 4601025,
@@ -2484,6 +2733,44 @@
   "fg3m": 1.2,
   "pts_l5": 9.8,
   "last_game": "2026-12-31",
+  "prop": {
+   "line": 11.5,
+   "side": "UNDER",
+   "score": 58,
+   "verdict": "NEUTRO"
+  }
+ },
+ {
+  "id": 4397424,
+  "name": "Neemias Queta",
+  "team": "BOS",
+  "gp": 32,
+  "min": 23.4,
+  "pts": 10.9,
+  "reb": 7.4,
+  "ast": 2.1,
+  "fg3m": 0.4,
+  "pts_l5": 12.6,
+  "last_game": "2027-01-01",
+  "prop": {
+   "line": 11.5,
+   "side": "UNDER",
+   "score": 28,
+   "verdict": "EVITAR"
+  }
+ },
+ {
+  "id": 4433192,
+  "name": "Tari Eason",
+  "team": "HOU",
+  "gp": 32,
+  "min": 24.3,
+  "pts": 10.9,
+  "reb": 5.8,
+  "ast": 1.7,
+  "fg3m": 1.3,
+  "pts_l5": 13.2,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -2498,7 +2785,12 @@
   "fg3m": 2.0,
   "pts_l5": 7.0,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 8.5,
+   "side": "UNDER",
+   "score": 48,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 5160992,
@@ -2526,64 +2818,26 @@
   "fg3m": 2.4,
   "pts_l5": 15.4,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 12.5,
+   "side": "OVER",
+   "score": 67,
+   "verdict": "VALOR"
+  }
  },
  {
   "id": 3064290,
   "name": "Aaron Gordon",
   "team": "LAC",
-  "gp": 29,
-  "min": 27.8,
-  "pts": 10.8,
-  "reb": 5.3,
-  "ast": 2.6,
-  "fg3m": 0.9,
-  "pts_l5": 14.0,
-  "last_game": "2026-12-31",
-  "prop": {
-   "line": 10.5,
-   "side": "OVER",
-   "score": 25,
-   "verdict": "EVITAR"
-  }
- },
- {
-  "id": 4433192,
-  "name": "Tari Eason",
-  "team": "HOU",
-  "gp": 31,
-  "min": 24.3,
-  "pts": 10.8,
-  "reb": 5.8,
-  "ast": 1.6,
-  "fg3m": 1.3,
-  "pts_l5": 13.2,
-  "last_game": "2026-12-27",
-  "prop": {
-   "line": 12.5,
-   "side": "UNDER",
-   "score": 42,
-   "verdict": "EVITAR"
-  }
- },
- {
-  "id": 4684272,
-  "name": "Ja'Kobe Walter",
-  "team": "TOR",
-  "gp": 33,
-  "min": 31.1,
-  "pts": 10.8,
-  "reb": 3.6,
-  "ast": 2.0,
-  "fg3m": 2.1,
-  "pts_l5": 6.6,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 10.5,
-   "side": "UNDER",
-   "score": 33,
-   "verdict": "EVITAR"
-  }
+  "gp": 30,
+  "min": 27.5,
+  "pts": 10.7,
+  "reb": 5.4,
+  "ast": 2.5,
+  "fg3m": 0.8,
+  "pts_l5": 12.0,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 4277956,
@@ -2600,44 +2854,6 @@
   "prop": null
  },
  {
-  "id": 4432174,
-  "name": "Cam Thomas",
-  "team": "UTA",
-  "gp": 13,
-  "min": 16.3,
-  "pts": 10.7,
-  "reb": 1.9,
-  "ast": 2.7,
-  "fg3m": 1.2,
-  "pts_l5": 12.4,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 11.5,
-   "side": "UNDER",
-   "score": 32,
-   "verdict": "EVITAR"
-  }
- },
- {
-  "id": 4278562,
-  "name": "Paul Reed",
-  "team": "DET",
-  "gp": 27,
-  "min": 24.2,
-  "pts": 10.7,
-  "reb": 6.9,
-  "ast": 2.0,
-  "fg3m": 0.3,
-  "pts_l5": 9.4,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 9.5,
-   "side": "UNDER",
-   "score": 32,
-   "verdict": "EVITAR"
-  }
- },
- {
   "id": 2990984,
   "name": "Buddy Hield",
   "team": "CHI",
@@ -2649,6 +2865,25 @@
   "fg3m": 2.5,
   "pts_l5": 11.0,
   "last_game": "2026-12-30",
+  "prop": {
+   "line": 10.5,
+   "side": "OVER",
+   "score": 29,
+   "verdict": "EVITAR"
+  }
+ },
+ {
+  "id": 4066372,
+  "name": "Kevin Huerter",
+  "team": "DET",
+  "gp": 33,
+  "min": 27.1,
+  "pts": 10.5,
+  "reb": 3.0,
+  "ast": 3.3,
+  "fg3m": 1.5,
+  "pts_l5": 12.8,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -2663,7 +2898,12 @@
   "fg3m": 1.1,
   "pts_l5": 8.8,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 10.5,
+   "side": "UNDER",
+   "score": 39,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4397020,
@@ -2677,7 +2917,12 @@
   "fg3m": 1.7,
   "pts_l5": 14.4,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 11.5,
+   "side": "OVER",
+   "score": 10,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4432810,
@@ -2694,6 +2939,25 @@
   "prop": null
  },
  {
+  "id": 4278594,
+  "name": "Naji Marshall",
+  "team": "DAL",
+  "gp": 28,
+  "min": 22.5,
+  "pts": 10.5,
+  "reb": 2.4,
+  "ast": 2.8,
+  "fg3m": 0.9,
+  "pts_l5": 10.4,
+  "last_game": "2027-01-01",
+  "prop": {
+   "line": 10.5,
+   "side": "UNDER",
+   "score": 26,
+   "verdict": "EVITAR"
+  }
+ },
+ {
   "id": 4871145,
   "name": "Josh Giddey",
   "team": "CHI",
@@ -2705,25 +2969,11 @@
   "fg3m": 1.1,
   "pts_l5": 10.6,
   "last_game": "2026-12-30",
-  "prop": null
- },
- {
-  "id": 4066372,
-  "name": "Kevin Huerter",
-  "team": "DET",
-  "gp": 32,
-  "min": 27.1,
-  "pts": 10.4,
-  "reb": 3.0,
-  "ast": 3.2,
-  "fg3m": 1.5,
-  "pts_l5": 11.6,
-  "last_game": "2026-12-30",
   "prop": {
-   "line": 11.5,
-   "side": "UNDER",
-   "score": 56,
-   "verdict": "NEUTRO"
+   "line": 10.5,
+   "side": "OVER",
+   "score": 33,
+   "verdict": "EVITAR"
   }
  },
  {
@@ -2738,7 +2988,12 @@
   "fg3m": 1.4,
   "pts_l5": 8.2,
   "last_game": "2026-12-28",
-  "prop": null
+  "prop": {
+   "line": 9.5,
+   "side": "UNDER",
+   "score": 31,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4592479,
@@ -2755,23 +3010,18 @@
   "prop": null
  },
  {
-  "id": 4278594,
-  "name": "Naji Marshall",
-  "team": "DAL",
-  "gp": 27,
-  "min": 22.3,
-  "pts": 10.3,
-  "reb": 2.4,
-  "ast": 2.8,
-  "fg3m": 1.0,
-  "pts_l5": 10.6,
-  "last_game": "2026-12-29",
-  "prop": {
-   "line": 9.5,
-   "side": "OVER",
-   "score": 17,
-   "verdict": "EVITAR"
-  }
+  "id": 4278562,
+  "name": "Paul Reed",
+  "team": "DET",
+  "gp": 28,
+  "min": 23.6,
+  "pts": 10.4,
+  "reb": 6.6,
+  "ast": 1.9,
+  "fg3m": 0.3,
+  "pts_l5": 7.4,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 4278049,
@@ -2788,7 +3038,7 @@
   "prop": {
    "line": 14.5,
    "side": "UNDER",
-   "score": 66,
+   "score": 69,
    "verdict": "NEUTRO"
   }
  },
@@ -2804,7 +3054,12 @@
   "fg3m": 0.0,
   "pts_l5": 17.4,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 13.5,
+   "side": "OVER",
+   "score": 39,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 2991070,
@@ -2846,7 +3101,12 @@
   "fg3m": 2.2,
   "pts_l5": 10.2,
   "last_game": "2026-12-14",
-  "prop": null
+  "prop": {
+   "line": 10.5,
+   "side": "UNDER",
+   "score": 37,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4277811,
@@ -2860,7 +3120,12 @@
   "fg3m": 0.9,
   "pts_l5": 9.0,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 9.5,
+   "side": "UNDER",
+   "score": 32,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4397077,
@@ -2877,7 +3142,7 @@
   "prop": {
    "line": 11.5,
    "side": "UNDER",
-   "score": 62,
+   "score": 70,
    "verdict": "VALOR"
   }
  },
@@ -2893,7 +3158,12 @@
   "fg3m": 0.0,
   "pts_l5": 7.0,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 10.5,
+   "side": "UNDER",
+   "score": 59,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 4869342,
@@ -2907,7 +3177,31 @@
   "fg3m": 0.4,
   "pts_l5": 13.0,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 10.5,
+   "side": "OVER",
+   "score": 23,
+   "verdict": "EVITAR"
+  }
+ },
+ {
+  "id": 5211175,
+  "name": "Zaccharie Risacher",
+  "team": "DAL",
+  "gp": 32,
+  "min": 25.0,
+  "pts": 9.8,
+  "reb": 4.4,
+  "ast": 1.2,
+  "fg3m": 1.0,
+  "pts_l5": 13.0,
+  "last_game": "2027-01-01",
+  "prop": {
+   "line": 12.5,
+   "side": "UNDER",
+   "score": 48,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 3978,
@@ -2921,7 +3215,12 @@
   "fg3m": 0.2,
   "pts_l5": 8.4,
   "last_game": "2026-12-23",
-  "prop": null
+  "prop": {
+   "line": 9.5,
+   "side": "UNDER",
+   "score": 20,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4280151,
@@ -2935,24 +3234,10 @@
   "fg3m": 1.8,
   "pts_l5": 10.0,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 5211175,
-  "name": "Zaccharie Risacher",
-  "team": "DAL",
-  "gp": 31,
-  "min": 24.7,
-  "pts": 9.7,
-  "reb": 4.3,
-  "ast": 1.1,
-  "fg3m": 1.0,
-  "pts_l5": 13.0,
-  "last_game": "2026-12-29",
   "prop": {
-   "line": 11.5,
-   "side": "OVER",
-   "score": 23,
+   "line": 10.5,
+   "side": "UNDER",
+   "score": 43,
    "verdict": "EVITAR"
   }
  },
@@ -2968,45 +3253,26 @@
   "fg3m": 0.3,
   "pts_l5": 8.0,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 4351851,
-  "name": "Anfernee Simons",
-  "team": "PHI",
-  "gp": 34,
-  "min": 21.7,
-  "pts": 9.6,
-  "reb": 1.6,
-  "ast": 1.2,
-  "fg3m": 2.2,
-  "pts_l5": 11.6,
-  "last_game": "2026-12-30",
   "prop": {
-   "line": 8.5,
-   "side": "OVER",
-   "score": 68,
-   "verdict": "VALOR"
+   "line": 9.5,
+   "side": "UNDER",
+   "score": 34,
+   "verdict": "EVITAR"
   }
  },
  {
   "id": 4431893,
   "name": "Jamison Battle",
   "team": "TOR",
-  "gp": 29,
-  "min": 20.3,
+  "gp": 30,
+  "min": 20.4,
   "pts": 9.6,
-  "reb": 3.2,
+  "reb": 3.3,
   "ast": 0.5,
   "fg3m": 2.1,
-  "pts_l5": 9.8,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 10.5,
-   "side": "OVER",
-   "score": 36,
-   "verdict": "EVITAR"
-  }
+  "pts_l5": 8.6,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 3032979,
@@ -3020,7 +3286,12 @@
   "fg3m": 1.0,
   "pts_l5": 15.2,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 9.5,
+   "side": "OVER",
+   "score": 58,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 5149077,
@@ -3034,26 +3305,40 @@
   "fg3m": 0.6,
   "pts_l5": 12.8,
   "last_game": "2026-12-31",
+  "prop": {
+   "line": 14.5,
+   "side": "UNDER",
+   "score": 88,
+   "verdict": "FUERTE"
+  }
+ },
+ {
+  "id": 4351851,
+  "name": "Anfernee Simons",
+  "team": "PHI",
+  "gp": 35,
+  "min": 21.7,
+  "pts": 9.4,
+  "reb": 1.6,
+  "ast": 1.2,
+  "fg3m": 2.1,
+  "pts_l5": 9.2,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
   "id": 4711272,
   "name": "Reed Sheppard",
   "team": "HOU",
-  "gp": 30,
-  "min": 19.8,
-  "pts": 9.4,
-  "reb": 1.7,
+  "gp": 31,
+  "min": 19.6,
+  "pts": 9.2,
+  "reb": 1.6,
   "ast": 2.4,
   "fg3m": 2.1,
-  "pts_l5": 10.2,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 9.5,
-   "side": "UNDER",
-   "score": 23,
-   "verdict": "EVITAR"
-  }
+  "pts_l5": 10.0,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 4592829,
@@ -3067,7 +3352,12 @@
   "fg3m": 1.0,
   "pts_l5": 8.2,
   "last_game": "2026-12-02",
-  "prop": null
+  "prop": {
+   "line": 8.5,
+   "side": "OVER",
+   "score": 26,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4066757,
@@ -3081,7 +3371,12 @@
   "fg3m": 2.2,
   "pts_l5": 13.4,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 10.5,
+   "side": "OVER",
+   "score": 21,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 5107173,
@@ -3095,7 +3390,12 @@
   "fg3m": 2.1,
   "pts_l5": 8.8,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 7.5,
+   "side": "OVER",
+   "score": 46,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 4600663,
@@ -3123,7 +3423,12 @@
   "fg3m": 0.0,
   "pts_l5": 6.0,
   "last_game": "2026-12-30",
-  "prop": null
+  "prop": {
+   "line": 7.5,
+   "side": "UNDER",
+   "score": 21,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 5241364,
@@ -3137,7 +3442,12 @@
   "fg3m": 1.9,
   "pts_l5": 11.2,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 9.5,
+   "side": "OVER",
+   "score": 76,
+   "verdict": "FUERTE"
+  }
  },
  {
   "id": 4278067,
@@ -3151,7 +3461,12 @@
   "fg3m": 0.0,
   "pts_l5": 12.6,
   "last_game": "2026-12-30",
-  "prop": null
+  "prop": {
+   "line": 10.5,
+   "side": "OVER",
+   "score": 38,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4997536,
@@ -3165,7 +3480,12 @@
   "fg3m": 1.0,
   "pts_l5": 10.8,
   "last_game": "2026-12-30",
-  "prop": null
+  "prop": {
+   "line": 10.5,
+   "side": "UNDER",
+   "score": 32,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 2991350,
@@ -3179,6 +3499,44 @@
   "fg3m": 1.5,
   "pts_l5": 8.8,
   "last_game": "2026-12-31",
+  "prop": {
+   "line": 10.5,
+   "side": "OVER",
+   "score": 33,
+   "verdict": "EVITAR"
+  }
+ },
+ {
+  "id": 4593125,
+  "name": "Santi Aldama",
+  "team": "DAL",
+  "gp": 23,
+  "min": 18.8,
+  "pts": 9.0,
+  "reb": 3.8,
+  "ast": 1.6,
+  "fg3m": 1.1,
+  "pts_l5": 14.6,
+  "last_game": "2027-01-01",
+  "prop": {
+   "line": 12.5,
+   "side": "UNDER",
+   "score": 22,
+   "verdict": "EVITAR"
+  }
+ },
+ {
+  "id": 4870562,
+  "name": "Dominick Barlow",
+  "team": "PHI",
+  "gp": 17,
+  "min": 19.9,
+  "pts": 8.8,
+  "reb": 3.9,
+  "ast": 0.8,
+  "fg3m": 0.2,
+  "pts_l5": 10.6,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -3207,7 +3565,12 @@
   "fg3m": 0.3,
   "pts_l5": 7.2,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 8.5,
+   "side": "UNDER",
+   "score": 41,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 3133626,
@@ -3221,45 +3584,26 @@
   "fg3m": 1.6,
   "pts_l5": 8.2,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 4870562,
-  "name": "Dominick Barlow",
-  "team": "PHI",
-  "gp": 16,
-  "min": 19.9,
-  "pts": 8.8,
-  "reb": 4.1,
-  "ast": 0.8,
-  "fg3m": 0.2,
-  "pts_l5": 9.4,
-  "last_game": "2026-12-30",
   "prop": {
-   "line": 7.5,
+   "line": 9.5,
    "side": "OVER",
-   "score": 62,
-   "verdict": "VALOR"
+   "score": 43,
+   "verdict": "EVITAR"
   }
  },
  {
   "id": 4065778,
   "name": "Max Strus",
   "team": "LAC",
-  "gp": 27,
+  "gp": 28,
   "min": 25.4,
-  "pts": 8.7,
-  "reb": 4.5,
-  "ast": 2.7,
-  "fg3m": 2.1,
-  "pts_l5": 12.0,
-  "last_game": "2026-12-31",
-  "prop": {
-   "line": 10.5,
-   "side": "UNDER",
-   "score": 36,
-   "verdict": "EVITAR"
-  }
+  "pts": 8.8,
+  "reb": 4.6,
+  "ast": 2.8,
+  "fg3m": 2.0,
+  "pts_l5": 10.2,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 4684806,
@@ -3287,6 +3631,25 @@
   "fg3m": 1.6,
   "pts_l5": 11.0,
   "last_game": "2026-12-31",
+  "prop": {
+   "line": 9.5,
+   "side": "OVER",
+   "score": 23,
+   "verdict": "EVITAR"
+  }
+ },
+ {
+  "id": 5214640,
+  "name": "Kasparas Jakucionis",
+  "team": "MIL",
+  "gp": 25,
+  "min": 17.4,
+  "pts": 8.5,
+  "reb": 2.7,
+  "ast": 2.9,
+  "fg3m": 1.0,
+  "pts_l5": 9.6,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -3301,25 +3664,11 @@
   "fg3m": 0.3,
   "pts_l5": 11.2,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 5214640,
-  "name": "Kasparas Jakucionis",
-  "team": "MIL",
-  "gp": 24,
-  "min": 17.3,
-  "pts": 8.5,
-  "reb": 2.7,
-  "ast": 2.9,
-  "fg3m": 1.0,
-  "pts_l5": 9.4,
-  "last_game": "2026-12-31",
   "prop": {
-   "line": 8.5,
-   "side": "UNDER",
-   "score": 17,
-   "verdict": "EVITAR"
+   "line": 9.5,
+   "side": "OVER",
+   "score": 76,
+   "verdict": "FUERTE"
   }
  },
  {
@@ -3337,25 +3686,6 @@
   "prop": null
  },
  {
-  "id": 4593125,
-  "name": "Santi Aldama",
-  "team": "DAL",
-  "gp": 22,
-  "min": 18.1,
-  "pts": 8.3,
-  "reb": 3.6,
-  "ast": 1.5,
-  "fg3m": 1.1,
-  "pts_l5": 11.4,
-  "last_game": "2026-12-29",
-  "prop": {
-   "line": 10.5,
-   "side": "UNDER",
-   "score": 14,
-   "verdict": "EVITAR"
-  }
- },
- {
   "id": 5107157,
   "name": "Ryan Conwell",
   "team": "MIA",
@@ -3367,7 +3697,12 @@
   "fg3m": 1.9,
   "pts_l5": 7.4,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 7.5,
+   "side": "OVER",
+   "score": 15,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4066262,
@@ -3381,7 +3716,12 @@
   "fg3m": 1.1,
   "pts_l5": 10.4,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 8.5,
+   "side": "OVER",
+   "score": 19,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4433137,
@@ -3395,7 +3735,12 @@
   "fg3m": 1.5,
   "pts_l5": 6.4,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 6.5,
+   "side": "OVER",
+   "score": 20,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4781746,
@@ -3423,21 +3768,12 @@
   "fg3m": 1.2,
   "pts_l5": 5.8,
   "last_game": "2026-12-29",
-  "prop": null
- },
- {
-  "id": 4898371,
-  "name": "Maxime Raynaud",
-  "team": "SAC",
-  "gp": 12,
-  "min": 17.8,
-  "pts": 8.0,
-  "reb": 4.5,
-  "ast": 2.7,
-  "fg3m": 0.2,
-  "pts_l5": 7.8,
-  "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 6.5,
+   "side": "OVER",
+   "score": 21,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 3934673,
@@ -3451,7 +3787,31 @@
   "fg3m": 2.3,
   "pts_l5": 8.0,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 8.5,
+   "side": "UNDER",
+   "score": 36,
+   "verdict": "EVITAR"
+  }
+ },
+ {
+  "id": 4898371,
+  "name": "Maxime Raynaud",
+  "team": "SAC",
+  "gp": 12,
+  "min": 17.8,
+  "pts": 8.0,
+  "reb": 4.5,
+  "ast": 2.7,
+  "fg3m": 0.2,
+  "pts_l5": 7.8,
+  "last_game": "2026-12-31",
+  "prop": {
+   "line": 8.5,
+   "side": "UNDER",
+   "score": 46,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 3133628,
@@ -3465,12 +3825,7 @@
   "fg3m": 1.4,
   "pts_l5": 10.0,
   "last_game": "2026-11-28",
-  "prop": {
-   "line": 8.5,
-   "side": "OVER",
-   "score": 21,
-   "verdict": "EVITAR"
-  }
+  "prop": null
  },
  {
   "id": 4066218,
@@ -3484,24 +3839,10 @@
   "fg3m": 1.7,
   "pts_l5": 8.8,
   "last_game": "2026-12-29",
-  "prop": null
- },
- {
-  "id": 4432241,
-  "name": "Jamal Shead",
-  "team": "TOR",
-  "gp": 33,
-  "min": 23.8,
-  "pts": 7.8,
-  "reb": 2.0,
-  "ast": 5.9,
-  "fg3m": 0.8,
-  "pts_l5": 8.2,
-  "last_game": "2026-12-30",
   "prop": {
    "line": 7.5,
    "side": "OVER",
-   "score": 43,
+   "score": 42,
    "verdict": "EVITAR"
   }
  },
@@ -3531,7 +3872,12 @@
   "fg3m": 1.7,
   "pts_l5": 8.0,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 7.5,
+   "side": "OVER",
+   "score": 52,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 3138160,
@@ -3548,7 +3894,7 @@
   "prop": {
    "line": 9.5,
    "side": "OVER",
-   "score": 29,
+   "score": 17,
    "verdict": "EVITAR"
   }
  },
@@ -3564,7 +3910,12 @@
   "fg3m": 1.1,
   "pts_l5": 6.4,
   "last_game": "2026-12-30",
-  "prop": null
+  "prop": {
+   "line": 9.5,
+   "side": "UNDER",
+   "score": 60,
+   "verdict": "VALOR"
+  }
  },
  {
   "id": 4431785,
@@ -3592,26 +3943,59 @@
   "fg3m": 1.0,
   "pts_l5": 6.0,
   "last_game": "2026-12-31",
+  "prop": {
+   "line": 5.5,
+   "side": "OVER",
+   "score": 48,
+   "verdict": "NEUTRO"
+  }
+ },
+ {
+  "id": 4432241,
+  "name": "Jamal Shead",
+  "team": "TOR",
+  "gp": 34,
+  "min": 23.7,
+  "pts": 7.7,
+  "reb": 2.0,
+  "ast": 5.9,
+  "fg3m": 0.8,
+  "pts_l5": 7.0,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
-  "id": 4065804,
-  "name": "Sam Hauser",
-  "team": "BOS",
-  "gp": 34,
-  "min": 20.4,
-  "pts": 7.6,
-  "reb": 2.7,
-  "ast": 1.3,
-  "fg3m": 2.1,
-  "pts_l5": 3.6,
-  "last_game": "2026-12-30",
+  "id": 3133602,
+  "name": "Svi Mykhailiuk",
+  "team": "UTA",
+  "gp": 30,
+  "min": 21.0,
+  "pts": 7.7,
+  "reb": 2.3,
+  "ast": 1.7,
+  "fg3m": 1.9,
+  "pts_l5": 11.8,
+  "last_game": "2027-01-01",
   "prop": {
-   "line": 7.5,
-   "side": "UNDER",
-   "score": 33,
+   "line": 8.5,
+   "side": "OVER",
+   "score": 20,
    "verdict": "EVITAR"
   }
+ },
+ {
+  "id": 5164559,
+  "name": "Nate Ament",
+  "team": "MIL",
+  "gp": 30,
+  "min": 19.9,
+  "pts": 7.6,
+  "reb": 3.1,
+  "ast": 0.7,
+  "fg3m": 0.9,
+  "pts_l5": 10.4,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 5060701,
@@ -3625,63 +4009,63 @@
   "fg3m": 1.5,
   "pts_l5": 9.4,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 5164559,
-  "name": "Nate Ament",
-  "team": "MIL",
-  "gp": 29,
-  "min": 19.6,
-  "pts": 7.5,
-  "reb": 3.1,
-  "ast": 0.7,
-  "fg3m": 0.9,
-  "pts_l5": 12.0,
-  "last_game": "2026-12-31",
   "prop": {
-   "line": 8.5,
-   "side": "OVER",
-   "score": 34,
+   "line": 9.5,
+   "side": "UNDER",
+   "score": 21,
    "verdict": "EVITAR"
   }
  },
  {
-  "id": 3133602,
-  "name": "Svi Mykhailiuk",
-  "team": "UTA",
-  "gp": 29,
-  "min": 20.8,
-  "pts": 7.4,
-  "reb": 2.2,
+  "id": 4683771,
+  "name": "Ronald Holland II",
+  "team": "DET",
+  "gp": 31,
+  "min": 17.0,
+  "pts": 7.5,
+  "reb": 3.6,
   "ast": 1.7,
-  "fg3m": 1.8,
-  "pts_l5": 9.6,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 9.5,
-   "side": "UNDER",
-   "score": 56,
-   "verdict": "NEUTRO"
-  }
+  "fg3m": 0.7,
+  "pts_l5": 12.0,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 4873153,
   "name": "Morez Johnson Jr.",
   "team": "DAL",
-  "gp": 30,
-  "min": 20.3,
-  "pts": 7.4,
-  "reb": 5.4,
+  "gp": 31,
+  "min": 20.5,
+  "pts": 7.5,
+  "reb": 5.5,
   "ast": 1.6,
   "fg3m": 0.2,
-  "pts_l5": 12.2,
-  "last_game": "2026-12-29",
+  "pts_l5": 11.0,
+  "last_game": "2027-01-01",
   "prop": {
    "line": 9.5,
-   "side": "OVER",
-   "score": 15,
+   "side": "UNDER",
+   "score": 22,
    "verdict": "EVITAR"
+  }
+ },
+ {
+  "id": 4065804,
+  "name": "Sam Hauser",
+  "team": "BOS",
+  "gp": 35,
+  "min": 20.5,
+  "pts": 7.4,
+  "reb": 2.7,
+  "ast": 1.3,
+  "fg3m": 2.1,
+  "pts_l5": 3.0,
+  "last_game": "2027-01-01",
+  "prop": {
+   "line": 7.5,
+   "side": "UNDER",
+   "score": 59,
+   "verdict": "NEUTRO"
   }
  },
  {
@@ -3696,7 +4080,12 @@
   "fg3m": 1.1,
   "pts_l5": 9.6,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 10.5,
+   "side": "UNDER",
+   "score": 54,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 3136196,
@@ -3710,25 +4099,11 @@
   "fg3m": 1.3,
   "pts_l5": 7.0,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 4683771,
-  "name": "Ronald Holland II",
-  "team": "DET",
-  "gp": 30,
-  "min": 16.9,
-  "pts": 7.4,
-  "reb": 3.6,
-  "ast": 1.5,
-  "fg3m": 0.6,
-  "pts_l5": 11.6,
-  "last_game": "2026-12-30",
   "prop": {
-   "line": 10.5,
+   "line": 7.5,
    "side": "UNDER",
-   "score": 69,
-   "verdict": "VALOR"
+   "score": 23,
+   "verdict": "EVITAR"
   }
  },
  {
@@ -3743,7 +4118,12 @@
   "fg3m": 0.1,
   "pts_l5": 6.4,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 7.5,
+   "side": "UNDER",
+   "score": 29,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 2990992,
@@ -3757,12 +4137,7 @@
   "fg3m": 1.3,
   "pts_l5": 7.2,
   "last_game": "2026-12-30",
-  "prop": {
-   "line": 8.5,
-   "side": "UNDER",
-   "score": 37,
-   "verdict": "EVITAR"
-  }
+  "prop": null
  },
  {
   "id": 2995706,
@@ -3779,6 +4154,20 @@
   "prop": null
  },
  {
+  "id": 5108024,
+  "name": "Yanic Konan Niederhauser",
+  "team": "LAC",
+  "gp": 13,
+  "min": 15.4,
+  "pts": 7.3,
+  "reb": 4.8,
+  "ast": 0.4,
+  "fg3m": 0.2,
+  "pts_l5": 10.4,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
   "id": 4712896,
   "name": "Noah Clowney",
   "team": "BKN",
@@ -3790,7 +4179,12 @@
   "fg3m": 1.2,
   "pts_l5": 3.0,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 5.5,
+   "side": "UNDER",
+   "score": 23,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4432907,
@@ -3807,44 +4201,6 @@
   "prop": null
  },
  {
-  "id": 4593841,
-  "name": "Baylor Scheierman",
-  "team": "BOS",
-  "gp": 33,
-  "min": 20.1,
-  "pts": 7.2,
-  "reb": 4.6,
-  "ast": 1.6,
-  "fg3m": 1.5,
-  "pts_l5": 6.6,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 10.5,
-   "side": "UNDER",
-   "score": 53,
-   "verdict": "NEUTRO"
-  }
- },
- {
-  "id": 5108024,
-  "name": "Yanic Konan Niederhauser",
-  "team": "LAC",
-  "gp": 12,
-  "min": 15.2,
-  "pts": 7.2,
-  "reb": 4.6,
-  "ast": 0.4,
-  "fg3m": 0.2,
-  "pts_l5": 10.2,
-  "last_game": "2026-12-31",
-  "prop": {
-   "line": 7.5,
-   "side": "OVER",
-   "score": 20,
-   "verdict": "EVITAR"
-  }
- },
- {
   "id": 5203685,
   "name": "Khaman Maluach",
   "team": "PHX",
@@ -3856,7 +4212,12 @@
   "fg3m": 0.1,
   "pts_l5": 3.6,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 6.5,
+   "side": "UNDER",
+   "score": 23,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 5081727,
@@ -3870,6 +4231,44 @@
   "fg3m": 1.2,
   "pts_l5": 3.8,
   "last_game": "2026-12-29",
+  "prop": {
+   "line": 5.5,
+   "side": "UNDER",
+   "score": 24,
+   "verdict": "EVITAR"
+  }
+ },
+ {
+  "id": 4593841,
+  "name": "Baylor Scheierman",
+  "team": "BOS",
+  "gp": 34,
+  "min": 20.4,
+  "pts": 7.1,
+  "reb": 4.6,
+  "ast": 1.6,
+  "fg3m": 1.5,
+  "pts_l5": 7.0,
+  "last_game": "2027-01-01",
+  "prop": {
+   "line": 10.5,
+   "side": "UNDER",
+   "score": 61,
+   "verdict": "NEUTRO"
+  }
+ },
+ {
+  "id": 4397475,
+  "name": "AJ Green",
+  "team": "MIL",
+  "gp": 34,
+  "min": 19.1,
+  "pts": 7.1,
+  "reb": 1.8,
+  "ast": 1.4,
+  "fg3m": 2.1,
+  "pts_l5": 9.0,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -3887,7 +4286,7 @@
   "prop": {
    "line": 7.5,
    "side": "UNDER",
-   "score": 77,
+   "score": 79,
    "verdict": "FUERTE"
   }
  },
@@ -3903,7 +4302,12 @@
   "fg3m": 1.3,
   "pts_l5": 5.8,
   "last_game": "2026-12-29",
-  "prop": null
+  "prop": {
+   "line": 5.5,
+   "side": "OVER",
+   "score": 31,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 3146557,
@@ -3917,21 +4321,31 @@
   "fg3m": 0.7,
   "pts_l5": 6.4,
   "last_game": "2026-12-29",
-  "prop": null
+  "prop": {
+   "line": 7.5,
+   "side": "UNDER",
+   "score": 43,
+   "verdict": "EVITAR"
+  }
  },
  {
-  "id": 4432170,
-  "name": "Isaiah Jackson",
-  "team": "LAC",
-  "gp": 27,
-  "min": 15.9,
+  "id": 4277919,
+  "name": "Mo Bamba",
+  "team": "UTA",
+  "gp": 21,
+  "min": 18.8,
   "pts": 7.0,
-  "reb": 4.4,
-  "ast": 1.4,
-  "fg3m": 0.1,
-  "pts_l5": 3.2,
-  "last_game": "2026-12-31",
-  "prop": null
+  "reb": 6.0,
+  "ast": 0.9,
+  "fg3m": 0.3,
+  "pts_l5": 3.6,
+  "last_game": "2027-01-01",
+  "prop": {
+   "line": 4.5,
+   "side": "UNDER",
+   "score": 19,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4683634,
@@ -3948,42 +4362,32 @@
   "prop": null
  },
  {
-  "id": 4397475,
-  "name": "AJ Green",
-  "team": "MIL",
-  "gp": 33,
-  "min": 18.6,
-  "pts": 6.9,
-  "reb": 1.8,
-  "ast": 1.3,
-  "fg3m": 2.0,
-  "pts_l5": 9.6,
-  "last_game": "2026-12-31",
-  "prop": {
-   "line": 7.5,
-   "side": "OVER",
-   "score": 31,
-   "verdict": "EVITAR"
-  }
+  "id": 4432170,
+  "name": "Isaiah Jackson",
+  "team": "LAC",
+  "gp": 28,
+  "min": 16.0,
+  "pts": 7.0,
+  "reb": 4.4,
+  "ast": 1.4,
+  "fg3m": 0.1,
+  "pts_l5": 3.4,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
-  "id": 4277919,
-  "name": "Mo Bamba",
-  "team": "UTA",
-  "gp": 20,
-  "min": 18.4,
+  "id": 5258459,
+  "name": "Ebuka Okorie",
+  "team": "DET",
+  "gp": 17,
+  "min": 12.5,
   "pts": 6.9,
-  "reb": 5.9,
-  "ast": 0.9,
-  "fg3m": 0.3,
-  "pts_l5": 2.0,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 4.5,
-   "side": "UNDER",
-   "score": 33,
-   "verdict": "EVITAR"
-  }
+  "reb": 0.6,
+  "ast": 1.4,
+  "fg3m": 0.4,
+  "pts_l5": 9.4,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 3934723,
@@ -4000,55 +4404,31 @@
   "prop": null
  },
  {
-  "id": 5258459,
-  "name": "Ebuka Okorie",
-  "team": "DET",
-  "gp": 16,
-  "min": 12.4,
-  "pts": 6.9,
-  "reb": 0.7,
-  "ast": 1.4,
-  "fg3m": 0.4,
-  "pts_l5": 9.0,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 9.5,
-   "side": "UNDER",
-   "score": 82,
-   "verdict": "FUERTE"
-  }
+  "id": 4896372,
+  "name": "Walter Clayton Jr.",
+  "team": "DAL",
+  "gp": 31,
+  "min": 16.1,
+  "pts": 6.8,
+  "reb": 1.9,
+  "ast": 2.9,
+  "fg3m": 1.2,
+  "pts_l5": 2.6,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 4702352,
   "name": "Kobe Sanders",
   "team": "LAC",
-  "gp": 32,
-  "min": 20.2,
-  "pts": 6.8,
-  "reb": 2.2,
-  "ast": 1.6,
-  "fg3m": 1.4,
-  "pts_l5": 8.8,
-  "last_game": "2026-12-31",
-  "prop": {
-   "line": 7.5,
-   "side": "UNDER",
-   "score": 29,
-   "verdict": "EVITAR"
-  }
- },
- {
-  "id": 4896372,
-  "name": "Walter Clayton Jr.",
-  "team": "DAL",
-  "gp": 30,
-  "min": 15.9,
+  "gp": 33,
+  "min": 20.5,
   "pts": 6.7,
-  "reb": 1.9,
-  "ast": 2.8,
-  "fg3m": 1.2,
-  "pts_l5": 3.6,
-  "last_game": "2026-12-29",
+  "reb": 2.2,
+  "ast": 1.7,
+  "fg3m": 1.4,
+  "pts_l5": 6.0,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -4066,20 +4446,6 @@
   "prop": null
  },
  {
-  "id": 4431823,
-  "name": "Miles McBride",
-  "team": "NYK",
-  "gp": 21,
-  "min": 18.0,
-  "pts": 6.7,
-  "reb": 1.8,
-  "ast": 1.0,
-  "fg3m": 1.8,
-  "pts_l5": 6.4,
-  "last_game": "2026-12-10",
-  "prop": null
- },
- {
   "id": 4683750,
   "name": "Jordan Hawkins",
   "team": "CHI",
@@ -4091,7 +4457,31 @@
   "fg3m": 1.2,
   "pts_l5": 6.6,
   "last_game": "2026-12-23",
-  "prop": null
+  "prop": {
+   "line": 9.5,
+   "side": "UNDER",
+   "score": 50,
+   "verdict": "EVITAR"
+  }
+ },
+ {
+  "id": 4431823,
+  "name": "Miles McBride",
+  "team": "NYK",
+  "gp": 21,
+  "min": 18.0,
+  "pts": 6.7,
+  "reb": 1.8,
+  "ast": 1.0,
+  "fg3m": 1.8,
+  "pts_l5": 6.4,
+  "last_game": "2026-12-10",
+  "prop": {
+   "line": 5.5,
+   "side": "OVER",
+   "score": 20,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 2990969,
@@ -4105,7 +4495,31 @@
   "fg3m": 1.1,
   "pts_l5": 8.6,
   "last_game": "2026-12-30",
-  "prop": null
+  "prop": {
+   "line": 6.5,
+   "side": "OVER",
+   "score": 39,
+   "verdict": "EVITAR"
+  }
+ },
+ {
+  "id": 4683747,
+  "name": "Jaylon Tyson",
+  "team": "CLE",
+  "gp": 17,
+  "min": 22.6,
+  "pts": 6.6,
+  "reb": 3.1,
+  "ast": 2.0,
+  "fg3m": 1.2,
+  "pts_l5": 3.4,
+  "last_game": "2026-12-16",
+  "prop": {
+   "line": 5.5,
+   "side": "UNDER",
+   "score": 49,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 5104155,
@@ -4122,20 +4536,6 @@
   "prop": null
  },
  {
-  "id": 4683747,
-  "name": "Jaylon Tyson",
-  "team": "CLE",
-  "gp": 17,
-  "min": 22.6,
-  "pts": 6.6,
-  "reb": 3.1,
-  "ast": 2.0,
-  "fg3m": 1.2,
-  "pts_l5": 3.4,
-  "last_game": "2026-12-16",
-  "prop": null
- },
- {
   "id": 3913174,
   "name": "Luke Kennard",
   "team": "PHX",
@@ -4147,7 +4547,12 @@
   "fg3m": 1.4,
   "pts_l5": 3.6,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 4.5,
+   "side": "OVER",
+   "score": 45,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 5106708,
@@ -4162,25 +4567,6 @@
   "pts_l5": 6.6,
   "last_game": "2027-01-01",
   "prop": null
- },
- {
-  "id": 4432582,
-  "name": "Max Christie",
-  "team": "DAL",
-  "gp": 28,
-  "min": 17.1,
-  "pts": 6.6,
-  "reb": 2.3,
-  "ast": 0.9,
-  "fg3m": 1.5,
-  "pts_l5": 9.6,
-  "last_game": "2026-12-29",
-  "prop": {
-   "line": 6.5,
-   "side": "OVER",
-   "score": 41,
-   "verdict": "EVITAR"
-  }
  },
  {
   "id": 4898010,
@@ -4211,6 +4597,25 @@
   "prop": null
  },
  {
+  "id": 4432582,
+  "name": "Max Christie",
+  "team": "DAL",
+  "gp": 29,
+  "min": 17.0,
+  "pts": 6.5,
+  "reb": 2.3,
+  "ast": 0.8,
+  "fg3m": 1.5,
+  "pts_l5": 10.0,
+  "last_game": "2027-01-01",
+  "prop": {
+   "line": 6.5,
+   "side": "OVER",
+   "score": 39,
+   "verdict": "EVITAR"
+  }
+ },
+ {
   "id": 4431687,
   "name": "Patrick Williams",
   "team": "CHI",
@@ -4222,26 +4627,26 @@
   "fg3m": 1.3,
   "pts_l5": 6.6,
   "last_game": "2026-12-30",
-  "prop": null
+  "prop": {
+   "line": 6.5,
+   "side": "OVER",
+   "score": 25,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 5106258,
   "name": "Gradey Dick",
   "team": "LAC",
-  "gp": 26,
-  "min": 15.8,
+  "gp": 27,
+  "min": 16.1,
   "pts": 6.5,
-  "reb": 3.1,
+  "reb": 3.0,
   "ast": 1.0,
   "fg3m": 0.8,
-  "pts_l5": 7.4,
-  "last_game": "2026-12-31",
-  "prop": {
-   "line": 6.5,
-   "side": "UNDER",
-   "score": 32,
-   "verdict": "EVITAR"
-  }
+  "pts_l5": 7.8,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 4277843,
@@ -4255,7 +4660,12 @@
   "fg3m": 1.4,
   "pts_l5": 8.0,
   "last_game": "2026-12-29",
-  "prop": null
+  "prop": {
+   "line": 7.5,
+   "side": "UNDER",
+   "score": 18,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 5106262,
@@ -4269,7 +4679,12 @@
   "fg3m": 0.7,
   "pts_l5": 9.0,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 9.5,
+   "side": "UNDER",
+   "score": 79,
+   "verdict": "FUERTE"
+  }
  },
  {
   "id": 4683692,
@@ -4283,7 +4698,12 @@
   "fg3m": 1.0,
   "pts_l5": 6.3,
   "last_game": "2026-10-25",
-  "prop": null
+  "prop": {
+   "line": 6.5,
+   "side": "OVER",
+   "score": 40,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4065731,
@@ -4311,7 +4731,12 @@
   "fg3m": 0.3,
   "pts_l5": 5.6,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 7.5,
+   "side": "UNDER",
+   "score": 78,
+   "verdict": "FUERTE"
+  }
  },
  {
   "id": 3907498,
@@ -4325,21 +4750,12 @@
   "fg3m": 1.3,
   "pts_l5": 4.0,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 2596112,
-  "name": "Javonte Green",
-  "team": "DET",
-  "gp": 28,
-  "min": 16.5,
-  "pts": 6.2,
-  "reb": 2.3,
-  "ast": 0.4,
-  "fg3m": 1.1,
-  "pts_l5": 3.4,
-  "last_game": "2026-12-30",
-  "prop": null
+  "prop": {
+   "line": 4.5,
+   "side": "OVER",
+   "score": 17,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4703115,
@@ -4359,14 +4775,14 @@
   "id": 4683766,
   "name": "Isaiah Collier",
   "team": "UTA",
-  "gp": 23,
-  "min": 14.9,
+  "gp": 24,
+  "min": 15.0,
   "pts": 6.1,
-  "reb": 2.7,
-  "ast": 3.8,
+  "reb": 2.6,
+  "ast": 3.9,
   "fg3m": 0.5,
-  "pts_l5": 4.8,
-  "last_game": "2026-12-30",
+  "pts_l5": 5.0,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -4381,7 +4797,12 @@
   "fg3m": 0.7,
   "pts_l5": 8.4,
   "last_game": "2026-12-17",
-  "prop": null
+  "prop": {
+   "line": 5.5,
+   "side": "OVER",
+   "score": 47,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 5105626,
@@ -4395,6 +4816,34 @@
   "fg3m": 1.4,
   "pts_l5": 6.6,
   "last_game": "2026-12-31",
+  "prop": null
+ },
+ {
+  "id": 5149115,
+  "name": "Allen Graves",
+  "team": "TOR",
+  "gp": 34,
+  "min": 21.1,
+  "pts": 6.1,
+  "reb": 4.6,
+  "ast": 0.8,
+  "fg3m": 0.8,
+  "pts_l5": 5.4,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
+  "id": 2596112,
+  "name": "Javonte Green",
+  "team": "DET",
+  "gp": 29,
+  "min": 16.2,
+  "pts": 6.1,
+  "reb": 2.3,
+  "ast": 0.4,
+  "fg3m": 1.1,
+  "pts_l5": 2.8,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -4437,24 +4886,10 @@
   "fg3m": 0.7,
   "pts_l5": 6.4,
   "last_game": "2026-12-30",
-  "prop": null
- },
- {
-  "id": 5149115,
-  "name": "Allen Graves",
-  "team": "TOR",
-  "gp": 33,
-  "min": 20.8,
-  "pts": 6.0,
-  "reb": 4.3,
-  "ast": 0.7,
-  "fg3m": 0.8,
-  "pts_l5": 4.2,
-  "last_game": "2026-12-30",
   "prop": {
-   "line": 4.5,
+   "line": 6.5,
    "side": "OVER",
-   "score": 43,
+   "score": 33,
    "verdict": "EVITAR"
   }
  },
@@ -4484,31 +4919,49 @@
   "fg3m": 0.3,
   "pts_l5": 12.4,
   "last_game": "2026-12-29",
-  "prop": {
-   "line": 9.5,
-   "side": "UNDER",
-   "score": 32,
-   "verdict": "EVITAR"
-  }
+  "prop": null
  },
  {
   "id": 4997526,
   "name": "Ousmane Dieng",
   "team": "MIL",
-  "gp": 24,
-  "min": 18.4,
-  "pts": 5.9,
+  "gp": 25,
+  "min": 18.6,
+  "pts": 6.0,
   "reb": 2.9,
   "ast": 3.4,
   "fg3m": 0.9,
+  "pts_l5": 6.2,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
+  "id": 6478,
+  "name": "Nikola Vucevic",
+  "team": "ORL",
+  "gp": 31,
+  "min": 16.9,
+  "pts": 5.9,
+  "reb": 5.1,
+  "ast": 1.7,
+  "fg3m": 0.8,
+  "pts_l5": 9.6,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
+  "id": 4277951,
+  "name": "Luka Garza",
+  "team": "BOS",
+  "gp": 31,
+  "min": 12.7,
+  "pts": 5.9,
+  "reb": 2.6,
+  "ast": 1.3,
+  "fg3m": 1.0,
   "pts_l5": 6.6,
-  "last_game": "2026-12-31",
-  "prop": {
-   "line": 5.5,
-   "side": "OVER",
-   "score": 25,
-   "verdict": "EVITAR"
-  }
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 2581018,
@@ -4522,12 +4975,7 @@
   "fg3m": 1.4,
   "pts_l5": 5.6,
   "last_game": "2026-12-30",
-  "prop": {
-   "line": 5.5,
-   "side": "OVER",
-   "score": 23,
-   "verdict": "EVITAR"
-  }
+  "prop": null
  },
  {
   "id": 2991139,
@@ -4541,7 +4989,12 @@
   "fg3m": 0.6,
   "pts_l5": 5.2,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 3.5,
+   "side": "OVER",
+   "score": 54,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 4066211,
@@ -4555,21 +5008,31 @@
   "fg3m": 0.0,
   "pts_l5": 7.0,
   "last_game": "2026-12-29",
-  "prop": null
+  "prop": {
+   "line": 4.5,
+   "side": "OVER",
+   "score": 64,
+   "verdict": "VALOR"
+  }
  },
  {
-  "id": 4277951,
-  "name": "Luka Garza",
+  "id": 4683689,
+  "name": "Jordan Walsh",
   "team": "BOS",
-  "gp": 30,
-  "min": 12.6,
-  "pts": 5.7,
-  "reb": 2.6,
-  "ast": 1.2,
-  "fg3m": 0.9,
-  "pts_l5": 6.4,
-  "last_game": "2026-12-30",
-  "prop": null
+  "gp": 33,
+  "min": 15.2,
+  "pts": 5.8,
+  "reb": 3.1,
+  "ast": 0.5,
+  "fg3m": 1.0,
+  "pts_l5": 7.8,
+  "last_game": "2027-01-01",
+  "prop": {
+   "line": 7.5,
+   "side": "UNDER",
+   "score": 37,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4348700,
@@ -4583,31 +5046,7 @@
   "fg3m": 0.0,
   "pts_l5": 9.2,
   "last_game": "2026-12-19",
-  "prop": {
-   "line": 7.5,
-   "side": "UNDER",
-   "score": 30,
-   "verdict": "EVITAR"
-  }
- },
- {
-  "id": 6478,
-  "name": "Nikola Vucevic",
-  "team": "ORL",
-  "gp": 30,
-  "min": 16.5,
-  "pts": 5.6,
-  "reb": 5.0,
-  "ast": 1.7,
-  "fg3m": 0.8,
-  "pts_l5": 9.8,
-  "last_game": "2026-12-31",
-  "prop": {
-   "line": 9.5,
-   "side": "UNDER",
-   "score": 57,
-   "verdict": "NEUTRO"
-  }
+  "prop": null
  },
  {
   "id": 4601023,
@@ -4621,24 +5060,10 @@
   "fg3m": 0.0,
   "pts_l5": 6.0,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 4683689,
-  "name": "Jordan Walsh",
-  "team": "BOS",
-  "gp": 32,
-  "min": 15.1,
-  "pts": 5.6,
-  "reb": 3.1,
-  "ast": 0.5,
-  "fg3m": 1.0,
-  "pts_l5": 5.8,
-  "last_game": "2026-12-30",
   "prop": {
-   "line": 6.5,
+   "line": 5.5,
    "side": "OVER",
-   "score": 30,
+   "score": 37,
    "verdict": "EVITAR"
   }
  },
@@ -4668,7 +5093,12 @@
   "fg3m": 0.6,
   "pts_l5": 2.4,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 4.5,
+   "side": "UNDER",
+   "score": 11,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4997528,
@@ -4682,7 +5112,12 @@
   "fg3m": 1.0,
   "pts_l5": 4.2,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 7.5,
+   "side": "UNDER",
+   "score": 63,
+   "verdict": "VALOR"
+  }
  },
  {
   "id": 5211176,
@@ -4741,25 +5176,6 @@
   "prop": null
  },
  {
-  "id": 4397233,
-  "name": "Pete Nance",
-  "team": "MIL",
-  "gp": 18,
-  "min": 20.3,
-  "pts": 5.4,
-  "reb": 2.7,
-  "ast": 1.5,
-  "fg3m": 1.1,
-  "pts_l5": 4.0,
-  "last_game": "2026-12-31",
-  "prop": {
-   "line": 4.5,
-   "side": "OVER",
-   "score": 15,
-   "verdict": "EVITAR"
-  }
- },
- {
   "id": 4277813,
   "name": "Herbert Jones",
   "team": "NOP",
@@ -4771,7 +5187,12 @@
   "fg3m": 0.8,
   "pts_l5": 3.2,
   "last_game": "2026-12-30",
-  "prop": null
+  "prop": {
+   "line": 3.5,
+   "side": "OVER",
+   "score": 45,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 5159925,
@@ -4785,7 +5206,12 @@
   "fg3m": 0.5,
   "pts_l5": 6.8,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 6.5,
+   "side": "OVER",
+   "score": 43,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4432446,
@@ -4813,7 +5239,12 @@
   "fg3m": 0.8,
   "pts_l5": 0.8,
   "last_game": "2026-12-30",
-  "prop": null
+  "prop": {
+   "line": 4.5,
+   "side": "UNDER",
+   "score": 64,
+   "verdict": "VALOR"
+  }
  },
  {
   "id": 4351852,
@@ -4830,8 +5261,8 @@
   "prop": {
    "line": 6.5,
    "side": "UNDER",
-   "score": 17,
-   "verdict": "EVITAR"
+   "score": 55,
+   "verdict": "NEUTRO"
   }
  },
  {
@@ -4860,6 +5291,25 @@
   "fg3m": 0.0,
   "pts_l5": 8.2,
   "last_game": "2026-12-14",
+  "prop": {
+   "line": 5.5,
+   "side": "OVER",
+   "score": 35,
+   "verdict": "EVITAR"
+  }
+ },
+ {
+  "id": 4397233,
+  "name": "Pete Nance",
+  "team": "MIL",
+  "gp": 19,
+  "min": 19.7,
+  "pts": 5.2,
+  "reb": 2.6,
+  "ast": 1.4,
+  "fg3m": 1.0,
+  "pts_l5": 3.4,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -4874,7 +5324,12 @@
   "fg3m": 0.2,
   "pts_l5": 4.6,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 6.5,
+   "side": "UNDER",
+   "score": 55,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 3134903,
@@ -4888,7 +5343,12 @@
   "fg3m": 0.4,
   "pts_l5": 4.4,
   "last_game": "2026-12-28",
-  "prop": null
+  "prop": {
+   "line": 5.5,
+   "side": "UNDER",
+   "score": 35,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4683935,
@@ -4902,7 +5362,12 @@
   "fg3m": 0.7,
   "pts_l5": 6.8,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 5.5,
+   "side": "OVER",
+   "score": 24,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4431675,
@@ -4916,7 +5381,12 @@
   "fg3m": 0.5,
   "pts_l5": 2.4,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 4.5,
+   "side": "UNDER",
+   "score": 25,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4997538,
@@ -4944,7 +5414,12 @@
   "fg3m": 0.0,
   "pts_l5": 2.8,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 4.5,
+   "side": "UNDER",
+   "score": 12,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4602025,
@@ -4964,20 +5439,43 @@
   "id": 4702656,
   "name": "Alijah Martin",
   "team": "TOR",
-  "gp": 31,
-  "min": 13.7,
-  "pts": 4.9,
-  "reb": 2.1,
-  "ast": 0.7,
+  "gp": 32,
+  "min": 13.9,
+  "pts": 5.0,
+  "reb": 2.2,
+  "ast": 0.8,
   "fg3m": 0.8,
-  "pts_l5": 4.0,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 4.5,
-   "side": "OVER",
-   "score": 35,
-   "verdict": "EVITAR"
-  }
+  "pts_l5": 5.2,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
+  "id": 5279129,
+  "name": "Sergio de Larrea",
+  "team": "DAL",
+  "gp": 8,
+  "min": 12.0,
+  "pts": 5.0,
+  "reb": 2.0,
+  "ast": 1.6,
+  "fg3m": 0.5,
+  "pts_l5": 3.8,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
+  "id": 4398390,
+  "name": "Jalen Pickett",
+  "team": "LAC",
+  "gp": 14,
+  "min": 11.7,
+  "pts": 4.9,
+  "reb": 1.0,
+  "ast": 2.6,
+  "fg3m": 0.9,
+  "pts_l5": 7.8,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 4576060,
@@ -4991,7 +5489,12 @@
   "fg3m": 0.0,
   "pts_l5": 3.6,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 6.5,
+   "side": "UNDER",
+   "score": 53,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 2583632,
@@ -5005,25 +5508,11 @@
   "fg3m": 1.3,
   "pts_l5": 2.2,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 3912848,
-  "name": "Dean Wade",
-  "team": "PHI",
-  "gp": 22,
-  "min": 25.1,
-  "pts": 4.7,
-  "reb": 4.2,
-  "ast": 1.7,
-  "fg3m": 1.1,
-  "pts_l5": 5.0,
-  "last_game": "2026-12-30",
   "prop": {
    "line": 4.5,
-   "side": "OVER",
-   "score": 54,
-   "verdict": "NEUTRO"
+   "side": "UNDER",
+   "score": 34,
+   "verdict": "EVITAR"
   }
  },
  {
@@ -5066,7 +5555,12 @@
   "fg3m": 0.9,
   "pts_l5": 5.6,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 5.5,
+   "side": "UNDER",
+   "score": 22,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4398207,
@@ -5080,7 +5574,12 @@
   "fg3m": 0.5,
   "pts_l5": 5.6,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 5.5,
+   "side": "UNDER",
+   "score": 15,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4595400,
@@ -5122,7 +5621,12 @@
   "fg3m": 0.9,
   "pts_l5": 1.6,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 3.5,
+   "side": "UNDER",
+   "score": 49,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 4888725,
@@ -5136,34 +5640,53 @@
   "fg3m": 0.6,
   "pts_l5": 7.8,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 5.5,
+   "side": "OVER",
+   "score": 68,
+   "verdict": "VALOR"
+  }
  },
  {
   "id": 3037789,
   "name": "Bogdan Bogdanovic",
   "team": "HOU",
-  "gp": 28,
-  "min": 11.8,
-  "pts": 4.5,
+  "gp": 29,
+  "min": 11.7,
+  "pts": 4.6,
   "reb": 1.2,
   "ast": 1.1,
   "fg3m": 0.9,
-  "pts_l5": 2.8,
-  "last_game": "2026-12-30",
+  "pts_l5": 3.8,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
-  "id": 4278572,
-  "name": "Jamal Cain",
-  "team": "ORL",
-  "gp": 26,
-  "min": 12.7,
+  "id": 3912848,
+  "name": "Dean Wade",
+  "team": "PHI",
+  "gp": 23,
+  "min": 25.3,
   "pts": 4.5,
-  "reb": 2.5,
-  "ast": 0.3,
+  "reb": 4.1,
+  "ast": 1.7,
+  "fg3m": 1.0,
+  "pts_l5": 3.8,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
+  "id": 4432107,
+  "name": "Marcus Sasser",
+  "team": "DAL",
+  "gp": 18,
+  "min": 12.3,
+  "pts": 4.5,
+  "reb": 0.8,
+  "ast": 1.1,
   "fg3m": 0.6,
-  "pts_l5": 6.8,
-  "last_game": "2026-12-31",
+  "pts_l5": 4.0,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -5181,6 +5704,20 @@
   "prop": null
  },
  {
+  "id": 4278572,
+  "name": "Jamal Cain",
+  "team": "ORL",
+  "gp": 27,
+  "min": 12.7,
+  "pts": 4.5,
+  "reb": 2.5,
+  "ast": 0.4,
+  "fg3m": 0.6,
+  "pts_l5": 7.6,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
   "id": 4703889,
   "name": "Jayson Kent",
   "team": "POR",
@@ -5192,7 +5729,12 @@
   "fg3m": 1.1,
   "pts_l5": 2.6,
   "last_game": "2026-12-27",
-  "prop": null
+  "prop": {
+   "line": 5.5,
+   "side": "UNDER",
+   "score": 54,
+   "verdict": "NEUTRO"
+  }
  },
  {
   "id": 4432811,
@@ -5209,37 +5751,9 @@
   "prop": {
    "line": 5.5,
    "side": "UNDER",
-   "score": 57,
+   "score": 59,
    "verdict": "NEUTRO"
   }
- },
- {
-  "id": 4398390,
-  "name": "Jalen Pickett",
-  "team": "LAC",
-  "gp": 13,
-  "min": 11.7,
-  "pts": 4.4,
-  "reb": 1.1,
-  "ast": 2.8,
-  "fg3m": 0.8,
-  "pts_l5": 6.8,
-  "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 5239561,
-  "name": "Jase Richardson",
-  "team": "ORL",
-  "gp": 21,
-  "min": 13.7,
-  "pts": 4.4,
-  "reb": 1.2,
-  "ast": 1.8,
-  "fg3m": 0.4,
-  "pts_l5": 4.2,
-  "last_game": "2026-12-31",
-  "prop": null
  },
  {
   "id": 2580365,
@@ -5267,6 +5781,25 @@
   "fg3m": 0.6,
   "pts_l5": 5.0,
   "last_game": "2026-12-27",
+  "prop": {
+   "line": 5.5,
+   "side": "UNDER",
+   "score": 51,
+   "verdict": "NEUTRO"
+  }
+ },
+ {
+  "id": 4684793,
+  "name": "Kyle Filipowski",
+  "team": "UTA",
+  "gp": 22,
+  "min": 9.9,
+  "pts": 4.2,
+  "reb": 3.1,
+  "ast": 0.8,
+  "fg3m": 0.3,
+  "pts_l5": 3.0,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -5309,7 +5842,12 @@
   "fg3m": 0.9,
   "pts_l5": 8.2,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 6.5,
+   "side": "UNDER",
+   "score": 14,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 3213,
@@ -5323,7 +5861,12 @@
   "fg3m": 0.9,
   "pts_l5": 3.8,
   "last_game": "2026-12-30",
-  "prop": null
+  "prop": {
+   "line": 5.5,
+   "side": "UNDER",
+   "score": 61,
+   "verdict": "VALOR"
+  }
  },
  {
   "id": 6578,
@@ -5340,17 +5883,17 @@
   "prop": null
  },
  {
-  "id": 4684793,
-  "name": "Kyle Filipowski",
-  "team": "UTA",
-  "gp": 21,
-  "min": 9.9,
+  "id": 5239561,
+  "name": "Jase Richardson",
+  "team": "ORL",
+  "gp": 22,
+  "min": 13.2,
   "pts": 4.2,
-  "reb": 3.1,
-  "ast": 0.9,
-  "fg3m": 0.3,
-  "pts_l5": 4.0,
-  "last_game": "2026-12-27",
+  "reb": 1.2,
+  "ast": 1.7,
+  "fg3m": 0.4,
+  "pts_l5": 3.4,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -5365,48 +5908,25 @@
   "fg3m": 0.6,
   "pts_l5": 3.4,
   "last_game": "2026-12-25",
-  "prop": null
+  "prop": {
+   "line": 4.5,
+   "side": "UNDER",
+   "score": 32,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 5175647,
   "name": "Hugo Gonzalez",
   "team": "BOS",
-  "gp": 33,
+  "gp": 34,
   "min": 13.8,
-  "pts": 4.0,
+  "pts": 4.1,
   "reb": 2.7,
-  "ast": 0.7,
+  "ast": 0.6,
   "fg3m": 0.6,
-  "pts_l5": 2.0,
-  "last_game": "2026-12-30",
-  "prop": null
- },
- {
-  "id": 5105592,
-  "name": "Cam Whitmore",
-  "team": "DEN",
-  "gp": 5,
-  "min": 6.0,
-  "pts": 4.0,
-  "reb": 1.0,
-  "ast": 0.4,
-  "fg3m": 0.2,
-  "pts_l5": 4.0,
-  "last_game": "2026-12-28",
-  "prop": null
- },
- {
-  "id": 5279129,
-  "name": "Sergio de Larrea",
-  "team": "DAL",
-  "gp": 7,
-  "min": 10.6,
-  "pts": 4.0,
-  "reb": 2.0,
-  "ast": 1.4,
-  "fg3m": 0.4,
-  "pts_l5": 5.6,
-  "last_game": "2026-12-29",
+  "pts_l5": 3.4,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -5421,6 +5941,20 @@
   "fg3m": 0.9,
   "pts_l5": 1.6,
   "last_game": "2026-12-17",
+  "prop": null
+ },
+ {
+  "id": 5105592,
+  "name": "Cam Whitmore",
+  "team": "DEN",
+  "gp": 5,
+  "min": 6.0,
+  "pts": 4.0,
+  "reb": 1.0,
+  "ast": 0.4,
+  "fg3m": 0.2,
+  "pts_l5": 4.0,
+  "last_game": "2026-12-28",
   "prop": null
  },
  {
@@ -5522,17 +6056,17 @@
   "prop": null
  },
  {
-  "id": 3133635,
-  "name": "Jevon Carter",
-  "team": "ORL",
-  "gp": 27,
-  "min": 13.0,
+  "id": 4432586,
+  "name": "Nate Bittle",
+  "team": "TOR",
+  "gp": 11,
+  "min": 10.4,
   "pts": 3.8,
-  "reb": 1.0,
-  "ast": 1.4,
-  "fg3m": 1.0,
-  "pts_l5": 1.0,
-  "last_game": "2026-12-31",
+  "reb": 2.2,
+  "ast": 0.7,
+  "fg3m": 0.7,
+  "pts_l5": 5.8,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -5564,20 +6098,6 @@
   "prop": null
  },
  {
-  "id": 4432808,
-  "name": "James Wiseman",
-  "team": "NYK",
-  "gp": 23,
-  "min": 10.9,
-  "pts": 3.7,
-  "reb": 3.8,
-  "ast": 0.3,
-  "fg3m": 0.0,
-  "pts_l5": 5.2,
-  "last_game": "2026-12-31",
-  "prop": null
- },
- {
   "id": 4395650,
   "name": "Leaky Black",
   "team": "SAC",
@@ -5589,6 +6109,25 @@
   "fg3m": 0.8,
   "pts_l5": 2.2,
   "last_game": "2026-12-21",
+  "prop": {
+   "line": 2.5,
+   "side": "OVER",
+   "score": 15,
+   "verdict": "EVITAR"
+  }
+ },
+ {
+  "id": 4432808,
+  "name": "James Wiseman",
+  "team": "NYK",
+  "gp": 23,
+  "min": 10.9,
+  "pts": 3.7,
+  "reb": 3.8,
+  "ast": 0.3,
+  "fg3m": 0.0,
+  "pts_l5": 5.2,
+  "last_game": "2026-12-31",
   "prop": null
  },
  {
@@ -5606,17 +6145,17 @@
   "prop": null
  },
  {
-  "id": 4432586,
-  "name": "Nate Bittle",
-  "team": "TOR",
-  "gp": 10,
-  "min": 9.5,
+  "id": 4065663,
+  "name": "Josh Okogie",
+  "team": "UTA",
+  "gp": 34,
+  "min": 16.2,
   "pts": 3.7,
-  "reb": 1.9,
-  "ast": 0.4,
-  "fg3m": 0.7,
-  "pts_l5": 5.2,
-  "last_game": "2026-12-30",
+  "reb": 2.6,
+  "ast": 1.0,
+  "fg3m": 0.6,
+  "pts_l5": 3.8,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -5634,6 +6173,20 @@
   "prop": null
  },
  {
+  "id": 3133635,
+  "name": "Jevon Carter",
+  "team": "ORL",
+  "gp": 28,
+  "min": 12.9,
+  "pts": 3.7,
+  "reb": 1.0,
+  "ast": 1.4,
+  "fg3m": 1.0,
+  "pts_l5": 1.0,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
   "id": 3064560,
   "name": "Luke Kornet",
   "team": "SAS",
@@ -5645,20 +6198,6 @@
   "fg3m": 0.0,
   "pts_l5": 4.2,
   "last_game": "2027-01-01",
-  "prop": null
- },
- {
-  "id": 4700852,
-  "name": "Chaz Lanier",
-  "team": "DET",
-  "gp": 18,
-  "min": 9.0,
-  "pts": 3.7,
-  "reb": 0.6,
-  "ast": 0.3,
-  "fg3m": 1.0,
-  "pts_l5": 4.0,
-  "last_game": "2026-12-30",
   "prop": null
  },
  {
@@ -5690,34 +6229,6 @@
   "prop": null
  },
  {
-  "id": 4432107,
-  "name": "Marcus Sasser",
-  "team": "DAL",
-  "gp": 17,
-  "min": 11.4,
-  "pts": 3.6,
-  "reb": 0.8,
-  "ast": 1.2,
-  "fg3m": 0.6,
-  "pts_l5": 0.0,
-  "last_game": "2026-12-23",
-  "prop": null
- },
- {
-  "id": 4065663,
-  "name": "Josh Okogie",
-  "team": "UTA",
-  "gp": 33,
-  "min": 16.0,
-  "pts": 3.6,
-  "reb": 2.5,
-  "ast": 1.0,
-  "fg3m": 0.6,
-  "pts_l5": 2.2,
-  "last_game": "2026-12-30",
-  "prop": null
- },
- {
   "id": 3442,
   "name": "DeAndre Jordan",
   "team": "NOP",
@@ -5746,6 +6257,20 @@
   "prop": null
  },
  {
+  "id": 2991235,
+  "name": "Steven Adams",
+  "team": "HOU",
+  "gp": 15,
+  "min": 12.6,
+  "pts": 3.5,
+  "reb": 4.9,
+  "ast": 0.7,
+  "fg3m": 0.0,
+  "pts_l5": 2.2,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
   "id": 5107968,
   "name": "Ja'Kobi Gillespie",
   "team": "SAS",
@@ -5760,17 +6285,17 @@
   "prop": null
  },
  {
-  "id": 2991235,
-  "name": "Steven Adams",
-  "team": "HOU",
-  "gp": 14,
-  "min": 12.8,
+  "id": 5157066,
+  "name": "Johnny Furphy",
+  "team": "IND",
+  "gp": 6,
+  "min": 10.5,
   "pts": 3.5,
-  "reb": 4.8,
-  "ast": 0.8,
+  "reb": 2.0,
+  "ast": 0.5,
   "fg3m": 0.0,
-  "pts_l5": 2.6,
-  "last_game": "2026-12-29",
+  "pts_l5": 4.2,
+  "last_game": "2026-12-31",
   "prop": null
  },
  {
@@ -5788,17 +6313,17 @@
   "prop": null
  },
  {
-  "id": 5157066,
-  "name": "Johnny Furphy",
-  "team": "IND",
-  "gp": 6,
-  "min": 10.5,
+  "id": 4700852,
+  "name": "Chaz Lanier",
+  "team": "DET",
+  "gp": 19,
+  "min": 8.6,
   "pts": 3.5,
-  "reb": 2.0,
-  "ast": 0.5,
-  "fg3m": 0.0,
-  "pts_l5": 4.2,
-  "last_game": "2026-12-31",
+  "reb": 0.6,
+  "ast": 0.3,
+  "fg3m": 0.9,
+  "pts_l5": 1.2,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -5841,7 +6366,12 @@
   "fg3m": 0.5,
   "pts_l5": 3.0,
   "last_game": "2026-12-27",
-  "prop": null
+  "prop": {
+   "line": 3.5,
+   "side": "UNDER",
+   "score": 4,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4592427,
@@ -5855,7 +6385,12 @@
   "fg3m": 0.7,
   "pts_l5": 3.0,
   "last_game": "2026-12-23",
-  "prop": null
+  "prop": {
+   "line": 2.5,
+   "side": "OVER",
+   "score": 33,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 5113969,
@@ -5911,6 +6446,20 @@
   "fg3m": 0.6,
   "pts_l5": 1.2,
   "last_game": "2026-12-31",
+  "prop": null
+ },
+ {
+  "id": 4397882,
+  "name": "Tolu Smith",
+  "team": "DET",
+  "gp": 21,
+  "min": 11.1,
+  "pts": 3.3,
+  "reb": 4.0,
+  "ast": 0.6,
+  "fg3m": 0.0,
+  "pts_l5": 5.0,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -5984,25 +6533,6 @@
   "prop": null
  },
  {
-  "id": 4397882,
-  "name": "Tolu Smith",
-  "team": "DET",
-  "gp": 20,
-  "min": 10.5,
-  "pts": 3.2,
-  "reb": 3.8,
-  "ast": 0.7,
-  "fg3m": 0.0,
-  "pts_l5": 4.0,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 5.5,
-   "side": "UNDER",
-   "score": 61,
-   "verdict": "VALOR"
-  }
- },
- {
   "id": 5105832,
   "name": "Nick Martinelli",
   "team": "LAC",
@@ -6014,20 +6544,6 @@
   "fg3m": 0.2,
   "pts_l5": 3.6,
   "last_game": "2026-12-27",
-  "prop": null
- },
- {
-  "id": 4711297,
-  "name": "Justin Edwards",
-  "team": "PHI",
-  "gp": 17,
-  "min": 7.6,
-  "pts": 3.2,
-  "reb": 1.1,
-  "ast": 0.2,
-  "fg3m": 0.6,
-  "pts_l5": 4.0,
-  "last_game": "2026-12-29",
   "prop": null
  },
  {
@@ -6059,23 +6575,18 @@
   "prop": null
  },
  {
-  "id": 5105637,
-  "name": "Adem Bona",
+  "id": 4711297,
+  "name": "Justin Edwards",
   "team": "PHI",
-  "gp": 26,
-  "min": 14.9,
+  "gp": 18,
+  "min": 7.7,
   "pts": 3.1,
-  "reb": 4.6,
-  "ast": 0.6,
-  "fg3m": 0.0,
-  "pts_l5": 4.2,
-  "last_game": "2026-12-30",
-  "prop": {
-   "line": 3.5,
-   "side": "OVER",
-   "score": 27,
-   "verdict": "EVITAR"
-  }
+  "reb": 1.1,
+  "ast": 0.2,
+  "fg3m": 0.6,
+  "pts_l5": 4.4,
+  "last_game": "2027-01-01",
+  "prop": null
  },
  {
   "id": 4702670,
@@ -6106,31 +6617,17 @@
   "prop": null
  },
  {
-  "id": 5105553,
-  "name": "Julian Phillips",
-  "team": "HOU",
+  "id": 4684443,
+  "name": "Rafael Castro",
+  "team": "ATL",
   "gp": 1,
-  "min": 3.0,
+  "min": 4.0,
   "pts": 3.0,
-  "reb": 0.0,
+  "reb": 1.0,
   "ast": 0.0,
-  "fg3m": 1.0,
-  "pts_l5": 3.0,
-  "last_game": "2026-12-23",
-  "prop": null
- },
- {
-  "id": 5242502,
-  "name": "Ben Saraf",
-  "team": "BKN",
-  "gp": 2,
-  "min": 6.5,
-  "pts": 3.0,
-  "reb": 1.5,
-  "ast": 1.0,
   "fg3m": 0.0,
   "pts_l5": 3.0,
-  "last_game": "2026-11-27",
+  "last_game": "2026-12-27",
   "prop": null
  },
  {
@@ -6148,23 +6645,18 @@
   "prop": null
  },
  {
-  "id": 4279143,
-  "name": "Tyreke Key",
-  "team": "TOR",
+  "id": 5105553,
+  "name": "Julian Phillips",
+  "team": "HOU",
   "gp": 1,
-  "min": 18.0,
+  "min": 3.0,
   "pts": 3.0,
-  "reb": 2.0,
-  "ast": 1.0,
-  "fg3m": 0.0,
+  "reb": 0.0,
+  "ast": 0.0,
+  "fg3m": 1.0,
   "pts_l5": 3.0,
   "last_game": "2026-12-23",
-  "prop": {
-   "line": 3.5,
-   "side": "UNDER",
-   "score": 21,
-   "verdict": "EVITAR"
-  }
+  "prop": null
  },
  {
   "id": 5177362,
@@ -6178,34 +6670,6 @@
   "fg3m": 0.5,
   "pts_l5": 3.0,
   "last_game": "2026-11-14",
-  "prop": null
- },
- {
-  "id": 4684443,
-  "name": "Rafael Castro",
-  "team": "ATL",
-  "gp": 1,
-  "min": 4.0,
-  "pts": 3.0,
-  "reb": 1.0,
-  "ast": 0.0,
-  "fg3m": 0.0,
-  "pts_l5": 3.0,
-  "last_game": "2026-12-27",
-  "prop": null
- },
- {
-  "id": 4433076,
-  "name": "Ben Sheppard",
-  "team": "IND",
-  "gp": 1,
-  "min": 12.0,
-  "pts": 3.0,
-  "reb": 1.0,
-  "ast": 0.0,
-  "fg3m": 1.0,
-  "pts_l5": 3.0,
-  "last_game": "2026-10-21",
   "prop": null
  },
  {
@@ -6223,6 +6687,76 @@
   "prop": null
  },
  {
+  "id": 4433076,
+  "name": "Ben Sheppard",
+  "team": "IND",
+  "gp": 1,
+  "min": 12.0,
+  "pts": 3.0,
+  "reb": 1.0,
+  "ast": 0.0,
+  "fg3m": 1.0,
+  "pts_l5": 3.0,
+  "last_game": "2026-10-21",
+  "prop": null
+ },
+ {
+  "id": 5242502,
+  "name": "Ben Saraf",
+  "team": "BKN",
+  "gp": 2,
+  "min": 6.5,
+  "pts": 3.0,
+  "reb": 1.5,
+  "ast": 1.0,
+  "fg3m": 0.0,
+  "pts_l5": 3.0,
+  "last_game": "2026-11-27",
+  "prop": null
+ },
+ {
+  "id": 4279143,
+  "name": "Tyreke Key",
+  "team": "TOR",
+  "gp": 1,
+  "min": 18.0,
+  "pts": 3.0,
+  "reb": 2.0,
+  "ast": 1.0,
+  "fg3m": 0.0,
+  "pts_l5": 3.0,
+  "last_game": "2026-12-23",
+  "prop": null
+ },
+ {
+  "id": 4397251,
+  "name": "Ron Harper Jr.",
+  "team": "BOS",
+  "gp": 21,
+  "min": 8.5,
+  "pts": 3.0,
+  "reb": 0.7,
+  "ast": 0.4,
+  "fg3m": 0.7,
+  "pts_l5": 3.2,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
+  "id": 5105637,
+  "name": "Adem Bona",
+  "team": "PHI",
+  "gp": 27,
+  "min": 14.8,
+  "pts": 3.0,
+  "reb": 4.6,
+  "ast": 0.6,
+  "fg3m": 0.0,
+  "pts_l5": 2.6,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
   "id": 4066399,
   "name": "Micah Potter",
   "team": "POR",
@@ -6237,31 +6771,17 @@
   "prop": null
  },
  {
-  "id": 4397251,
-  "name": "Ron Harper Jr.",
-  "team": "BOS",
-  "gp": 20,
-  "min": 8.7,
-  "pts": 2.9,
-  "reb": 0.7,
-  "ast": 0.4,
-  "fg3m": 0.7,
-  "pts_l5": 3.4,
-  "last_game": "2026-12-30",
-  "prop": null
- },
- {
   "id": 4845363,
   "name": "Cam Christie",
   "team": "LAC",
-  "gp": 15,
-  "min": 8.1,
+  "gp": 16,
+  "min": 8.5,
   "pts": 2.9,
   "reb": 0.7,
-  "ast": 0.7,
+  "ast": 0.8,
   "fg3m": 0.5,
-  "pts_l5": 4.6,
-  "last_game": "2026-12-31",
+  "pts_l5": 3.0,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -6307,20 +6827,6 @@
   "prop": null
  },
  {
-  "id": 5099752,
-  "name": "Rayan Rupert",
-  "team": "PHI",
-  "gp": 5,
-  "min": 8.8,
-  "pts": 2.8,
-  "reb": 2.8,
-  "ast": 0.8,
-  "fg3m": 0.2,
-  "pts_l5": 2.8,
-  "last_game": "2026-12-23",
-  "prop": null
- },
- {
   "id": 5105555,
   "name": "Tobe Awaka",
   "team": "CHI",
@@ -6346,7 +6852,12 @@
   "fg3m": 0.7,
   "pts_l5": 2.6,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 2.5,
+   "side": "OVER",
+   "score": 43,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 4702099,
@@ -6360,20 +6871,6 @@
   "fg3m": 0.5,
   "pts_l5": 2.8,
   "last_game": "2026-12-12",
-  "prop": null
- },
- {
-  "id": 4578893,
-  "name": "Vit Krejci",
-  "team": "POR",
-  "gp": 7,
-  "min": 10.3,
-  "pts": 2.7,
-  "reb": 1.6,
-  "ast": 1.1,
-  "fg3m": 0.4,
-  "pts_l5": 3.6,
-  "last_game": "2026-11-04",
   "prop": null
  },
  {
@@ -6391,6 +6888,48 @@
   "prop": null
  },
  {
+  "id": 4397784,
+  "name": "Malachi Smith",
+  "team": "TOR",
+  "gp": 14,
+  "min": 7.9,
+  "pts": 2.7,
+  "reb": 0.8,
+  "ast": 0.7,
+  "fg3m": 0.4,
+  "pts_l5": 2.4,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
+  "id": 4578893,
+  "name": "Vit Krejci",
+  "team": "POR",
+  "gp": 7,
+  "min": 10.3,
+  "pts": 2.7,
+  "reb": 1.6,
+  "ast": 1.1,
+  "fg3m": 0.4,
+  "pts_l5": 3.6,
+  "last_game": "2026-11-04",
+  "prop": null
+ },
+ {
+  "id": 5142621,
+  "name": "Chris Cenac Jr.",
+  "team": "BOS",
+  "gp": 13,
+  "min": 8.0,
+  "pts": 2.7,
+  "reb": 2.5,
+  "ast": 0.5,
+  "fg3m": 0.2,
+  "pts_l5": 1.8,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
   "id": 4701233,
   "name": "Craig Porter Jr.",
   "team": "CLE",
@@ -6402,7 +6941,12 @@
   "fg3m": 0.3,
   "pts_l5": 3.6,
   "last_game": "2026-12-31",
-  "prop": null
+  "prop": {
+   "line": 3.5,
+   "side": "UNDER",
+   "score": 26,
+   "verdict": "EVITAR"
+  }
  },
  {
   "id": 5041953,
@@ -6416,20 +6960,6 @@
   "fg3m": 0.0,
   "pts_l5": 2.0,
   "last_game": "2026-12-12",
-  "prop": null
- },
- {
-  "id": 2991043,
-  "name": "Caris LeVert",
-  "team": "MIL",
-  "gp": 11,
-  "min": 11.0,
-  "pts": 2.6,
-  "reb": 1.5,
-  "ast": 0.9,
-  "fg3m": 0.2,
-  "pts_l5": 2.8,
-  "last_game": "2026-12-16",
   "prop": null
  },
  {
@@ -6447,31 +6977,17 @@
   "prop": null
  },
  {
-  "id": 4397204,
-  "name": "Colin Castleton",
-  "team": "ORL",
-  "gp": 11,
-  "min": 6.0,
+  "id": 5105837,
+  "name": "Bruce Thornton",
+  "team": "HOU",
+  "gp": 16,
+  "min": 4.1,
   "pts": 2.5,
-  "reb": 1.5,
-  "ast": 0.5,
-  "fg3m": 0.0,
-  "pts_l5": 3.2,
-  "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 4397784,
-  "name": "Malachi Smith",
-  "team": "TOR",
-  "gp": 13,
-  "min": 8.2,
-  "pts": 2.5,
-  "reb": 0.8,
-  "ast": 0.8,
-  "fg3m": 0.3,
-  "pts_l5": 1.4,
-  "last_game": "2026-12-28",
+  "reb": 0.1,
+  "ast": 0.0,
+  "fg3m": 0.4,
+  "pts_l5": 3.8,
+  "last_game": "2026-12-23",
   "prop": null
  },
  {
@@ -6486,20 +7002,6 @@
   "fg3m": 0.5,
   "pts_l5": 1.6,
   "last_game": "2026-12-29",
-  "prop": null
- },
- {
-  "id": 5105837,
-  "name": "Bruce Thornton",
-  "team": "HOU",
-  "gp": 16,
-  "min": 4.1,
-  "pts": 2.5,
-  "reb": 0.1,
-  "ast": 0.0,
-  "fg3m": 0.4,
-  "pts_l5": 3.8,
-  "last_game": "2026-12-23",
   "prop": null
  },
  {
@@ -6528,6 +7030,20 @@
   "fg3m": 0.0,
   "pts_l5": 2.8,
   "last_game": "2026-12-30",
+  "prop": null
+ },
+ {
+  "id": 2991043,
+  "name": "Caris LeVert",
+  "team": "MIL",
+  "gp": 12,
+  "min": 10.7,
+  "pts": 2.4,
+  "reb": 1.5,
+  "ast": 0.9,
+  "fg3m": 0.2,
+  "pts_l5": 1.6,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -6573,20 +7089,6 @@
   "prop": null
  },
  {
-  "id": 4066993,
-  "name": "Dru Smith",
-  "team": "MIA",
-  "gp": 17,
-  "min": 11.3,
-  "pts": 2.4,
-  "reb": 1.4,
-  "ast": 2.1,
-  "fg3m": 0.4,
-  "pts_l5": 3.2,
-  "last_game": "2026-12-29",
-  "prop": null
- },
- {
   "id": 5060631,
   "name": "Adou Thiero",
   "team": "LAL",
@@ -6601,31 +7103,31 @@
   "prop": null
  },
  {
-  "id": 4431734,
-  "name": "Tristan Enaruna",
-  "team": "CLE",
-  "gp": 3,
-  "min": 10.0,
-  "pts": 2.3,
-  "reb": 1.7,
-  "ast": 0.3,
-  "fg3m": 0.0,
-  "pts_l5": 2.3,
-  "last_game": "2026-11-06",
+  "id": 4066993,
+  "name": "Dru Smith",
+  "team": "MIA",
+  "gp": 17,
+  "min": 11.3,
+  "pts": 2.4,
+  "reb": 1.4,
+  "ast": 2.1,
+  "fg3m": 0.4,
+  "pts_l5": 3.2,
+  "last_game": "2026-12-29",
   "prop": null
  },
  {
-  "id": 5142621,
-  "name": "Chris Cenac Jr.",
-  "team": "BOS",
+  "id": 3904625,
+  "name": "Tacko Fall",
+  "team": "PHI",
   "gp": 12,
-  "min": 7.4,
+  "min": 6.4,
   "pts": 2.3,
-  "reb": 2.4,
-  "ast": 0.3,
-  "fg3m": 0.2,
-  "pts_l5": 0.4,
-  "last_game": "2026-12-30",
+  "reb": 1.8,
+  "ast": 0.1,
+  "fg3m": 0.0,
+  "pts_l5": 2.4,
+  "last_game": "2026-12-25",
   "prop": null
  },
  {
@@ -6643,17 +7145,45 @@
   "prop": null
  },
  {
-  "id": 3904625,
-  "name": "Tacko Fall",
-  "team": "PHI",
+  "id": 4397204,
+  "name": "Colin Castleton",
+  "team": "ORL",
   "gp": 12,
-  "min": 6.4,
+  "min": 5.7,
   "pts": 2.3,
-  "reb": 1.8,
-  "ast": 0.1,
+  "reb": 1.3,
+  "ast": 0.4,
   "fg3m": 0.0,
+  "pts_l5": 2.8,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
+  "id": 4431734,
+  "name": "Tristan Enaruna",
+  "team": "CLE",
+  "gp": 3,
+  "min": 10.0,
+  "pts": 2.3,
+  "reb": 1.7,
+  "ast": 0.3,
+  "fg3m": 0.0,
+  "pts_l5": 2.3,
+  "last_game": "2026-11-06",
+  "prop": null
+ },
+ {
+  "id": 5099752,
+  "name": "Rayan Rupert",
+  "team": "PHI",
+  "gp": 6,
+  "min": 7.8,
+  "pts": 2.3,
+  "reb": 2.3,
+  "ast": 0.7,
+  "fg3m": 0.2,
   "pts_l5": 2.4,
-  "last_game": "2026-12-25",
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -6685,6 +7215,20 @@
   "prop": null
  },
  {
+  "id": 4431690,
+  "name": "Zeke Nnaji",
+  "team": "LAC",
+  "gp": 9,
+  "min": 4.1,
+  "pts": 2.2,
+  "reb": 0.8,
+  "ast": 0.1,
+  "fg3m": 0.1,
+  "pts_l5": 2.4,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
   "id": 4917149,
   "name": "Alex Karaban",
   "team": "SAC",
@@ -6696,20 +7240,6 @@
   "fg3m": 0.6,
   "pts_l5": 3.8,
   "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 4431690,
-  "name": "Zeke Nnaji",
-  "team": "LAC",
-  "gp": 8,
-  "min": 4.0,
-  "pts": 2.1,
-  "reb": 0.8,
-  "ast": 0.1,
-  "fg3m": 0.1,
-  "pts_l5": 1.8,
-  "last_game": "2026-12-26",
   "prop": null
  },
  {
@@ -6755,34 +7285,6 @@
   "prop": null
  },
  {
-  "id": 2990962,
-  "name": "Taurean Prince",
-  "team": "DET",
-  "gp": 3,
-  "min": 7.0,
-  "pts": 2.0,
-  "reb": 0.7,
-  "ast": 0.3,
-  "fg3m": 0.3,
-  "pts_l5": 2.0,
-  "last_game": "2026-11-14",
-  "prop": null
- },
- {
-  "id": 4697268,
-  "name": "Kam Jones",
-  "team": "MIL",
-  "gp": 1,
-  "min": 1.0,
-  "pts": 2.0,
-  "reb": 0.0,
-  "ast": 1.0,
-  "fg3m": 0.0,
-  "pts_l5": 2.0,
-  "last_game": "2026-12-21",
-  "prop": null
- },
- {
   "id": 4709131,
   "name": "Sean Pedulla",
   "team": "SAC",
@@ -6811,6 +7313,20 @@
   "prop": null
  },
  {
+  "id": 4697268,
+  "name": "Kam Jones",
+  "team": "MIL",
+  "gp": 1,
+  "min": 1.0,
+  "pts": 2.0,
+  "reb": 0.0,
+  "ast": 1.0,
+  "fg3m": 0.0,
+  "pts_l5": 2.0,
+  "last_game": "2026-12-21",
+  "prop": null
+ },
+ {
   "id": 5037873,
   "name": "Drake Powell",
   "team": "BKN",
@@ -6820,6 +7336,20 @@
   "reb": 0.8,
   "ast": 1.2,
   "fg3m": 0.2,
+  "pts_l5": 2.0,
+  "last_game": "2026-11-14",
+  "prop": null
+ },
+ {
+  "id": 2990962,
+  "name": "Taurean Prince",
+  "team": "DET",
+  "gp": 3,
+  "min": 7.0,
+  "pts": 2.0,
+  "reb": 0.7,
+  "ast": 0.3,
+  "fg3m": 0.3,
   "pts_l5": 2.0,
   "last_game": "2026-11-14",
   "prop": null
@@ -6912,14 +7442,14 @@
   "id": 4432737,
   "name": "Jaden Bradley",
   "team": "TOR",
-  "gp": 13,
-  "min": 5.8,
+  "gp": 14,
+  "min": 5.6,
   "pts": 1.7,
-  "reb": 0.7,
+  "reb": 0.6,
   "ast": 0.8,
   "fg3m": 0.0,
-  "pts_l5": 1.6,
-  "last_game": "2026-12-30",
+  "pts_l5": 1.8,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -6979,17 +7509,17 @@
   "prop": null
  },
  {
-  "id": 4277922,
-  "name": "Jericho Sims",
-  "team": "MIL",
-  "gp": 20,
-  "min": 11.2,
+  "id": 4278076,
+  "name": "Nick Richards",
+  "team": "MIA",
+  "gp": 12,
+  "min": 3.1,
   "pts": 1.6,
-  "reb": 2.2,
-  "ast": 0.8,
-  "fg3m": 0.0,
-  "pts_l5": 2.6,
-  "last_game": "2026-12-31",
+  "reb": 0.8,
+  "ast": 0.2,
+  "fg3m": 0.1,
+  "pts_l5": 2.4,
+  "last_game": "2026-12-25",
   "prop": null
  },
  {
@@ -7007,20 +7537,6 @@
   "prop": null
  },
  {
-  "id": 4278076,
-  "name": "Nick Richards",
-  "team": "MIA",
-  "gp": 12,
-  "min": 3.1,
-  "pts": 1.6,
-  "reb": 0.8,
-  "ast": 0.2,
-  "fg3m": 0.1,
-  "pts_l5": 2.4,
-  "last_game": "2026-12-25",
-  "prop": null
- },
- {
   "id": 3907823,
   "name": "Terance Mann",
   "team": "NOP",
@@ -7035,16 +7551,16 @@
   "prop": null
  },
  {
-  "id": 4432819,
-  "name": "Tre Mann",
-  "team": "WAS",
-  "gp": 16,
-  "min": 7.0,
+  "id": 4277922,
+  "name": "Jericho Sims",
+  "team": "MIL",
+  "gp": 21,
+  "min": 11.4,
   "pts": 1.5,
-  "reb": 0.7,
-  "ast": 0.8,
-  "fg3m": 0.2,
-  "pts_l5": 2.4,
+  "reb": 2.3,
+  "ast": 0.9,
+  "fg3m": 0.0,
+  "pts_l5": 1.4,
   "last_game": "2027-01-01",
   "prop": null
  },
@@ -7077,6 +7593,20 @@
   "prop": null
  },
  {
+  "id": 4432819,
+  "name": "Tre Mann",
+  "team": "WAS",
+  "gp": 16,
+  "min": 7.0,
+  "pts": 1.5,
+  "reb": 0.7,
+  "ast": 0.8,
+  "fg3m": 0.2,
+  "pts_l5": 2.4,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
   "id": 4897449,
   "name": "Malevy Leons",
   "team": "GSW",
@@ -7091,45 +7621,17 @@
   "prop": null
  },
  {
-  "id": 5107818,
-  "name": "Isaac Jones",
-  "team": "DET",
-  "gp": 7,
-  "min": 4.3,
+  "id": 4701208,
+  "name": "Moussa Cisse",
+  "team": "DAL",
+  "gp": 20,
+  "min": 5.8,
   "pts": 1.4,
-  "reb": 1.3,
+  "reb": 2.0,
   "ast": 0.1,
   "fg3m": 0.0,
-  "pts_l5": 2.0,
-  "last_game": "2026-12-27",
-  "prop": null
- },
- {
-  "id": 4593034,
-  "name": "Alex Morales",
-  "team": "ORL",
-  "gp": 18,
-  "min": 7.9,
-  "pts": 1.4,
-  "reb": 1.2,
-  "ast": 0.6,
-  "fg3m": 0.2,
-  "pts_l5": 1.6,
-  "last_game": "2026-12-31",
-  "prop": null
- },
- {
-  "id": 5106040,
-  "name": "Tobi Lawal",
-  "team": "DAL",
-  "gp": 8,
-  "min": 4.6,
-  "pts": 1.4,
-  "reb": 1.1,
-  "ast": 0.4,
-  "fg3m": 0.1,
-  "pts_l5": 1.2,
-  "last_game": "2026-11-15",
+  "pts_l5": 2.2,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -7161,6 +7663,20 @@
   "prop": null
  },
  {
+  "id": 5106040,
+  "name": "Tobi Lawal",
+  "team": "DAL",
+  "gp": 8,
+  "min": 4.6,
+  "pts": 1.4,
+  "reb": 1.1,
+  "ast": 0.4,
+  "fg3m": 0.1,
+  "pts_l5": 1.2,
+  "last_game": "2026-11-15",
+  "prop": null
+ },
+ {
   "id": 4433144,
   "name": "Caleb Love",
   "team": "PHI",
@@ -7175,6 +7691,20 @@
   "prop": null
  },
  {
+  "id": 4593034,
+  "name": "Alex Morales",
+  "team": "ORL",
+  "gp": 19,
+  "min": 7.6,
+  "pts": 1.3,
+  "reb": 1.2,
+  "ast": 0.5,
+  "fg3m": 0.2,
+  "pts_l5": 0.6,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
   "id": 5231919,
   "name": "Karim Lopez",
   "team": "MEM",
@@ -7186,6 +7716,20 @@
   "fg3m": 0.1,
   "pts_l5": 1.4,
   "last_game": "2026-11-25",
+  "prop": null
+ },
+ {
+  "id": 5107818,
+  "name": "Isaac Jones",
+  "team": "DET",
+  "gp": 8,
+  "min": 3.9,
+  "pts": 1.2,
+  "reb": 1.1,
+  "ast": 0.1,
+  "fg3m": 0.0,
+  "pts_l5": 1.6,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -7231,20 +7775,6 @@
   "prop": null
  },
  {
-  "id": 2993874,
-  "name": "Kyle Anderson",
-  "team": "TOR",
-  "gp": 16,
-  "min": 6.8,
-  "pts": 1.1,
-  "reb": 1.1,
-  "ast": 1.2,
-  "fg3m": 0.0,
-  "pts_l5": 0.4,
-  "last_game": "2026-12-28",
-  "prop": null
- },
- {
   "id": 4683934,
   "name": "Jahmai Mashack",
   "team": "MEM",
@@ -7259,31 +7789,17 @@
   "prop": null
  },
  {
-  "id": 4701208,
-  "name": "Moussa Cisse",
-  "team": "DAL",
-  "gp": 19,
-  "min": 4.6,
+  "id": 2993874,
+  "name": "Kyle Anderson",
+  "team": "TOR",
+  "gp": 17,
+  "min": 6.6,
   "pts": 1.1,
-  "reb": 1.5,
-  "ast": 0.1,
+  "reb": 1.0,
+  "ast": 1.2,
   "fg3m": 0.0,
-  "pts_l5": 1.0,
-  "last_game": "2026-12-26",
-  "prop": null
- },
- {
-  "id": 4702972,
-  "name": "Chris Manon",
-  "team": "LAL",
-  "gp": 2,
-  "min": 3.5,
-  "pts": 1.0,
-  "reb": 0.5,
-  "ast": 0.0,
-  "fg3m": 0.0,
-  "pts_l5": 1.0,
-  "last_game": "2026-10-30",
+  "pts_l5": 0.0,
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -7315,6 +7831,34 @@
   "prop": null
  },
  {
+  "id": 4702972,
+  "name": "Chris Manon",
+  "team": "LAL",
+  "gp": 2,
+  "min": 3.5,
+  "pts": 1.0,
+  "reb": 0.5,
+  "ast": 0.0,
+  "fg3m": 0.0,
+  "pts_l5": 1.0,
+  "last_game": "2026-10-30",
+  "prop": null
+ },
+ {
+  "id": 2488653,
+  "name": "Mason Plumlee",
+  "team": "SAC",
+  "gp": 2,
+  "min": 4.5,
+  "pts": 1.0,
+  "reb": 1.0,
+  "ast": 0.5,
+  "fg3m": 0.0,
+  "pts_l5": 1.0,
+  "last_game": "2026-11-18",
+  "prop": null
+ },
+ {
   "id": 4596528,
   "name": "Lawson Lovering",
   "team": "MEM",
@@ -7343,17 +7887,17 @@
   "prop": null
  },
  {
-  "id": 2488653,
-  "name": "Mason Plumlee",
-  "team": "SAC",
+  "id": 4684682,
+  "name": "Jonas Aidoo",
+  "team": "UTA",
   "gp": 2,
-  "min": 4.5,
+  "min": 1.5,
   "pts": 1.0,
-  "reb": 1.0,
-  "ast": 0.5,
+  "reb": 0.5,
+  "ast": 0.0,
   "fg3m": 0.0,
   "pts_l5": 1.0,
-  "last_game": "2026-11-18",
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -7455,6 +7999,104 @@
   "prop": null
  },
  {
+  "id": 4683736,
+  "name": "Kobe Bufkin",
+  "team": "UTA",
+  "gp": 1,
+  "min": 1.0,
+  "pts": 0.0,
+  "reb": 0.0,
+  "ast": 0.0,
+  "fg3m": 0.0,
+  "pts_l5": 0.0,
+  "last_game": "2026-11-23",
+  "prop": null
+ },
+ {
+  "id": 4701225,
+  "name": "PJ Hall",
+  "team": "CHA",
+  "gp": 2,
+  "min": 6.0,
+  "pts": 0.0,
+  "reb": 1.0,
+  "ast": 1.5,
+  "fg3m": 0.0,
+  "pts_l5": 0.0,
+  "last_game": "2026-10-30",
+  "prop": null
+ },
+ {
+  "id": 4431786,
+  "name": "Keshad Johnson",
+  "team": "MIA",
+  "gp": 3,
+  "min": 3.3,
+  "pts": 0.0,
+  "reb": 1.3,
+  "ast": 0.0,
+  "fg3m": 0.0,
+  "pts_l5": 0.0,
+  "last_game": "2026-12-10",
+  "prop": null
+ },
+ {
+  "id": 4432187,
+  "name": "Reece Beekman",
+  "team": "WAS",
+  "gp": 1,
+  "min": 1.0,
+  "pts": 0.0,
+  "reb": 0.0,
+  "ast": 0.0,
+  "fg3m": 0.0,
+  "pts_l5": 0.0,
+  "last_game": "2026-10-23",
+  "prop": null
+ },
+ {
+  "id": 4590360,
+  "name": "Chucky Hepburn",
+  "team": "UTA",
+  "gp": 1,
+  "min": 2.0,
+  "pts": 0.0,
+  "reb": 0.0,
+  "ast": 0.0,
+  "fg3m": 0.0,
+  "pts_l5": 0.0,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
+  "id": 5157587,
+  "name": "Rocco Zikarsky",
+  "team": "MIN",
+  "gp": 2,
+  "min": 2.5,
+  "pts": 0.0,
+  "reb": 0.5,
+  "ast": 0.0,
+  "fg3m": 0.0,
+  "pts_l5": 0.0,
+  "last_game": "2026-12-23",
+  "prop": null
+ },
+ {
+  "id": 5148538,
+  "name": "Tarik Biberovic",
+  "team": "DAL",
+  "gp": 1,
+  "min": 3.0,
+  "pts": 0.0,
+  "reb": 1.0,
+  "ast": 0.0,
+  "fg3m": 0.0,
+  "pts_l5": 0.0,
+  "last_game": "2027-01-01",
+  "prop": null
+ },
+ {
   "id": 4683730,
   "name": "Jaden Akins",
   "team": "NYK",
@@ -7486,98 +8128,14 @@
   "id": 4433618,
   "name": "Harrison Ingram",
   "team": "UTA",
-  "gp": 1,
-  "min": 1.0,
-  "pts": 0.0,
-  "reb": 0.0,
-  "ast": 0.0,
-  "fg3m": 0.0,
-  "pts_l5": 0.0,
-  "last_game": "2026-11-23",
-  "prop": null
- },
- {
-  "id": 5157587,
-  "name": "Rocco Zikarsky",
-  "team": "MIN",
   "gp": 2,
-  "min": 2.5,
-  "pts": 0.0,
-  "reb": 0.5,
-  "ast": 0.0,
-  "fg3m": 0.0,
-  "pts_l5": 0.0,
-  "last_game": "2026-12-23",
-  "prop": null
- },
- {
-  "id": 4701225,
-  "name": "PJ Hall",
-  "team": "CHA",
-  "gp": 2,
-  "min": 6.0,
-  "pts": 0.0,
-  "reb": 1.0,
-  "ast": 1.5,
-  "fg3m": 0.0,
-  "pts_l5": 0.0,
-  "last_game": "2026-10-30",
-  "prop": null
- },
- {
-  "id": 4684682,
-  "name": "Jonas Aidoo",
-  "team": "UTA",
-  "gp": 1,
-  "min": 1.0,
-  "pts": 0.0,
-  "reb": 1.0,
-  "ast": 0.0,
-  "fg3m": 0.0,
-  "pts_l5": 0.0,
-  "last_game": "2026-11-23",
-  "prop": null
- },
- {
-  "id": 4683736,
-  "name": "Kobe Bufkin",
-  "team": "UTA",
-  "gp": 1,
-  "min": 1.0,
+  "min": 1.5,
   "pts": 0.0,
   "reb": 0.0,
   "ast": 0.0,
   "fg3m": 0.0,
   "pts_l5": 0.0,
-  "last_game": "2026-11-23",
-  "prop": null
- },
- {
-  "id": 4432187,
-  "name": "Reece Beekman",
-  "team": "WAS",
-  "gp": 1,
-  "min": 1.0,
-  "pts": 0.0,
-  "reb": 0.0,
-  "ast": 0.0,
-  "fg3m": 0.0,
-  "pts_l5": 0.0,
-  "last_game": "2026-10-23",
-  "prop": null
- },
- {
-  "id": 4431786,
-  "name": "Keshad Johnson",
-  "team": "MIA",
-  "gp": 3,
-  "min": 3.3,
-  "pts": 0.0,
-  "reb": 1.3,
-  "ast": 0.0,
-  "fg3m": 0.0,
-  "pts_l5": 0.0,
-  "last_game": "2026-12-10",
+  "last_game": "2027-01-01",
   "prop": null
  },
  {
@@ -7595,20 +8153,6 @@
   "prop": null
  },
  {
-  "id": 5105337,
-  "name": "Maliq Brown",
-  "team": "SAS",
-  "gp": 4,
-  "min": 2.2,
-  "pts": 0.0,
-  "reb": 0.2,
-  "ast": 0.2,
-  "fg3m": 0.0,
-  "pts_l5": 0.0,
-  "last_game": "2027-01-01",
-  "prop": null
- },
- {
   "id": 5106261,
   "name": "Ernest Udeh Jr.",
   "team": "CLE",
@@ -7620,6 +8164,20 @@
   "fg3m": 0.0,
   "pts_l5": 0.0,
   "last_game": "2026-12-06",
+  "prop": null
+ },
+ {
+  "id": 5105337,
+  "name": "Maliq Brown",
+  "team": "SAS",
+  "gp": 4,
+  "min": 2.2,
+  "pts": 0.0,
+  "reb": 0.2,
+  "ast": 0.2,
+  "fg3m": 0.0,
+  "pts_l5": 0.0,
+  "last_game": "2027-01-01",
   "prop": null
  }
 ]

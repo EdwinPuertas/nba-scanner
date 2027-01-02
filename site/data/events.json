@@ -1,282 +1,282 @@
 [
  {
-  "t": "2027-01-02T02:41:56+00:00",
+  "t": "2027-01-02T16:12:28+00:00",
   "agent": "runner",
   "level": "info",
   "msg": "inicio · fuente espn · stat PTS"
  },
  {
-  "t": "2027-01-02T02:41:58+00:00",
+  "t": "2027-01-02T16:12:30+00:00",
   "agent": "ingesta",
   "level": "info",
-  "msg": "espn: 1 partidos nuevos, 506 en caché"
+  "msg": "espn: 5 partidos nuevos, 507 en caché"
  },
  {
-  "t": "2027-01-02T02:41:58+00:00",
+  "t": "2027-01-02T16:12:30+00:00",
   "agent": "ingesta",
   "level": "info",
   "msg": "calendario: próximo partido de 30 equipos"
  },
  {
-  "t": "2027-01-02T02:41:58+00:00",
+  "t": "2027-01-02T16:12:30+00:00",
   "agent": "ingesta",
   "level": "info",
-  "msg": "11137 filas de 507 jugadores (espn)"
+  "msg": "11249 filas de 509 jugadores (espn)"
  },
  {
-  "t": "2027-01-02T02:41:58+00:00",
+  "t": "2027-01-02T16:12:30+00:00",
   "agent": "lesiones",
   "level": "warn",
   "msg": "sin reporte de lesiones (conector injuries_file vacío)"
  },
  {
-  "t": "2027-01-02T02:42:01+00:00",
+  "t": "2027-01-02T16:12:33+00:00",
   "agent": "features",
   "level": "info",
-  "msg": "11137 filas históricas, 507 próximos partidos"
+  "msg": "11249 filas históricas, 509 próximos partidos"
  },
  {
-  "t": "2027-01-02T02:42:01+00:00",
+  "t": "2027-01-02T16:12:33+00:00",
   "agent": "proyeccion",
   "level": "info",
-  "msg": "σ = 1.79 + 1.28·√μ"
+  "msg": "σ = 1.82 + 1.27·√μ"
  },
  {
-  "t": "2027-01-02T02:42:01+00:00",
+  "t": "2027-01-02T16:12:33+00:00",
   "agent": "mercado",
   "level": "warn",
   "msg": "sin líneas reales: uso línea proxy (prom. 10 + 0.5) — solo demostración"
  },
  {
-  "t": "2027-01-02T02:42:01+00:00",
+  "t": "2027-01-02T16:12:33+00:00",
   "agent": "reglas",
   "level": "info",
-  "msg": "jornada 2027-01-01: 10 equipos, 105 jugadores con ≥15 min"
+  "msg": "jornada 2027-01-02: 20 equipos, 211 jugadores con ≥15 min"
  },
  {
-  "t": "2027-01-02T02:42:01+00:00",
+  "t": "2027-01-02T16:12:33+00:00",
   "agent": "reglas",
   "level": "good",
-  "msg": "FUERTE Ebuka Okorie PTS UNDER 9.5 · score 82",
+  "msg": "FUERTE Jared McCain PTS OVER 21.5 · score 93",
   "verdict": "FUERTE"
  },
  {
-  "t": "2027-01-02T02:42:01+00:00",
+  "t": "2027-01-02T16:12:33+00:00",
   "agent": "reglas",
   "level": "good",
-  "msg": "FUERTE Tyrese Maxey PTS OVER 24.5 · score 80",
+  "msg": "FUERTE Donovan Mitchell PTS UNDER 27.5 · score 90",
   "verdict": "FUERTE"
  },
  {
-  "t": "2027-01-02T02:42:01+00:00",
+  "t": "2027-01-02T16:12:33+00:00",
   "agent": "reglas",
   "level": "good",
-  "msg": "FUERTE RJ Barrett PTS OVER 20.5 · score 80",
+  "msg": "FUERTE Evan Mobley PTS UNDER 18.5 · score 89",
   "verdict": "FUERTE"
  },
  {
-  "t": "2027-01-02T02:42:01+00:00",
+  "t": "2027-01-02T16:12:33+00:00",
   "agent": "reglas",
   "level": "good",
-  "msg": "FUERTE Daniss Jenkins PTS UNDER 16.5 · score 80",
+  "msg": "FUERTE Kingston Flemings PTS UNDER 14.5 · score 88",
   "verdict": "FUERTE"
  },
  {
-  "t": "2027-01-02T02:42:01+00:00",
+  "t": "2027-01-02T16:12:33+00:00",
   "agent": "reglas",
   "level": "good",
-  "msg": "FUERTE Payton Pritchard PTS OVER 17.5 · score 77",
+  "msg": "FUERTE Jayson Tatum PTS UNDER 29.5 · score 84",
   "verdict": "FUERTE"
  },
  {
-  "t": "2027-01-02T02:42:01+00:00",
+  "t": "2027-01-02T16:12:33+00:00",
   "agent": "reglas",
   "level": "good",
-  "msg": "FUERTE Ausar Thompson PTS UNDER 11.5 · score 77",
+  "msg": "FUERTE Saddiq Bey PTS OVER 12.5 · score 82",
   "verdict": "FUERTE"
  },
  {
-  "t": "2027-01-02T02:42:01+00:00",
+  "t": "2027-01-02T16:12:33+00:00",
   "agent": "reglas",
   "level": "good",
-  "msg": "FUERTE Jusuf Nurkic PTS UNDER 7.5 · score 77",
+  "msg": "FUERTE James Harden PTS UNDER 21.5 · score 81",
   "verdict": "FUERTE"
  },
  {
-  "t": "2027-01-02T02:42:01+00:00",
+  "t": "2027-01-02T16:12:33+00:00",
   "agent": "reglas",
   "level": "good",
-  "msg": "FUERTE Joel Embiid PTS OVER 19.5 · score 75",
+  "msg": "FUERTE Jeremiah Fears PTS OVER 15.5 · score 81",
   "verdict": "FUERTE"
  },
  {
-  "t": "2027-01-02T02:42:01+00:00",
+  "t": "2027-01-02T16:12:33+00:00",
   "agent": "reglas",
   "level": "good",
-  "msg": "FUERTE Immanuel Quickley PTS OVER 19.5 · score 75",
+  "msg": "FUERTE Zuby Ejiofor PTS UNDER 9.5 · score 79",
   "verdict": "FUERTE"
  },
  {
-  "t": "2027-01-02T02:42:01+00:00",
+  "t": "2027-01-02T16:12:33+00:00",
   "agent": "reglas",
   "level": "good",
-  "msg": "FUERTE VJ Edgecombe PTS OVER 11.5 · score 75",
+  "msg": "FUERTE Jusuf Nurkic PTS UNDER 7.5 · score 79",
   "verdict": "FUERTE"
  },
  {
-  "t": "2027-01-02T02:42:01+00:00",
+  "t": "2027-01-02T16:12:33+00:00",
   "agent": "reglas",
   "level": "good",
-  "msg": "VALOR Paul George PTS OVER 18.5 · score 73",
-  "verdict": "VALOR"
+  "msg": "FUERTE Marvin Bagley III PTS UNDER 7.5 · score 78",
+  "verdict": "FUERTE"
  },
  {
-  "t": "2027-01-02T02:42:01+00:00",
+  "t": "2027-01-02T16:12:33+00:00",
   "agent": "reglas",
   "level": "good",
-  "msg": "VALOR Kyle Kuzma PTS UNDER 14.5 · score 70",
-  "verdict": "VALOR"
+  "msg": "FUERTE Bennett Stirtz PTS OVER 9.5 · score 76",
+  "verdict": "FUERTE"
  },
  {
-  "t": "2027-01-02T02:42:01+00:00",
+  "t": "2027-01-02T16:12:33+00:00",
   "agent": "historial",
   "level": "info",
-  "msg": "3262 partidos, temporadas [2025, 2026, 2027], 16 días consultados en paralelo"
+  "msg": "3268 partidos, temporadas [2025, 2026, 2027], 17 días consultados en paralelo"
  },
  {
-  "t": "2027-01-02T02:42:01+00:00",
+  "t": "2027-01-02T16:12:33+00:00",
   "agent": "evaluacion",
   "level": "good",
-  "msg": "2026-12-31: el sistema acertó 7 de 9 (78%) · log-loss 0.463 · mercado 78%"
+  "msg": "2027-01-01: el sistema acertó 5 de 6 (83%) · log-loss 0.462 · mercado 83%"
  },
  {
-  "t": "2027-01-02T02:42:01+00:00",
+  "t": "2027-01-02T16:12:33+00:00",
   "agent": "evaluacion",
   "level": "info",
-  "msg": "acumulado desde 2026-11-30: 66.8% en 211 partidos"
+  "msg": "acumulado desde 2026-11-30: 67.1% en 216 partidos"
  },
  {
-  "t": "2027-01-02T02:42:02+00:00",
+  "t": "2027-01-02T16:12:34+00:00",
   "agent": "cuotas",
   "level": "info",
-  "msg": "ESPN: 125 partidos consultados en paralelo, 3158 con cuota en caché · ESPN BET 1573, DraftKings 1495, Draft Kings 87, DraftKings - Live Odds 3"
+  "msg": "ESPN: 130 partidos consultados en paralelo, 3161 con cuota en caché · ESPN BET 1573, DraftKings 1498, Draft Kings 87, DraftKings - Live Odds 3"
  },
  {
-  "t": "2027-01-02T02:42:02+00:00",
+  "t": "2027-01-02T16:12:34+00:00",
   "agent": "cuotas",
   "level": "info",
-  "msg": "kalshi: 82 precios en vivo"
+  "msg": "kalshi: 72 precios en vivo"
  },
  {
-  "t": "2027-01-02T02:42:33+00:00",
+  "t": "2027-01-02T16:13:07+00:00",
   "agent": "modelos",
   "level": "info",
-  "msg": "bayes: log-loss 0.627 · acierto 64.8% · 1.57 s"
+  "msg": "bayes: log-loss 0.627 · acierto 64.5% · 1.69 s"
  },
  {
-  "t": "2027-01-02T02:42:33+00:00",
+  "t": "2027-01-02T16:13:07+00:00",
   "agent": "modelos",
   "level": "info",
-  "msg": "markov: log-loss 0.669 · acierto 58.8% · 0.01 s"
+  "msg": "markov: log-loss 0.667 · acierto 60.1% · 0.01 s"
  },
  {
-  "t": "2027-01-02T02:42:33+00:00",
+  "t": "2027-01-02T16:13:07+00:00",
   "agent": "modelos",
   "level": "info",
-  "msg": "arboles: log-loss 0.650 · acierto 62.9% · 1.89 s"
+  "msg": "arboles: log-loss 0.648 · acierto 62.5% · 2.1 s"
  },
  {
-  "t": "2027-01-02T02:42:33+00:00",
+  "t": "2027-01-02T16:13:07+00:00",
   "agent": "modelos",
   "level": "info",
-  "msg": "transformer: log-loss 0.761 · acierto 61.1% · 13.32 s"
+  "msg": "transformer: log-loss 0.687 · acierto 61.2% · 13.3 s"
  },
  {
-  "t": "2027-01-02T02:42:33+00:00",
+  "t": "2027-01-02T16:13:07+00:00",
   "agent": "modelos",
   "level": "info",
-  "msg": "mercado: log-loss 0.601 · acierto 66.7% · 0.0 s"
+  "msg": "mercado: log-loss 0.602 · acierto 66.6% · 0.0 s"
  },
  {
-  "t": "2027-01-02T02:42:33+00:00",
+  "t": "2027-01-02T16:13:07+00:00",
   "agent": "modelos",
   "level": "warn",
-  "msg": "ensamble: log-loss 0.607 · acierto 66.4% · Elo 0.633 · mercado 0.601 · cobertura de cuotas 100%"
+  "msg": "ensamble: log-loss 0.606 · acierto 65.8% · Elo 0.632 · mercado 0.602 · cobertura de cuotas 100%"
  },
  {
-  "t": "2027-01-02T02:42:33+00:00",
-  "agent": "logica",
-  "level": "good",
-  "msg": "ORL @ DET: DET 68% · votos 5-0 · FAVORITO"
- },
- {
-  "t": "2027-01-02T02:42:33+00:00",
-  "agent": "logica",
-  "level": "good",
-  "msg": "LAC @ TOR: TOR 80% · votos 5-0 · FAVORITO CLARO"
- },
- {
-  "t": "2027-01-02T02:42:33+00:00",
-  "agent": "logica",
-  "level": "good",
-  "msg": "PHI @ MIL: PHI 78% · votos 0-5 · FAVORITO CLARO"
- },
- {
-  "t": "2027-01-02T02:42:33+00:00",
-  "agent": "logica",
-  "level": "good",
-  "msg": "DAL @ HOU: HOU 74% · votos 4-1 · FAVORITO"
- },
- {
-  "t": "2027-01-02T02:42:33+00:00",
-  "agent": "logica",
-  "level": "good",
-  "msg": "BOS @ UTA: BOS 75% · votos 0-5 · FAVORITO"
- },
- {
-  "t": "2027-01-02T02:42:33+00:00",
+  "t": "2027-01-02T16:13:07+00:00",
   "agent": "logica",
   "level": "info",
-  "msg": "CLE @ CHA: CHA 52% · votos 4-1 · PAREJO"
+  "msg": "CLE @ CHA: CHA 54% · votos 4-1 · PAREJO"
  },
  {
-  "t": "2027-01-02T02:42:33+00:00",
+  "t": "2027-01-02T16:13:07+00:00",
   "agent": "logica",
   "level": "good",
-  "msg": "NYK @ DEN: DEN 67% · votos 5-0 · FAVORITO"
+  "msg": "NYK @ DEN: DEN 66% · votos 5-0 · FAVORITO"
  },
  {
-  "t": "2027-01-02T02:42:33+00:00",
+  "t": "2027-01-02T16:13:07+00:00",
   "agent": "logica",
   "level": "info",
-  "msg": "MIN @ IND: MIN 53% · votos 2-3 · PAREJO"
+  "msg": "MIN @ IND: MIN 54% · votos 2-3 · PAREJO"
  },
  {
-  "t": "2027-01-02T02:42:33+00:00",
+  "t": "2027-01-02T16:13:07+00:00",
   "agent": "logica",
   "level": "info",
   "msg": "MIA @ NOP: MIA 64% · votos 1-4 · FAVORITO"
  },
  {
-  "t": "2027-01-02T02:42:33+00:00",
+  "t": "2027-01-02T16:13:07+00:00",
   "agent": "logica",
   "level": "info",
-  "msg": "DAL @ ATL: ATL 55% · votos 2-3"
+  "msg": "DAL @ ATL: ATL 63% · votos 3-2 · FAVORITO"
  },
  {
-  "t": "2027-01-02T02:42:33+00:00",
+  "t": "2027-01-02T16:13:07+00:00",
+  "agent": "logica",
+  "level": "good",
+  "msg": "LAL @ CHI: LAL 70% · votos 0-5 · FAVORITO CLARO"
+ },
+ {
+  "t": "2027-01-02T16:13:07+00:00",
+  "agent": "logica",
+  "level": "good",
+  "msg": "UTA @ OKC: OKC 81% · votos 5-0 · FAVORITO CLARO"
+ },
+ {
+  "t": "2027-01-02T16:13:07+00:00",
+  "agent": "logica",
+  "level": "good",
+  "msg": "BKN @ GSW: GSW 68% · votos 4-1 · FAVORITO"
+ },
+ {
+  "t": "2027-01-02T16:13:07+00:00",
+  "agent": "logica",
+  "level": "good",
+  "msg": "SAC @ PHX: PHX 83% · votos 5-0 · FAVORITO CLARO"
+ },
+ {
+  "t": "2027-01-02T16:13:07+00:00",
   "agent": "logica",
   "level": "info",
-  "msg": "18 predicciones previas guardadas para evaluarlas cuando terminen los partidos"
+  "msg": "BOS @ POR: BOS 60% · votos 0-5 · FAVORITO"
  },
  {
-  "t": "2027-01-02T02:42:34+00:00",
+  "t": "2027-01-02T16:13:07+00:00",
+  "agent": "logica",
+  "level": "info",
+  "msg": "24 predicciones previas guardadas para evaluarlas cuando terminen los partidos"
+ },
+ {
+  "t": "2027-01-02T16:13:07+00:00",
   "agent": "backtest",
   "level": "info",
-  "msg": "MAE 4.48 vs prom.10 4.50 · Brier 0.2483"
+  "msg": "MAE 4.48 vs prom.10 4.50 · Brier 0.2484"
  },
  {
-  "t": "2027-01-02T02:42:34+00:00",
+  "t": "2027-01-02T16:13:07+00:00",
   "agent": "runner",
   "level": "info",
   "msg": "fin"
